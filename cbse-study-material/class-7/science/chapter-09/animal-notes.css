@@ -1,0 +1,20 @@
+.ground-hero { background:linear-gradient(122deg,#e1f4ef,#eaf2fb 56%,#f9e9e1); border-radius:1.25rem; }
+.animal-atlas { width:min(100%,30rem); position:relative; margin:1rem auto; }
+.animal-atlas a { position:relative; display:block; }
+.animal-atlas img { display:block; border-radius:1rem; width:100%; height:auto; }
+.animal-atlas figcaption { font-size:.92rem; color:#254766; padding:.3rem; text-align:center; }
+.animal-marker { position:absolute; transform:translate(-50%,-50%); width:1rem; height:1rem; border:3px solid #fff; border-radius:100%; background:#17594e; box-shadow:0 0 0 3px #17594e; pointer-events:none; }
+.ground-canvas-frame canvas { aspect-ratio:640/340; }
+.ground-notes [hidden] { display:none!important; }
+.ground-controls [data-quiz] { flex:1 0 100%; }
+.ground-controls [data-quiz] label { display:block; }
+.ground-controls [data-quiz] select { display:block; margin-top:.4rem; }
+.ground-tool { scroll-margin-top:12rem; }
+@media(max-width:640px){
+  .ground-navigation { position:relative; inset:auto; }
+  .ground-notes section,.ground-tool { scroll-margin-top:5rem; }
+  .ground-navigation details[open] ul { max-height:15rem; }
+}
+@media print {
+  .animal-atlas,.ground-live,.ground-navigation { display:none!important; }
+}
