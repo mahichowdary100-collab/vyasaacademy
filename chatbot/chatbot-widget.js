@@ -44,6 +44,10 @@
   }
 
   function svgIcon(name) {
+    if (document.body.hasAttribute("data-vyasa-text-icons")) {
+      var textIcons = { launcher: "Chat", bot: "VA", close: "×", clear: "↺", send: "➤" };
+      return '<span class="vyasa-text-icon" aria-hidden="true">' + (textIcons[name] || "") + '</span>';
+    }
     var icons = {
       launcher: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-2 10h-4v4h-4v-4H6V6h4V2h4v4h4v4z"/></svg>',
       bot: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1 0 4s4 0 4 4c0 3-2 4-4 4h-2c-2 0-4-1-4-4 0-4 4-4 4-4a2 2 0 0 1 0-4 2 2 0 0 1 2-2zm-2 9v-1H8v1h2zm4 0h2v-1h-2v1zm-2 3h2v-2h-2v2z"/></svg>',

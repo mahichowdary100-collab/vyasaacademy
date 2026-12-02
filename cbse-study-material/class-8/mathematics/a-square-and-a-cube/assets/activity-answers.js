@@ -1,0 +1,1 @@
+window.SquareCubeActivityAnswers = {"lockers": 10, "square-builder": 121, "odd-layers": 17, "triangle-lab": 81, "square-factor": 42, "estimation": 13, "cube-builder": 108, "cube-factor": -6, "taxicab-lab": 1729, "difference-lab": 6};
