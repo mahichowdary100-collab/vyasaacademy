@@ -13,11 +13,11 @@
    ============================================================ */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) {
-    module.exports = factory();
+    module.exports = factory(require("../cbse-study-material/class-8/curriculum-index.js"));
   } else {
-    root.VyasaChatbotKB = factory();
+    root.VyasaChatbotKB = factory(root.VyasaClass8Curriculum);
   }
-}(typeof self !== "undefined" ? self : this, function () {
+}(typeof self !== "undefined" ? self : this, function (class8) {
   "use strict";
 
   /* ---------- Verified academy facts ---------- */
@@ -478,6 +478,44 @@
     return q.indexOf("example") !== -1 || q.indexOf("more") !== -1;
   }
 
+  function class8Answer(query) {
+    if (!class8 || !/\b(?:class|grade)\s*(?:8|viii)\b/i.test(query)) return null;
+    if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
+    var normalize = function (value) {
+      return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    };
+    var knownSubject = /\b(?:maths?|mathematics|ganita prakash)\b/.test(query) ? "mathematics"
+      : /\b(?:science|curiosity)\b/.test(query) ? "science" : "";
+    var base = "https://www.vyasaacademy.in/cbse-study-material/class-8/";
+    var number = query.match(/\bchapter\s*(\d{1,2})\b/);
+    var part = query.match(/\bpart\s*(2|ii|1|i)\b/);
+    var normalized = " " + normalize(query) + " ";
+    var choices = class8.subjects.filter(function (subject) { return !knownSubject || subject.slug === knownSubject; });
+    for (var i = 0; i < choices.length; i++) {
+      var subject = choices[i];
+      var chapter = subject.chapters.find(function (item) {
+        if (knownSubject && number) {
+          if (part) {
+            var partNumber = ["2", "ii"].includes(part[1]) ? "II" : "I";
+            return item.part === partNumber && item.textbookChapter === Number(number[1]);
+          }
+          return item.number === Number(number[1]);
+        }
+        var label = normalize(item.label);
+        return label.length > 7 && normalized.includes(" " + label + " ");
+      });
+      if (chapter) {
+        var suffix = chapter.part ? " (Part " + chapter.part + ", textbook Chapter " + chapter.textbookChapter + ")" : "";
+        return {text:"Open Class 8 " + subject.label + " Chapter " + chapter.number + ", " + chapter.label + suffix + ". The page shows current resource availability. " + base + subject.slug + "/" + chapter.slug + "/", topic:null, source:"knowledge"};
+      }
+    }
+    if (choices.length === 1) {
+      var selected = choices[0];
+      return {text:"Class 8 " + selected.label + " uses " + selected.textbook + " and has " + selected.chapters.length + " chapters. Explore the " + class8.academicYear + " chapter list and resource availability here. " + base + selected.slug + "/", topic:null, source:"knowledge"};
+    }
+    return {text:"Explore the Class 8 NCERT " + class8.academicYear + " curriculum and choose Mathematics or Science. " + base, topic:null, source:"knowledge"};
+  }
+
   /* ---------- Public API ---------- */
   return {
     FACTS: FACTS,
@@ -489,6 +527,9 @@
 
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
+
+      var curriculumAnswer = class8Answer(q);
+      if (curriculumAnswer) return curriculumAnswer;
 
       /* Follow-up that refers to the previous topic */
       if (isFollowUp(q, state) && state.topic && TOPICS[state.topic]) {

@@ -14,10 +14,11 @@
   window.VYASA_CHATBOT_LOADED = true;
 
   var BASE = "/chatbot/";
-  var VERSION = "3";
+  var VERSION = "4";
   var ASSETS = [
     { type: "css", href: BASE + "chatbot-widget.css?v=" + VERSION },
     { type: "js", src: BASE + "chatbot-config.js?v=" + VERSION },
+    { type: "js", src: "/cbse-study-material/class-8/curriculum-index.js?v=" + VERSION, optional: true },
     { type: "js", src: BASE + "chatbot-kb.js?v=" + VERSION },
     { type: "js", src: BASE + "chatbot-widget.js?v=" + VERSION }
   ];
@@ -35,7 +36,10 @@
         node.async = true;
       }
       node.onload = function () { resolve(); };
-      node.onerror = function () { reject(new Error("failed to load " + (asset.src || asset.href))); };
+      node.onerror = function () {
+        if (asset.optional) resolve();
+        else reject(new Error("failed to load " + (asset.src || asset.href)));
+      };
       (document.head || document.documentElement).appendChild(node);
     });
   }

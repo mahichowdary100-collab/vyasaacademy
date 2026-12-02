@@ -1,0 +1,49 @@
+.curriculum-subject, .curriculum-page { --curriculum-accent: #4e35a3; --curriculum-soft: #f2eeff; }
+.curriculum-science { --curriculum-accent: #075a57; --curriculum-soft: #e6f6f2; }
+.curriculum-group + .curriculum-group { margin-top: 2.8rem; }
+.curriculum-group > h2, .curriculum-page h2 { margin: 0 0 .45rem; color: #172138; }
+.curriculum-group > p { margin-bottom: 1rem; color: #475569; }
+.curriculum-group > .sm-grid { margin-top: 1rem; }
+.curriculum-subject .sm-chapter-card { border-color: #dce2ef; }
+.curriculum-subject .sm-chapter-card:hover { border-color: var(--curriculum-accent); }
+.curriculum-subject .sm-chapter-num, .curriculum-edition, .curriculum-subject .curriculum-availability { color: var(--curriculum-accent); }
+.curriculum-subject .sm-card-body .sm-chapter-desc { display: block; color: #3b4960; }
+.curriculum-subject .sm-card-body h3 { overflow-wrap: anywhere; }
+.curriculum-subject .sm-status-chip { margin-top: .5rem; }
+.curriculum-subject [hidden], .curriculum-page [hidden] { display: none !important; }
+.curriculum-chapter-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.75rem; align-items: center; text-align: left; padding: clamp(1rem, 2.5vw, 2rem); border-radius: 16px; background: var(--curriculum-soft); }
+.curriculum-chapter-hero h1 { overflow-wrap: anywhere; }
+.curriculum-chapter-hero p { margin-inline: 0; }
+.curriculum-chapter-hero a, .curriculum-related a { color: var(--curriculum-accent); text-decoration: underline; text-underline-offset: .16em; }
+.curriculum-chapter-hero img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.curriculum-progress { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin: .6rem 0 1.75rem; }
+.curriculum-progress label { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; font-weight: 600; }
+.curriculum-progress input { accent-color: var(--curriculum-accent); }
+.curriculum-progress small { color: #475569; }
+.curriculum-resources { grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); margin: 1rem 0 1.75rem; }
+.curriculum-resources .sm-card { min-width: 0; }
+.curriculum-resources .sm-card h3 { overflow-wrap: anywhere; }
+.curriculum-resources .sm-card-icon { color: #244f99; background: #eaf2ff; }
+.curriculum-resources :is(.sm-res-quiz, .sm-res-mind-map) .sm-card-icon { color: #5c32a2; background: #f1eaff; }
+.curriculum-resources .sm-res-practice-paper .sm-card-icon { color: #216043; background: #e7f7ec; }
+.curriculum-resources .sm-res-test .sm-card-icon { color: #8a400f; background: #fff1df; }
+.curriculum-resources .sm-res-solutions .sm-card-icon { color: #40388d; background: #ececff; }
+.curriculum-resources .sm-res-game .sm-card-icon { color: #963763; background: #fdebf5; }
+.curriculum-resources .sm-res-lab .sm-card-icon { color: #075a57; background: #e1f5ef; }
+.curriculum-resources .sm-res-quick-revision .sm-card-icon { color: #795400; background: #fff5d6; }
+.curriculum-related { border-radius: 14px; padding: 1.25rem; background: var(--curriculum-soft); scroll-margin-top: 110px; }
+.curriculum-related ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: .75rem; }
+.curriculum-related li { background: #fff; border-radius: 9px; padding: .85rem 1rem; }
+.curriculum-related p { margin: .4rem 0 0; color: #3b4960; }
+.curriculum-sequence { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.5rem 0 .5rem; }
+.curriculum-sequence a { flex: 1 1 220px; padding: .85rem 1rem; border: 1px solid #dbe2ef; border-radius: 10px; color: var(--curriculum-accent); }
+.curriculum-sequence a:hover { background: var(--curriculum-soft); }
+.curriculum-sequence span, .curriculum-sequence strong { display: block; }
+.curriculum-sequence span { color: #475569; font-size: .85rem; }
+.curriculum-page a:focus-visible, .curriculum-subject a:focus-visible, .curriculum-progress input:focus-visible { outline: 3px solid var(--curriculum-accent); outline-offset: 3px; }
+@media (max-width: 640px) {
+  .curriculum-chapter-hero { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .curriculum-subject .sm-card, .curriculum-page .sm-card { transition: none; }
+}

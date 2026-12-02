@@ -272,147 +272,304 @@ CBSE Study Material
         Chapter Test
   Class 8
     Mathematics
-      Chapter 01
+      A Square and A Cube
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 02
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Power Play
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 03
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      A Story of Numbers
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 04
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Quadrilaterals
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 05
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Number Play
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 06
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      We Distribute, Yet Things Multiply
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 07
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Proportional Reasoning-1
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 08
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Fractions in Disguise
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 09
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      The Baudhāyana-Pythagoras Theorem
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 10
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Proportional Reasoning-2
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 11
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Exploring Some Geometric Themes
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 12
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Tales by Dots and Lines
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 13
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Algebra Play
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 14
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
+      Area
         Chapter Notes
-        Practice Paper
         Quiz
-        Chapter Test
-      Chapter 15
-        Chapter Notes
         Practice Paper
-        Quiz
         Chapter Test
-      Chapter 16
-        Chapter Notes
-        Practice Paper
-        Quiz
-        Chapter Test
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Maths Games
     Science
-      Chapter 01
+      Exploring the Investigative World of Science
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 02
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      The Invisible Living World: Beyond Our Naked Eye
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 03
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      Health: The Ultimate Treasure
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 04
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      Electricity: Magnetic and Heating Effects
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 05
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      Exploring Forces
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 06
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      Pressure, Winds, Storms, and Cyclones
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 07
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      Particulate Nature of Matter
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 08
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      Nature of Matter: Elements, Compounds, and Mixtures
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 09
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      The Amazing World of Solutes, Solvents, and Solutions
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 10
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      Light: Mirrors and Lenses
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 11
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      Keeping Time with the Skies
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
-      Chapter 12
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      How Nature Works in Harmony
         Chapter Notes
-        Practice Paper
         Quiz
+        Practice Paper
         Chapter Test
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
+      Our Home: Earth, a Unique Life Sustaining Planet
+        Chapter Notes
+        Quiz
+        Practice Paper
+        Chapter Test
+        NCERT Textbook Solutions
+        Question Bank
+        Mind Map
+        Quick Revision
+        Interactive Learning Activities
+        Virtual Science Laboratories
   Class 9
     Mathematics
       Orienting Yourself: The Use of Coordinates

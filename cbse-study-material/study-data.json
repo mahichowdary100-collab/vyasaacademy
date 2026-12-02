@@ -116,27 +116,375 @@
       "label": "Class 8",
       "title": "CBSE Class 8 Study Material | Maths & Science | Vyasa Academy",
       "description": "CBSE Class 8 study material at Vyasa Academy - Mathematics and Science chapters with notes, practice papers, quizzes and chapter tests aligned to the CBSE NCERT syllabus.",
-      "heroSub": "Pick a subject to explore chapter-wise CBSE Class 8 study material, aligned to the latest NCERT syllabus.",
+      "heroSub": "Explore the CBSE Class 8 NCERT 2026–27 curriculum. Choose Mathematics or Science.",
       "subjects": [
         {
           "slug": "mathematics",
           "label": "Mathematics",
           "icon": "fa-square-root-variable",
           "title": "CBSE Class 8 Mathematics Study Material | Vyasa Academy",
-          "description": "CBSE Class 8 Mathematics study material - chapter-wise notes, practice papers, quizzes and chapter tests at Vyasa Academy, aligned to the NCERT syllabus.",
-          "heroSub": "Explore CBSE Class 8 Mathematics chapter by chapter.",
-          "chapterCount": 16
+          "description": "Explore all 14 Class 8 Mathematics chapters from NCERT Ganita Prakash, with chapter resources and supplementary activities.",
+          "heroSub": "Ganita Prakash · NCERT 2026–27 · 14 chapters",
+          "textbook": "Ganita Prakash",
+          "textbookUrl": "https://ncert.nic.in/textbook.php?hegp1=0-7",
+          "partTwoUrl": "https://ncert.nic.in/textbook.php?hegp2=0-7",
+          "chapters": [
+            {
+              "id": "cbse-8-mathematics-a-square-and-a-cube",
+              "slug": "a-square-and-a-cube",
+              "label": "A Square and A Cube",
+              "number": 1,
+              "textbookChapter": 1,
+              "desc": "Recognise square and cube numbers, and reason about their roots and patterns.",
+              "cover": "a-square-and-a-cube.webp",
+              "part": "I",
+              "supplementaryResources": [
+                {
+                  "kind": "game",
+                  "label": "Cube Quest",
+                  "url": "/maths-games/cube-quest/",
+                  "blurb": "Practise cube numbers and cube roots."
+                },
+                {
+                  "kind": "game",
+                  "label": "Square Root Ninja",
+                  "url": "/maths-games/square-root-ninja/",
+                  "blurb": "Practise recognising square numbers and square roots."
+                }
+              ]
+            },
+            {
+              "id": "cbse-8-mathematics-power-play",
+              "slug": "power-play",
+              "label": "Power Play",
+              "number": 2,
+              "textbookChapter": 2,
+              "desc": "Use exponents and their laws to describe repeated multiplication and large or small quantities.",
+              "cover": "power-play.webp",
+              "part": "I"
+            },
+            {
+              "id": "cbse-8-mathematics-a-story-of-numbers",
+              "slug": "a-story-of-numbers",
+              "label": "A Story of Numbers",
+              "number": 3,
+              "textbookChapter": 3,
+              "desc": "Compare ways of writing numbers and see how place value makes arithmetic efficient.",
+              "cover": "a-story-of-numbers.webp",
+              "part": "I"
+            },
+            {
+              "id": "cbse-8-mathematics-quadrilaterals",
+              "slug": "quadrilaterals",
+              "label": "Quadrilaterals",
+              "number": 4,
+              "textbookChapter": 4,
+              "desc": "Classify four-sided figures using their sides, angles and diagonals.",
+              "cover": "quadrilaterals.webp",
+              "part": "I",
+              "supplementaryResources": [
+                {
+                  "kind": "game",
+                  "label": "Geometry Builder",
+                  "url": "/maths-games/geometry-builder/",
+                  "blurb": "Revise types and properties of quadrilaterals."
+                }
+              ]
+            },
+            {
+              "id": "cbse-8-mathematics-number-play",
+              "slug": "number-play",
+              "label": "Number Play",
+              "number": 5,
+              "textbookChapter": 5,
+              "desc": "Investigate number patterns, divisibility and the reasoning behind them.",
+              "cover": "number-play.webp",
+              "part": "I"
+            },
+            {
+              "id": "cbse-8-mathematics-we-distribute-yet-things-multiply",
+              "slug": "we-distribute-yet-things-multiply",
+              "label": "We Distribute, Yet Things Multiply",
+              "number": 6,
+              "textbookChapter": 6,
+              "desc": "Use the distributive property and area models to expand and simplify expressions.",
+              "cover": "we-distribute-yet-things-multiply.webp",
+              "part": "I"
+            },
+            {
+              "id": "cbse-8-mathematics-proportional-reasoning-1",
+              "slug": "proportional-reasoning-1",
+              "label": "Proportional Reasoning-1",
+              "number": 7,
+              "textbookChapter": 7,
+              "desc": "Compare quantities through ratios and recognise when quantities scale together.",
+              "cover": "proportional-reasoning-1.webp",
+              "part": "I"
+            },
+            {
+              "id": "cbse-8-mathematics-fractions-in-disguise",
+              "slug": "fractions-in-disguise",
+              "label": "Fractions in Disguise",
+              "number": 8,
+              "textbookChapter": 1,
+              "desc": "Connect fractions, decimals and percentages to everyday comparisons and changes.",
+              "cover": "fractions-in-disguise.webp",
+              "part": "II",
+              "supplementaryResources": [
+                {
+                  "kind": "game",
+                  "label": "Money Maths Tycoon",
+                  "url": "/maths-games/money-maths-tycoon/",
+                  "blurb": "Apply percentages and money skills."
+                },
+                {
+                  "kind": "game",
+                  "label": "Fraction Quest",
+                  "url": "/maths-games/fraction-quest/",
+                  "blurb": "Review fraction skills before working with percentages."
+                }
+              ]
+            },
+            {
+              "id": "cbse-8-mathematics-baudhayana-pythagoras-theorem",
+              "slug": "baudhayana-pythagoras-theorem",
+              "label": "The Baudhāyana-Pythagoras Theorem",
+              "number": 9,
+              "textbookChapter": 2,
+              "desc": "Relate the lengths of a right triangle to the areas of the squares on its sides.",
+              "cover": "baudhayana-pythagoras-theorem.webp",
+              "part": "II"
+            },
+            {
+              "id": "cbse-8-mathematics-proportional-reasoning-2",
+              "slug": "proportional-reasoning-2",
+              "label": "Proportional Reasoning-2",
+              "number": 10,
+              "textbookChapter": 3,
+              "desc": "Model how related quantities vary and decide when proportional reasoning applies.",
+              "cover": "proportional-reasoning-2.webp",
+              "part": "II"
+            },
+            {
+              "id": "cbse-8-mathematics-exploring-some-geometric-themes",
+              "slug": "exploring-some-geometric-themes",
+              "label": "Exploring Some Geometric Themes",
+              "number": 11,
+              "textbookChapter": 4,
+              "desc": "Use geometric constructions and reasoning to investigate shapes and their properties.",
+              "cover": "exploring-some-geometric-themes.webp",
+              "part": "II",
+              "supplementaryResources": [
+                {
+                  "kind": "game",
+                  "label": "Geometry Builder",
+                  "url": "/maths-games/geometry-builder/",
+                  "blurb": "Review shapes and their properties before exploring constructions."
+                }
+              ]
+            },
+            {
+              "id": "cbse-8-mathematics-tales-by-dots-and-lines",
+              "slug": "tales-by-dots-and-lines",
+              "label": "Tales by Dots and Lines",
+              "number": 12,
+              "textbookChapter": 5,
+              "desc": "Use dot plots, graphs and summary measures to interpret data.",
+              "cover": "tales-by-dots-and-lines.webp",
+              "part": "II",
+              "supplementaryResources": [
+                {
+                  "kind": "game",
+                  "label": "Data Detective",
+                  "url": "/maths-games/data-detective/",
+                  "blurb": "Practise interpreting charts and making sense of data."
+                }
+              ]
+            },
+            {
+              "id": "cbse-8-mathematics-algebra-play",
+              "slug": "algebra-play",
+              "label": "Algebra Play",
+              "number": 13,
+              "textbookChapter": 6,
+              "desc": "Translate patterns into expressions and reason about algebraic relationships.",
+              "cover": "algebra-play.webp",
+              "part": "II"
+            },
+            {
+              "id": "cbse-8-mathematics-area",
+              "slug": "area",
+              "label": "Area",
+              "number": 14,
+              "textbookChapter": 7,
+              "desc": "Find and compare areas by rearranging shapes and decomposing them into familiar pieces.",
+              "cover": "area.webp",
+              "part": "II"
+            }
+          ]
         },
         {
           "slug": "science",
           "label": "Science",
           "icon": "fa-flask",
           "title": "CBSE Class 8 Science Study Material | Vyasa Academy",
-          "description": "CBSE Class 8 Science study material - chapter-wise notes, practice papers, quizzes and chapter tests at Vyasa Academy, aligned to the NCERT syllabus.",
-          "heroSub": "Explore CBSE Class 8 Science chapter by chapter.",
-          "chapterCount": 12
+          "description": "Explore all 13 Class 8 Science chapters from NCERT Curiosity, with chapter resources and supplementary activities.",
+          "heroSub": "Curiosity · NCERT 2026–27 · 13 chapters",
+          "textbook": "Curiosity",
+          "textbookUrl": "https://ncert.nic.in/textbook.php?hecu1=0-13",
+          "chapters": [
+            {
+              "id": "cbse-8-science-exploring-the-investigative-world-of-science",
+              "slug": "exploring-the-investigative-world-of-science",
+              "label": "Exploring the Investigative World of Science",
+              "number": 1,
+              "textbookChapter": 1,
+              "desc": "Ask testable questions, make observations and use evidence to explain what happens.",
+              "cover": "exploring-the-investigative-world-of-science.webp"
+            },
+            {
+              "id": "cbse-8-science-the-invisible-living-world",
+              "slug": "the-invisible-living-world",
+              "label": "The Invisible Living World: Beyond Our Naked Eye",
+              "number": 2,
+              "textbookChapter": 2,
+              "desc": "Explore cells and microscopic life, and learn what microscopes reveal.",
+              "cover": "the-invisible-living-world.webp"
+            },
+            {
+              "id": "cbse-8-science-health-the-ultimate-treasure",
+              "slug": "health-the-ultimate-treasure",
+              "label": "Health: The Ultimate Treasure",
+              "number": 3,
+              "textbookChapter": 3,
+              "desc": "Connect everyday habits, prevention and the causes of illness to health.",
+              "cover": "health-the-ultimate-treasure.webp"
+            },
+            {
+              "id": "cbse-8-science-electricity-magnetic-and-heating-effects",
+              "slug": "electricity-magnetic-and-heating-effects",
+              "label": "Electricity: Magnetic and Heating Effects",
+              "number": 4,
+              "textbookChapter": 4,
+              "desc": "Investigate how currents produce heat and magnetism in simple circuits.",
+              "cover": "electricity-magnetic-and-heating-effects.webp",
+              "supplementaryResources": [
+                {
+                  "kind": "lab",
+                  "label": "Virtual Circuit Laboratory",
+                  "url": "/cbse-study-material/class-7/science/chapter-03/notes/#lab",
+                  "blurb": "Review simple circuits and their components."
+                }
+              ]
+            },
+            {
+              "id": "cbse-8-science-exploring-forces",
+              "slug": "exploring-forces",
+              "label": "Exploring Forces",
+              "number": 5,
+              "textbookChapter": 5,
+              "desc": "Explore how pushes and pulls change motion, direction or shape.",
+              "cover": "exploring-forces.webp"
+            },
+            {
+              "id": "cbse-8-science-pressure-winds-storms-and-cyclones",
+              "slug": "pressure-winds-storms-and-cyclones",
+              "label": "Pressure, Winds, Storms, and Cyclones",
+              "number": 6,
+              "textbookChapter": 6,
+              "desc": "Connect differences in pressure to winds and the conditions that drive powerful storms.",
+              "cover": "pressure-winds-storms-and-cyclones.webp"
+            },
+            {
+              "id": "cbse-8-science-particulate-nature-of-matter",
+              "slug": "particulate-nature-of-matter",
+              "label": "Particulate Nature of Matter",
+              "number": 7,
+              "textbookChapter": 7,
+              "desc": "Use a particle model to explain solids, liquids, gases and changes of state.",
+              "cover": "particulate-nature-of-matter.webp"
+            },
+            {
+              "id": "cbse-8-science-nature-of-matter",
+              "slug": "nature-of-matter",
+              "label": "Nature of Matter: Elements, Compounds, and Mixtures",
+              "number": 8,
+              "textbookChapter": 8,
+              "desc": "Distinguish elements, compounds and mixtures by their composition and properties.",
+              "cover": "nature-of-matter.webp"
+            },
+            {
+              "id": "cbse-8-science-the-amazing-world-of-solutes-solvents-and-solutions",
+              "slug": "the-amazing-world-of-solutes-solvents-and-solutions",
+              "label": "The Amazing World of Solutes, Solvents, and Solutions",
+              "number": 9,
+              "textbookChapter": 9,
+              "desc": "Identify solutes and solvents and investigate what affects dissolving and solubility.",
+              "cover": "the-amazing-world-of-solutes-solvents-and-solutions.webp"
+            },
+            {
+              "id": "cbse-8-science-light-mirrors-and-lenses",
+              "slug": "light-mirrors-and-lenses",
+              "label": "Light: Mirrors and Lenses",
+              "number": 10,
+              "textbookChapter": 10,
+              "desc": "Explore how mirrors and lenses redirect light and form images.",
+              "cover": "light-mirrors-and-lenses.webp",
+              "supplementaryResources": [
+                {
+                  "kind": "lab",
+                  "label": "Virtual Optics Laboratory",
+                  "url": "/cbse-study-material/class-7/science/chapter-11/notes/#lab",
+                  "blurb": "Explore related mirror and reflection concepts."
+                }
+              ]
+            },
+            {
+              "id": "cbse-8-science-keeping-time-with-the-skies",
+              "slug": "keeping-time-with-the-skies",
+              "label": "Keeping Time with the Skies",
+              "number": 11,
+              "textbookChapter": 11,
+              "desc": "Connect patterns in the sky to the ways people measure days, months and years.",
+              "cover": "keeping-time-with-the-skies.webp",
+              "supplementaryResources": [
+                {
+                  "kind": "lab",
+                  "label": "Virtual Lunar Eclipse Laboratory",
+                  "url": "/science-virtual-labs/lunar-eclipse/",
+                  "blurb": "Explore how the positions of the Sun, Moon and Earth produce eclipses."
+                },
+                {
+                  "kind": "lab",
+                  "label": "Moon Phase Laboratory",
+                  "url": "/cbse-study-material/class-7/science/chapter-12/notes/#tool-phases",
+                  "blurb": "Connect the Moon's orbit to its changing appearance."
+                }
+              ]
+            },
+            {
+              "id": "cbse-8-science-how-nature-works-in-harmony",
+              "slug": "how-nature-works-in-harmony",
+              "label": "How Nature Works in Harmony",
+              "number": 12,
+              "textbookChapter": 12,
+              "desc": "Trace how living things interact with one another and their surroundings.",
+              "cover": "how-nature-works-in-harmony.webp"
+            },
+            {
+              "id": "cbse-8-science-our-home-earth",
+              "slug": "our-home-earth",
+              "label": "Our Home: Earth, a Unique Life Sustaining Planet",
+              "number": 13,
+              "textbookChapter": 13,
+              "desc": "Explore Earth's conditions for life and the importance of protecting them.",
+              "cover": "our-home-earth.webp"
+            }
+          ]
         }
-      ]
+      ],
+      "academicYear": "2026–27",
+      "board": "CBSE"
     },
     {
       "number": 9,

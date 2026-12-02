@@ -17,6 +17,8 @@ $base  = Split-Path $PSScriptRoot -Parent
 
 $data = Get-Content -LiteralPath (Join-Path $smDir 'study-data.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 
+. (Join-Path $smDir 'class-8-curriculum.ps1')
+
 $domain = 'https://www.vyasaacademy.in'
 $nl = "`n"
 
@@ -200,6 +202,11 @@ foreach ($c in $data.classes) {
   $subLabels = @()
   foreach ($s in $c.subjects) { $subLabels += $s.label }
   $searchKey = "cbse class $($c.number) $($subLabels -join ' ') "
+  $classSubtitle = $subLabels -join ' + '
+  if ($c.academicYear) {
+    $classSubtitle += " &middot; NCERT $($c.academicYear)"
+    $searchKey += "$($c.academicYear) $($c.subjects.textbook -join ' ') $($c.subjects.chapters.label -join ' ')"
+  }
   $classCardClass = "sm-card sm-class-card"
   $classMedia = "<span class=""sm-card-icon sm-class-num"">$($c.number)</span>"
   if ($c.PSObject.Properties['cover'] -and $c.cover) {
@@ -212,9 +219,9 @@ foreach ($c in $data.classes) {
     $loading = if ($classCards.Count -lt 3) { '' } else { ' loading="lazy"' }
     $classMedia = "<img class=""sm-chapter-img"" src=""$coverUrl"" alt="""" width=""720"" height=""480"" decoding=""async""$loading />"
   }
-  $classCards += "<a class=""$classCardClass"" href=""/cbse-study-material/class-$($c.number)/"" data-search=""$searchKey"">$nl" +
+  $classCards += "<a class=""$classCardClass"" href=""/cbse-study-material/class-$($c.number)/"" data-search=""$(Esc-Attr $searchKey)"">$nl" +
     "  $classMedia$nl" +
-    "  <div class=""sm-card-body"">$nl    <h3>CBSE Class $($c.number)</h3>$nl    <p>$($subLabels -join ' + ')</p>$nl    <span class=""sm-card-go"">Explore <i class=""fas fa-arrow-right""></i></span>$nl  </div>$nl</a>"
+    "  <div class=""sm-card-body"">$nl    <h3>CBSE Class $($c.number)</h3>$nl    <p>$classSubtitle</p>$nl    <span class=""sm-card-go"">Explore <i class=""fas fa-arrow-right""></i></span>$nl  </div>$nl</a>"
 }
 $relatedMain = Get-RelatedHtml $main.related
 
@@ -247,6 +254,19 @@ foreach ($c in $data.classes) {
   Add-TreeLine 1 "Class $($c.number)"
   $classDir = Join-Path $smDir "class-$($c.number)"
   New-Item -ItemType Directory -Path $classDir -Force | Out-Null
+  if ($c.academicYear) {
+    $subjectIndex = @(foreach ($subject in $c.subjects) {
+      @{
+        slug = $subject.slug; label = $subject.label; textbook = $subject.textbook
+        chapters = @($subject.chapters | Select-Object id, slug, label, number, part, textbookChapter)
+      }
+    })
+    $indexJson = @{ academicYear = $c.academicYear; subjects = $subjectIndex } | ConvertTo-Json -Depth 10 -Compress
+    $indexScript = '/* Generated from study-data.json by _build.ps1. */' + $nl +
+      '(function (data) { if (typeof module === "object" && module.exports) module.exports = data; else window.VyasaClass8Curriculum = data; })(' +
+      $indexJson + ');' + $nl
+    Set-ContentUtf8 -Path (Join-Path $classDir 'curriculum-index.js') -Value $indexScript
+  }
   $classUrl = "$smRoot/class-$($c.number)/"
   $crumbClass = @(
     @{ name = 'Home'; url = "$domain/" },
@@ -294,9 +314,14 @@ foreach ($c in $data.classes) {
     $headSub = Build-Head $s.title $s.description $subUrl $true @((Get-BreadcrumbLd $crumbSub))
 
     $chapters = @(Get-ChapterList $s)
+    if ($c.academicYear) { $headSub = Add-CurriculumStyles $headSub $c.number }
     $chCards = @()
     foreach ($ch in $chapters) {
       $chSearchKey = "cbse class $($c.number) $($s.label) $($ch.label) "
+      if ($c.academicYear) {
+        $chSearchKey += "$($ch.slug.Replace('-', ' ')) $($ch.desc) $($s.textbook) chapter $($ch.number)"
+        if ($ch.part) { $chSearchKey += " part $($ch.part) textbook chapter $($ch.textbookChapter)" }
+      }
       $chCardClass = "sm-card sm-chapter-card"
       $chMedia = "<span class=""sm-card-icon""><i class=""fas fa-book""></i></span>"
       if ($ch.PSObject.Properties['cover'] -and $ch.cover) {
@@ -325,9 +350,25 @@ foreach ($c in $data.classes) {
       if ($chNumHtml)    { $chBodyLine += "    $chNumHtml$nl" }
       $chBodyLine += "    <h3>$($ch.label)</h3>$nl"
       if ($chDescHtml)   { $chBodyLine += "    $chDescHtml$nl" }
-      $chBodyLine += "    <p>CBSE Class $($c.number) &middot; $($s.label)</p>$nl"
+      if ($c.academicYear) {
+        $edition = Get-CurriculumEdition $s $ch
+        $chBodyLine += "<p class=""curriculum-edition"">$edition</p>$nl"
+        $available = @($resourceList | Where-Object { Get-ContentOverride $c.number $s.slug $ch.slug $_.slug })
+        $status = if ($available.Count -gt 0) { "$($available.Count) core resources available" }
+          elseif ($ch.supplementaryResources) { 'Supplementary activity available' }
+          else { 'Study resources coming soon' }
+        $chBodyLine += "<p class=""curriculum-availability"">$status</p>$nl"
+        $key = Esc-Attr "$($c.academicYear)-$($ch.id)"
+        $chBodyLine += "<span class=""sm-status-chip"" data-studied-key=""$key"" hidden>Studied</span>$nl"
+      } else {
+        $chBodyLine += "    <p>CBSE Class $($c.number) &middot; $($s.label)</p>$nl"
+      }
       if ($chStatusHtml) { $chBodyLine += "    $chStatusHtml$nl" }
-      $chBodyLine += "    <div class=""sm-chip-row"">$nl      <span class=""sm-chip"">Notes</span><span class=""sm-chip"">Paper</span><span class=""sm-chip"">Quiz</span><span class=""sm-chip"">Test</span>$nl    </div>$nl  </div>"
+      if (-not $c.academicYear) {
+        $chBodyLine += "    <div class=""sm-chip-row"">$nl      <span class=""sm-chip"">Notes</span><span class=""sm-chip"">Paper</span><span class=""sm-chip"">Quiz</span><span class=""sm-chip"">Test</span>$nl    </div>"
+      }
+      $chBodyLine += "$nl  </div>"
+      if ($c.academicYear) { $chSearchKey = Esc-Attr $chSearchKey }
       $chCards += "<a class=""$chCardClass"" href=""/cbse-study-material/class-$($c.number)/$($s.slug)/$($ch.slug)/"" data-search=""$chSearchKey"">$nl" +
         "  $chMedia$nl" +
         $chBodyLine +
@@ -336,6 +377,11 @@ foreach ($c in $data.classes) {
 
     $relatedSub = Get-RelatedHtml $s.related
     $subBody = "<main class=""sm-page"">$nl  <div class=""container sm-container"">$nl    $(Get-SmCrumbs $crumbSub)$nl    <section class=""sm-hero sm-hero-slim"">$nl      <p class=""sm-eyebrow"">CBSE Class $($c.number)</p>$nl      <h1>$($s.label)</h1>$nl      <p>$($s.heroSub)</p>$nl      <div class=""sm-search"">$nl        <i class=""fas fa-search""></i>$nl        <input type=""text"" id=""smSearch"" placeholder=""Search chapters..."" aria-label=""Search chapters"" />$nl      </div>$nl    </section>$nl    <p class=""sm-empty"" id=""smEmpty"" hidden>No matching chapter found.</p>$nl    <div class=""sm-grid"" id=""smGrid"">$nl$($chCards -join "$nl$nl")$nl    </div>$nl    $relatedSub$nl    <a class=""sm-back"" href=""/cbse-study-material/class-$($c.number)/""><i class=""fas fa-arrow-left""></i> Back to Class $($c.number)</a>$nl  </div>$nl</main>"
+    if ($c.academicYear) {
+      $oldGrid = "<div class=""sm-grid"" id=""smGrid"">$nl$($chCards -join "$nl$nl")$nl    </div>"
+      $grouped = Get-CurriculumSubjectList $s $chapters $chCards
+      $subBody = $subBody.Replace($oldGrid, "<div class=""curriculum-subject curriculum-$($s.slug)"" id=""smGrid"">$grouped</div>")
+    }
     $subPage = "$headSub$nl<body>$nl$navHtml$nl$subBody$nl$footerHtml$nl<script src=""/cbse-study-material/sm.js""></script>$nl$authScripts$nl<script src=""/chatbot/chatbot-loader.js"" defer></script>$nl</body>$nl</html>"
     Set-ContentUtf8 -Path (Join-Path $subDir 'index.html') -Value $subPage
     Write-Host "Generated /cbse-study-material/class-$($c.number)/$($s.slug)/index.html"
@@ -389,6 +435,25 @@ foreach ($c in $data.classes) {
         $indexableUrls += $chUrl
         Write-Host "Generated /cbse-study-material/class-$($c.number)/$($s.slug)/$($ch.slug)/index.html (chapter landing override)"
       } else {
+      if ($c.academicYear) {
+        $chapterResources = @(Get-CurriculumResources $resourceList $s)
+        $headCh = Add-CurriculumStyles (Build-Head $chTitle $chDesc $chUrl $true @((Get-BreadcrumbLd $crumbCh))) $c.number
+        $chBody = Get-CurriculumChapterPage $c $s $ch $chapters $chapterResources $crumbCh $subUrl
+        $chPage = "$headCh$nl<body>$nl$navHtml$nl$chBody$nl$footerHtml$nl<script src=""/cbse-study-material/sm.js""></script>$nl$authScripts$nl<script src=""/chatbot/chatbot-loader.js"" defer></script>$nl</body>$nl</html>"
+        Set-ContentUtf8 -Path (Join-Path $chDir 'index.html') -Value $chPage
+        $indexableUrls += $chUrl
+        foreach ($r in $chapterResources) {
+          Add-TreeLine 4 $r.label
+          $overridePath = Get-ContentOverride $c.number $s.slug $ch.slug $r.slug
+          if (-not $overridePath) { continue }
+          $resDir = Join-Path $chDir $r.slug
+          New-Item -ItemType Directory -Path $resDir -Force | Out-Null
+          $resourcePage = Get-Content -LiteralPath $overridePath -Raw -Encoding UTF8
+          Set-ContentUtf8 -Path (Join-Path $resDir 'index.html') -Value $resourcePage
+          $indexableUrls += "$chUrl$($r.slug)/"
+        }
+        continue
+      }
       $headCh = Build-Head $chTitle $chDesc $chUrl $false @((Get-BreadcrumbLd $crumbCh))
 
       $resCards = @()
