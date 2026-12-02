@@ -33,6 +33,17 @@
     return questions.filter(q => filters.every(filter=>!filter.value || String(q[filter.dataset.filter])===filter.value) &&
       (!missed.checked || state[q.id]?.result==="incorrect") && (!bookmarked.checked || state[q.id]?.bookmarked));
   }
+  function readWholeNumber(text) {
+    const value=text.trim().replace(/^−/,"-");
+    const integer=/^[+-]?(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+|[0-9]{1,2}(?:,[0-9]{2})+,[0-9]{3})(?:\.0+)?$/;
+    return integer.test(value)?Number(value.replace(/,/g,"")):NaN;
+  }
+  function recordResult(q,correct,feedback,answer) {
+    const result=correct?"correct":"incorrect";
+    store(q.id,answer===undefined?{result}:{result,answer});
+    feedback.textContent=correct?"Correct.":"Try using the hint or reveal the solution.";
+    count(matches());
+  }
   function question(q) {
     const card=make("article"); card.className="square-note";
     card.dataset.question=q.id;
@@ -67,6 +78,15 @@
     let selfCheck=null;
     actions.append(hintToggle,answerToggle,bookmark);
     card.append(detail,prompt);
+    if (q.image?.src && q.image.alt) {
+      const image=make("img");
+      image.src=q.image.src;
+      image.alt=q.image.alt;
+      image.width=45;
+      image.height=38;
+      image.loading="lazy";
+      card.append(image);
+    }
     if (q.options) {
       const fieldset=make("fieldset");
       fieldset.append(make("legend","Choose one answer"));
@@ -80,11 +100,39 @@
       actions.prepend(button("Check answer", () => {
         const checked=fieldset.querySelector("input:checked");
         if (!checked) { feedback.textContent="Choose an answer first."; return; }
-        const result=Number(checked.value)===q.correct?"correct":"incorrect";
-        store(q.id,{result});
-        feedback.textContent=result==="correct"?"Correct.":"Try using the hint or reveal the solution.";
-        count(matches());
+        recordResult(q,Number(checked.value)===q.correct,feedback);
       }));
+    } else if (q.kind==="Fill in the blank" && Number.isSafeInteger(q.blankAnswer)) {
+      const form=make("form");
+      form.className="bank-blank-form";
+      const label=make("label","Your answer"), input=make("input");
+      const submit=make("button","Check answer");
+      input.type="text";
+      input.inputMode="numeric";
+      input.autocomplete="off";
+      input.maxLength=24;
+      input.value=state[q.id]?.answer ?? "";
+      prompt.id="bank-prompt-"+q.id;
+      input.setAttribute("aria-describedby",prompt.id);
+      label.append(input);
+      form.append(label,submit);
+      form.addEventListener("submit",event => {
+        event.preventDefault();
+        const answer=input.value.trim();
+        if (!answer) {
+          feedback.textContent="Enter your answer first.";
+          input.focus();
+          return;
+        }
+        const number=readWholeNumber(answer);
+        if (!Number.isSafeInteger(number)) {
+          feedback.textContent="Enter a whole number, such as 1,024.";
+          input.focus();
+          return;
+        }
+        recordResult(q,number===q.blankAnswer,feedback,answer);
+      });
+      card.append(form);
     } else {
       selfCheck=make("div"); selfCheck.className="square-actions"; selfCheck.hidden=true;
       for(const [result,label] of [["correct","I got it"],["incorrect","Practise this again"]]) {

@@ -30,6 +30,9 @@
 .square-page [data-bank-list] fieldset label:hover,.square-page [data-bank-list] fieldset label:has(input:checked){background:var(--wash)}
 .square-page [data-bank-list] fieldset label span{min-width:0;overflow-wrap:anywhere}
 .square-page [data-bank-list] fieldset input[type=radio]{flex:none;width:1em;height:1em;min-height:0;padding:0;margin:.175em 0 0;accent-color:var(--blue)}
+.square-page .bank-blank-form{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.55rem .75rem}
+.square-page .bank-blank-form label{display:grid;gap:.3rem;font-weight:650}
+.square-page .bank-blank-form input{width:12rem;max-width:100%}
 .square-note figure{margin:1rem 0}
 .square-note figcaption{color:#4d5b71;margin-top:.45rem;font-size:.9rem}
 .square-formula,.square-tip{padding:.75rem;background:#edf2ff;border-radius:8px;overflow-x:auto}

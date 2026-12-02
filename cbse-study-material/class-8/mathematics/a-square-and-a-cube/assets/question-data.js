@@ -511,6 +511,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq031",
+    "blankAnswer": 441,
     "kind": "Fill in the blank",
     "topic": "Square numbers",
     "marks": 1,
@@ -521,6 +522,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq032",
+    "blankAnswer": 625,
     "kind": "Fill in the blank",
     "topic": "Square numbers",
     "marks": 1,
@@ -531,6 +533,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq033",
+    "blankAnswer": 784,
     "kind": "Fill in the blank",
     "topic": "Square numbers",
     "marks": 1,
@@ -541,6 +544,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq034",
+    "blankAnswer": 1024,
     "kind": "Fill in the blank",
     "topic": "Square numbers",
     "marks": 1,
@@ -551,6 +555,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq035",
+    "blankAnswer": 1225,
     "kind": "Fill in the blank",
     "topic": "Square numbers",
     "marks": 1,
@@ -561,6 +566,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq036",
+    "blankAnswer": 1000,
     "kind": "Fill in the blank",
     "topic": "Cubic numbers",
     "marks": 1,
@@ -571,6 +577,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq037",
+    "blankAnswer": 2744,
     "kind": "Fill in the blank",
     "topic": "Cubic numbers",
     "marks": 1,
@@ -581,6 +588,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq038",
+    "blankAnswer": 4096,
     "kind": "Fill in the blank",
     "topic": "Cubic numbers",
     "marks": 1,
@@ -591,6 +599,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq039",
+    "blankAnswer": 6859,
     "kind": "Fill in the blank",
     "topic": "Cubic numbers",
     "marks": 1,
@@ -601,6 +610,7 @@ window.SquareCubeQuestionBank = [
   },
   {
     "id": "sq040",
+    "blankAnswer": 9261,
     "kind": "Fill in the blank",
     "topic": "Cubic numbers",
     "marks": 1,

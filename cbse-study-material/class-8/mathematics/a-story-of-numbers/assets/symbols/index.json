@@ -1,0 +1,472 @@
+[
+  {
+    "id": "egypt-0",
+    "system": "Egyptian",
+    "value": 1,
+    "character": "𓏤",
+    "source": "https://www.unicode.org/charts/PDF/U13000.pdf",
+    "alt": "Vertical stroke representing 1",
+    "convention": "Decimal additive",
+    "file": "egypt-0.webp"
+  },
+  {
+    "id": "egypt-1",
+    "system": "Egyptian",
+    "value": 10,
+    "character": "𓎆",
+    "source": "https://www.unicode.org/charts/PDF/U13000.pdf",
+    "alt": "Heel sign representing 10",
+    "convention": "Decimal additive",
+    "file": "egypt-1.webp"
+  },
+  {
+    "id": "egypt-2",
+    "system": "Egyptian",
+    "value": 100,
+    "character": "𓍢",
+    "source": "https://www.unicode.org/charts/PDF/U13000.pdf",
+    "alt": "Coiled rope representing 100",
+    "convention": "Decimal additive",
+    "file": "egypt-2.webp"
+  },
+  {
+    "id": "egypt-3",
+    "system": "Egyptian",
+    "value": 1000,
+    "character": "𓆼",
+    "source": "https://www.unicode.org/charts/PDF/U13000.pdf",
+    "alt": "Lotus representing 1000",
+    "convention": "Decimal additive",
+    "file": "egypt-3.webp"
+  },
+  {
+    "id": "egypt-4",
+    "system": "Egyptian",
+    "value": 10000,
+    "character": "𓂭",
+    "source": "https://www.unicode.org/charts/PDF/U13000.pdf",
+    "alt": "Pointing finger representing 10000",
+    "convention": "Decimal additive",
+    "file": "egypt-4.webp"
+  },
+  {
+    "id": "egypt-5",
+    "system": "Egyptian",
+    "value": 100000,
+    "character": "𓆐",
+    "source": "https://www.unicode.org/charts/PDF/U13000.pdf",
+    "alt": "Tadpole representing 100000",
+    "convention": "Decimal additive",
+    "file": "egypt-5.webp"
+  },
+  {
+    "id": "egypt-6",
+    "system": "Egyptian",
+    "value": 1000000,
+    "character": "𓁨",
+    "source": "https://www.unicode.org/charts/PDF/U13000.pdf",
+    "alt": "Raised-arms figure representing 1000000",
+    "convention": "Decimal additive",
+    "file": "egypt-6.webp"
+  },
+  {
+    "id": "maya-0",
+    "system": "Maya",
+    "value": 0,
+    "character": "𝋠",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "Shell for zero",
+    "convention": "Stack a place group per level",
+    "file": "maya-0.webp"
+  },
+  {
+    "id": "maya-1",
+    "system": "Maya",
+    "value": 1,
+    "character": "𝋡",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "0 bars and 1 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-1.webp"
+  },
+  {
+    "id": "maya-2",
+    "system": "Maya",
+    "value": 2,
+    "character": "𝋢",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "0 bars and 2 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-2.webp"
+  },
+  {
+    "id": "maya-3",
+    "system": "Maya",
+    "value": 3,
+    "character": "𝋣",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "0 bars and 3 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-3.webp"
+  },
+  {
+    "id": "maya-4",
+    "system": "Maya",
+    "value": 4,
+    "character": "𝋤",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "0 bars and 4 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-4.webp"
+  },
+  {
+    "id": "maya-5",
+    "system": "Maya",
+    "value": 5,
+    "character": "𝋥",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "1 bars and 0 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-5.webp"
+  },
+  {
+    "id": "maya-6",
+    "system": "Maya",
+    "value": 6,
+    "character": "𝋦",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "1 bars and 1 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-6.webp"
+  },
+  {
+    "id": "maya-7",
+    "system": "Maya",
+    "value": 7,
+    "character": "𝋧",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "1 bars and 2 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-7.webp"
+  },
+  {
+    "id": "maya-8",
+    "system": "Maya",
+    "value": 8,
+    "character": "𝋨",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "1 bars and 3 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-8.webp"
+  },
+  {
+    "id": "maya-9",
+    "system": "Maya",
+    "value": 9,
+    "character": "𝋩",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "1 bars and 4 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-9.webp"
+  },
+  {
+    "id": "maya-10",
+    "system": "Maya",
+    "value": 10,
+    "character": "𝋪",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "2 bars and 0 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-10.webp"
+  },
+  {
+    "id": "maya-11",
+    "system": "Maya",
+    "value": 11,
+    "character": "𝋫",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "2 bars and 1 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-11.webp"
+  },
+  {
+    "id": "maya-12",
+    "system": "Maya",
+    "value": 12,
+    "character": "𝋬",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "2 bars and 2 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-12.webp"
+  },
+  {
+    "id": "maya-13",
+    "system": "Maya",
+    "value": 13,
+    "character": "𝋭",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "2 bars and 3 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-13.webp"
+  },
+  {
+    "id": "maya-14",
+    "system": "Maya",
+    "value": 14,
+    "character": "𝋮",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "2 bars and 4 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-14.webp"
+  },
+  {
+    "id": "maya-15",
+    "system": "Maya",
+    "value": 15,
+    "character": "𝋯",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "3 bars and 0 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-15.webp"
+  },
+  {
+    "id": "maya-16",
+    "system": "Maya",
+    "value": 16,
+    "character": "𝋰",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "3 bars and 1 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-16.webp"
+  },
+  {
+    "id": "maya-17",
+    "system": "Maya",
+    "value": 17,
+    "character": "𝋱",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "3 bars and 2 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-17.webp"
+  },
+  {
+    "id": "maya-18",
+    "system": "Maya",
+    "value": 18,
+    "character": "𝋲",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "3 bars and 3 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-18.webp"
+  },
+  {
+    "id": "maya-19",
+    "system": "Maya",
+    "value": 19,
+    "character": "𝋳",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D2E0.html",
+    "alt": "3 bars and 4 dots",
+    "convention": "Stack a place group per level",
+    "file": "maya-19.webp"
+  },
+  {
+    "id": "zong-1",
+    "system": "Chinese rods",
+    "value": 1,
+    "character": "𝍩",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Zong digit 1",
+    "convention": "Zong at units, alternate with heng",
+    "file": "zong-1.webp"
+  },
+  {
+    "id": "zong-2",
+    "system": "Chinese rods",
+    "value": 2,
+    "character": "𝍪",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Zong digit 2",
+    "convention": "Zong at units, alternate with heng",
+    "file": "zong-2.webp"
+  },
+  {
+    "id": "zong-3",
+    "system": "Chinese rods",
+    "value": 3,
+    "character": "𝍫",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Zong digit 3",
+    "convention": "Zong at units, alternate with heng",
+    "file": "zong-3.webp"
+  },
+  {
+    "id": "zong-4",
+    "system": "Chinese rods",
+    "value": 4,
+    "character": "𝍬",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Zong digit 4",
+    "convention": "Zong at units, alternate with heng",
+    "file": "zong-4.webp"
+  },
+  {
+    "id": "zong-5",
+    "system": "Chinese rods",
+    "value": 5,
+    "character": "𝍭",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Zong digit 5",
+    "convention": "Zong at units, alternate with heng",
+    "file": "zong-5.webp"
+  },
+  {
+    "id": "zong-6",
+    "system": "Chinese rods",
+    "value": 6,
+    "character": "𝍮",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Zong digit 6",
+    "convention": "Zong at units, alternate with heng",
+    "file": "zong-6.webp"
+  },
+  {
+    "id": "zong-7",
+    "system": "Chinese rods",
+    "value": 7,
+    "character": "𝍯",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Zong digit 7",
+    "convention": "Zong at units, alternate with heng",
+    "file": "zong-7.webp"
+  },
+  {
+    "id": "zong-8",
+    "system": "Chinese rods",
+    "value": 8,
+    "character": "𝍰",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Zong digit 8",
+    "convention": "Zong at units, alternate with heng",
+    "file": "zong-8.webp"
+  },
+  {
+    "id": "zong-9",
+    "system": "Chinese rods",
+    "value": 9,
+    "character": "𝍱",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Zong digit 9",
+    "convention": "Zong at units, alternate with heng",
+    "file": "zong-9.webp"
+  },
+  {
+    "id": "heng-1",
+    "system": "Chinese rods",
+    "value": 1,
+    "character": "𝍠",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Heng digit 1",
+    "convention": "Zong at units, alternate with heng",
+    "file": "heng-1.webp"
+  },
+  {
+    "id": "heng-2",
+    "system": "Chinese rods",
+    "value": 2,
+    "character": "𝍡",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Heng digit 2",
+    "convention": "Zong at units, alternate with heng",
+    "file": "heng-2.webp"
+  },
+  {
+    "id": "heng-3",
+    "system": "Chinese rods",
+    "value": 3,
+    "character": "𝍢",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Heng digit 3",
+    "convention": "Zong at units, alternate with heng",
+    "file": "heng-3.webp"
+  },
+  {
+    "id": "heng-4",
+    "system": "Chinese rods",
+    "value": 4,
+    "character": "𝍣",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Heng digit 4",
+    "convention": "Zong at units, alternate with heng",
+    "file": "heng-4.webp"
+  },
+  {
+    "id": "heng-5",
+    "system": "Chinese rods",
+    "value": 5,
+    "character": "𝍤",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Heng digit 5",
+    "convention": "Zong at units, alternate with heng",
+    "file": "heng-5.webp"
+  },
+  {
+    "id": "heng-6",
+    "system": "Chinese rods",
+    "value": 6,
+    "character": "𝍥",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Heng digit 6",
+    "convention": "Zong at units, alternate with heng",
+    "file": "heng-6.webp"
+  },
+  {
+    "id": "heng-7",
+    "system": "Chinese rods",
+    "value": 7,
+    "character": "𝍦",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Heng digit 7",
+    "convention": "Zong at units, alternate with heng",
+    "file": "heng-7.webp"
+  },
+  {
+    "id": "heng-8",
+    "system": "Chinese rods",
+    "value": 8,
+    "character": "𝍧",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Heng digit 8",
+    "convention": "Zong at units, alternate with heng",
+    "file": "heng-8.webp"
+  },
+  {
+    "id": "heng-9",
+    "system": "Chinese rods",
+    "value": 9,
+    "character": "𝍨",
+    "source": "https://www.unicode.org/charts/nameslist/n_1D360.html",
+    "alt": "Heng digit 9",
+    "convention": "Zong at units, alternate with heng",
+    "file": "heng-9.webp"
+  },
+  {
+    "id": "wedge-1",
+    "system": "Babylonian",
+    "value": 1,
+    "character": "𒁹",
+    "source": "https://www.unicode.org/charts/PDF/U12000.pdf",
+    "alt": "Vertical one wedge",
+    "convention": "Add wedges in each base-60 group",
+    "file": "wedge-1.webp"
+  },
+  {
+    "id": "wedge-10",
+    "system": "Babylonian",
+    "value": 10,
+    "character": "𒌋",
+    "source": "https://www.unicode.org/charts/PDF/U12000.pdf",
+    "alt": "Corner ten wedge",
+    "convention": "Add wedges in each base-60 group",
+    "file": "wedge-10.webp"
+  }
+]
