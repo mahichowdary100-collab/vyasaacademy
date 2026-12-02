@@ -1,9 +1,10 @@
 (() => {
   "use strict";
   const host=document.querySelector("#question-bank-app");
-  const questions=window.SquareCubeQuestionBank;
+  const config=window.VyasaChapterQuestionBank;
+  const questions=config?.questions ?? window.SquareCubeQuestionBank;
   if (!host || !Array.isArray(questions)) return;
-  const key="vyasa:class8:square-cube:bank";
+  const key=config?.key || "vyasa:class8:square-cube:bank";
   let state={};
   try { state=JSON.parse(localStorage.getItem(key)) || {}; } catch { /* Optional browser storage. */ }
   const list=host.querySelector("[data-bank-list]");

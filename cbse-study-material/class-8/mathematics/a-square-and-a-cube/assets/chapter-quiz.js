@@ -1,10 +1,11 @@
 (function () {
   "use strict";
+  var chapterConfig = window.VyasaChapterQuiz || {};
 
-  var TOTAL = 30;
-  var TIME_LIMIT = 1800;
+  var TOTAL = chapterConfig.length || 30;
+  var TIME_LIMIT = chapterConfig.seconds || 1800;
 
-  var QUESTIONS = [
+  var QUESTIONS = chapterConfig.questions || [
   {
     "id": "q1",
     "topic": "Square numbers",
@@ -187,7 +188,7 @@
   }
 ];
 
-  var EXPLANATIONS = {
+  var EXPLANATIONS = chapterConfig.explanations || {
   "q1": "11×11=121. Answer: 121.",
   "q2": "14×14=196. Answer: 196.",
   "q3": "16×16=256. Answer: 256.",
@@ -292,7 +293,7 @@
 
 
   var flagged = new Set(), flagButton = document.getElementById("quizFlag"), jump = document.getElementById("quizJump");
-  var resultKey = "vyasa:class8:square-cube:quiz";
+  var resultKey = chapterConfig.key || "vyasa:class8:square-cube:quiz";
   try {
     var prior = JSON.parse(localStorage.getItem(resultKey));
     if (prior && Number.isInteger(prior.score)) document.getElementById("quizPrevious").textContent = "Last score: " + prior.score + " / 30";
@@ -357,7 +358,7 @@
   }
 
   function messageFor(pct) {
-    if (pct >= 90) return "Excellent! You have a strong understanding of squares and cubes.";
+    if (pct >= 90) return chapterConfig.excellent || "Excellent! You have a strong understanding of squares and cubes.";
     if (pct >= 75) return "Very Good! Review a few concepts and keep practising.";
     if (pct >= 50) return "Good attempt. Revise the important concepts and try again.";
     return "Review the chapter notes and attempt the quiz again.";
@@ -406,6 +407,7 @@
 
       var wrap = document.createElement("div");
       wrap.className = "exp-card";
+      wrap.dataset.answerCorrect = String(isCorrect);
 
       var head = document.createElement("div");
       head.className = "exp-head";

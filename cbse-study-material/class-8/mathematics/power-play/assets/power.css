@@ -1,0 +1,22 @@
+.square-page{--ink:#101e38;--blue:#254bab;--line:#d6e1f4;--wash:#f0f6ff}
+.square-hero{background:linear-gradient(140deg,#eef3ff,#f2fbf9);border-color:#d0def2}
+.power-law-grid,.power-summary-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:.8rem;margin:1rem 0}
+.power-law-grid article{background:#f9f5ff;border:1px solid #ded1f5;border-radius:12px;padding:.95rem}
+.power-law-grid p{margin:0 0 .4rem}
+.power-law-grid .square-formula{background:#ede0fc;color:#5626a0;min-height:3rem}
+.square-page .square-worked details{border-left:4px solid #059669}
+.square-page #errors details{border-left:4px solid #b83b53}
+.square-page .square-tip{background:#fff4df;border-inline-start:4px solid #c47c16}
+.power-lab{scroll-margin-top:94px}
+.power-lab .square-tool{background:#edf8f7;border-color:#c6e9e1}
+.power-lab .square-tool label{display:inline-flex;flex-wrap:wrap;margin:.25rem .35rem .25rem 0}
+.power-lab canvas{background:#f8fbff}
+.square-page input[type=range]{min-width:90px;max-width:100%}
+.power-arena{background:#0e1930;color:#e9f3ff;border-radius:14px;padding:clamp(1rem,3vw,2rem)}
+.power-arena h2,.power-arena h3,.power-arena label{color:#e9f3ff}
+.power-arena strong{color:#ffe2a1}
+.power-arena button,.power-arena select{border-color:#819ae1}
+.power-arena [role=status]{min-height:1.8rem}
+[data-arena-summary]{margin-top:1rem}
+.power-play-chip{display:inline-flex;border-radius:99px;padding:.25rem .7rem;background:#173750;color:#d2feef;margin:.3rem .3rem 0 0}
+@media print{.power-law-grid article{break-inside:avoid}.power-arena{display:none!important}}

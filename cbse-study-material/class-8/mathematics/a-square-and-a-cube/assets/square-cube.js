@@ -51,6 +51,8 @@
     return;
   }
 
+  window.VyasaChapterFactorTools = Object.freeze({ primeFactors });
+
   document.querySelectorAll("[data-print]").forEach(button => button.addEventListener("click", () => window.print()));
   document.querySelectorAll("[data-print-target]").forEach(button => button.addEventListener("click", () => {
     const sheet = button.closest(".square-paper");

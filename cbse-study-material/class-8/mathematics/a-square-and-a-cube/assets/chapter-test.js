@@ -1,8 +1,9 @@
 (function () {
   "use strict";
+  var chapterConfig = window.VyasaChapterTest || {};
 
-  var TOTAL = 19;
-  var TIME_LIMIT = 5400;
+  var TOTAL = chapterConfig.length || 19;
+  var TIME_LIMIT = chapterConfig.seconds || 5400;
   var MCQ_LETTERS = ["A", "B", "C", "D"];
   var AR_LETTERS = ["(a)", "(b)", "(c)", "(d)"];
   var AR_OPTIONS = [
@@ -12,7 +13,7 @@
     "A is false but R is true."
   ];
 
-  var SECTIONS = [
+  var SECTIONS = chapterConfig.sections || [
   {
     "id": "A",
     "title": "Multiple choice",
@@ -40,7 +41,7 @@
   }
 ];
 
-  var QUESTIONS = [
+  var QUESTIONS = chapterConfig.questions || [
   {
     "id": "square-test-sq001",
     "section": "A",

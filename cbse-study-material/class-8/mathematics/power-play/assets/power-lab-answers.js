@@ -1,0 +1,1 @@
+window.VyasaPowerLabAnswers = {"fold": 4096, "build": -64, "laws": 12, "factors": 4, "reciprocal": 64, "sign": -25, "scientific": -5, "pond": 19, "choices": 10000, "universe": 8, "race": 4, "detective": 31536000};
