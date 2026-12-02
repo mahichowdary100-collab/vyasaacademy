@@ -10,6 +10,8 @@
 # All files are written as UTF-8 (no BOM).
 # =====================================================================
 
+param([switch]$ChapterResourcesOnly)
+
 $ErrorActionPreference = 'Stop'
 
 $smDir = $PSScriptRoot
@@ -172,6 +174,11 @@ function Get-ContentOverride([int]$classNum, [string]$subSlug, [string]$chSlug, 
 }
 
 $resourceList = $data.resources
+
+if ($ChapterResourcesOnly) {
+  Update-ChapterResourceCards
+  return
+}
 $indexableUrls = @()
 $treeLines = @()
 
@@ -551,4 +558,5 @@ Write-Host "Done. Indexable URLs: $($indexableUrls.Count)"
 # Add chapter-specific 3D artwork and the compact card layout to Class 10 pages.
 & (Join-Path $smDir 'apply-class10-visuals.ps1')
 
-
+# Add the same resource choices to other chapter overviews after visual styling.
+Update-ChapterResourceCards

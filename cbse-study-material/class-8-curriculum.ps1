@@ -27,7 +27,7 @@ function Get-CurriculumEdition($subject, $chapter) {
   return "$text &middot; Textbook chapter $($chapter.textbookChapter)"
 }
 
-function Get-CurriculumCards($grade, $subject, $chapter, $resources) {
+function Get-CurriculumCards($grade, $subject, $chapter, $resources, [hashtable]$targets = @{}) {
   foreach ($resource in $resources) {
     $override = Get-ContentOverride $grade.number $subject.slug $chapter.slug $resource.slug
     $related = @($chapter.supplementaryResources | Where-Object { $_.kind -eq $resource.slug })
@@ -41,6 +41,10 @@ function Get-CurriculumCards($grade, $subject, $chapter, $resources) {
     } elseif ($override) {
       $card = '<a href="' + (Esc-Attr $resource.slug) + '/"'
       $status = '<span class="sm-card-go">View</span>'
+      $end = '</a>'
+    } elseif ($targets.ContainsKey($resource.slug)) {
+      $card = '<a href="' + (Esc-Attr $targets[$resource.slug]) + '"'
+      $status = '<span class="sm-card-go">Open in notes</span>'
       $end = '</a>'
     } else {
       $card = '<article'
@@ -124,4 +128,72 @@ function Get-CurriculumSubjectList($subject, $chapters, $cards) {
     $markup += "<section class=""curriculum-group"" data-chapter-group><h2>$heading</h2>$details<div class=""sm-grid"">$rendered</div></section>"
   }
   return $markup -join $nl
+}
+
+function Add-ChapterResourceCards([string]$page, $grade, $subject, $chapter) {
+  $sectionPattern = '(?s)    <section aria-labelledby="more-chapter-resources"(?: class="container sm-container")?>.*?</section>(?:\r?\n)?'
+  $page = $page -replace $sectionPattern, ''
+  $existing = @([regex]::Matches($page, '(?is)<a\b[^>]*\bhref\s*=\s*["'']([^"'']+)["''][^>]*>'))
+  $notes = Get-ContentOverride $grade.number $subject.slug $chapter.slug 'notes'
+  $knownSections = @{
+    'question-bank' = @('question-bank','practice')
+    'mind-map' = @('mind-map','mindmap')
+    'quick-revision' = @('quick-revision','revision')
+    'activities' = @('activities','interactive-activities','interactive')
+    'lab' = @('lab','virtual-lab')
+  }
+  $targets = @{}
+  if ($notes) {
+    $notesPage = Get-Content -LiteralPath $notes -Raw -Encoding UTF8
+    foreach ($kind in $knownSections.Keys) {
+      foreach ($anchor in $knownSections[$kind]) {
+        if ($notesPage -match ('\bid=["'']' + [regex]::Escape($anchor) + '["'']')) {
+          $targets[$kind] = 'notes/#' + $anchor
+          break
+        }
+      }
+    }
+  }
+  $chapterPath = "/cbse-study-material/class-$($grade.number)/$($subject.slug)/$($chapter.slug)/"
+  $extras = @(Get-CurriculumResources $resourceList $subject | Where-Object { $_.slug -notin $resourceList.slug })
+  $missing = foreach ($option in $extras) {
+    $route = [regex]::Escape($option.slug)
+    $cardClass = '(?i)\bsm-res-' + $route + '(?=[\s"''])'
+    $resourcePath = '^(?:\./|' + [regex]::Escape($chapterPath) + ')?' + $route + '/?(?:[?#].*)?$'
+    $matched = $existing | Where-Object {
+      $_.Value -match $cardClass -or $_.Groups[1].Value -match $resourcePath -or
+      ($option.slug -eq 'game' -and $_.Groups[1].Value -match '^/maths-games/[^/]+/') -or
+      ($option.slug -eq 'lab' -and $_.Groups[1].Value -match '^/science-virtual-labs/[^/]+/')
+    } | Select-Object -First 1
+    if (-not $matched) { $option }
+  }
+  $cards = @(Get-CurriculumCards $grade $subject $chapter $missing $targets)
+  if ($cards.Count -eq 0) { return $page }
+
+  $section = '    <section aria-labelledby="more-chapter-resources">' + $nl +
+    '      <h2 id="more-chapter-resources">More chapter resources</h2>' + $nl +
+    '      <div class="sm-grid sm-grid-2 sm-grid-4">' + $nl + ($cards -join $nl) + $nl +
+    '      </div>' + $nl + '    </section>' + $nl
+  $back = [regex]::Match($page, '(?im)^    <a class="sm-back"')
+  if ($back.Success) { return $page.Insert($back.Index, $section) }
+  $end = $page.IndexOf('</main>', [StringComparison]::OrdinalIgnoreCase)
+  if ($end -lt 0) { throw "Missing main element for $chapterPath" }
+  return $page.Insert($end, $section.Replace('aria-labelledby="more-chapter-resources"', 'aria-labelledby="more-chapter-resources" class="container sm-container"'))
+}
+
+function Update-ChapterResourceCards {
+  $count = 0
+  foreach ($grade in $data.classes | Where-Object { -not $_.academicYear }) {
+    foreach ($subject in $grade.subjects) {
+      foreach ($chapter in @(Get-ChapterList $subject)) {
+        $relative = "class-$($grade.number)/$($subject.slug)/$($chapter.slug)/index.html"
+        $file = Join-Path $smDir $relative
+        $before = Get-Content -LiteralPath $file -Raw -Encoding UTF8
+        $after = Add-ChapterResourceCards $before $grade $subject $chapter
+        if ($after -cne $before) { Set-ContentUtf8 -Path $file -Value $after }
+        $count++
+      }
+    }
+  }
+  Write-Host "Checked additional resource cards on $count CBSE chapter pages."
 }
