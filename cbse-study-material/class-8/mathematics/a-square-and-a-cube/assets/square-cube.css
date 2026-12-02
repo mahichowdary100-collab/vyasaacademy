@@ -24,6 +24,12 @@
 .square-note h3{margin:1rem 0 .45rem}
 .square-note p,.square-note li{margin-bottom:.65rem}
 .square-note :is(ol,ul){padding-inline-start:1.4rem}
+.square-page [data-bank-list] fieldset{min-inline-size:0;margin:0;padding:.55rem .75rem .75rem;border:1px solid var(--line);border-radius:10px}
+.square-page [data-bank-list] legend{padding:0 .3rem;font-weight:650}
+.square-page [data-bank-list] fieldset label{display:flex;align-items:flex-start;gap:.7rem;min-height:44px;padding:.6rem .45rem;border-radius:7px;line-height:1.35;cursor:pointer}
+.square-page [data-bank-list] fieldset label:hover,.square-page [data-bank-list] fieldset label:has(input:checked){background:var(--wash)}
+.square-page [data-bank-list] fieldset label span{min-width:0;overflow-wrap:anywhere}
+.square-page [data-bank-list] fieldset input[type=radio]{flex:none;width:1em;height:1em;min-height:0;padding:0;margin:.175em 0 0;accent-color:var(--blue)}
 .square-note figure{margin:1rem 0}
 .square-note figcaption{color:#4d5b71;margin-top:.45rem;font-size:.9rem}
 .square-formula,.square-tip{padding:.75rem;background:#edf2ff;border-radius:8px;overflow-x:auto}

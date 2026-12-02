@@ -73,8 +73,8 @@
       q.options.forEach((option,index) => {
         const label=make("label"), radio=make("input");
         radio.type="radio"; radio.name=q.id; radio.value=index;
-        label.append(radio,document.createTextNode(" "+option));
-        fieldset.append(label,make("br"));
+        label.append(radio,make("span",option));
+        fieldset.append(label);
       });
       card.append(fieldset);
       actions.prepend(button("Check answer", () => {
