@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Virtual Lunar Eclipse Laboratory | Vyasa Academy</title>
+  <meta name="description" content="Move the Moon through Earth's shadow, compare eclipse contacts and explore a virtual lunar eclipse in 3D.">
+  <link rel="canonical" href="https://www.vyasaacademy.in/science-virtual-labs/lunar-eclipse/">
+  <link rel="stylesheet" href="lab.css">
+  <script src="/cbse-study-material/class-7/science/chapter-12/astronomy-geometry.js" defer></script>
+  <script src="geometry.js" defer></script>
+  <script src="render.js" defer></script>
+  <script src="learning.js" defer></script>
+  <script src="lab.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#experiment">Skip to experiment</a>
+  <header class="site-header">
+    <div class="wrap site-inner"><a class="brand" href="/">Vyasa<span> Academy</span></a>
+      <nav aria-label="Site"><a href="/science-virtual-labs/">Science Virtual Labs</a><a href="/cbse-study-material/class-7/science/chapter-12/notes/">Class 7 Science</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="kicker">Vyasa Academy · Astronomy</p>
+        <h1 id="title">Virtual Lunar<br>Eclipse Laboratory</h1>
+        <p class="strap">Witness the Moon enter Earth’s shadow.</p>
+        <p class="tagline">Explore. Experiment. Observe. Discover.</p>
+        <div class="actions"><button class="primary" data-intro>Start experiment</button><a class="button" href="#experiment">Skip introduction</a></div>
+      </div>
+    </section>
+    <div class="wrap main-content">
+      <nav class="section-nav" aria-label="Lab sections">
+        <a href="#experiment">Free exploration</a><a href="#guided">Guided learning</a><a href="#challenge">Eclipse challenge</a><a href="#science">Learn the science</a>
+      </nav>
+      <section id="experiment" aria-labelledby="experiment-title">
+        <div class="section-heading"><div><p class="kicker">Interactive simulation</p><h2 id="experiment-title">Earth’s shadow in motion</h2></div><span class="status-tag" id="renderer">Preparing the view</span></div>
+        <div class="lab-grid">
+          <article class="panel stage" id="stage">
+            <div class="view-tab" role="group" aria-label="Camera perspective">
+              <button data-view="space" aria-pressed="true">Space</button><button data-view="observer" aria-pressed="false">Earth observer</button><button data-view="moon" aria-pressed="false">Moon view</button><button data-view="top" aria-pressed="false">Top</button><button data-view="side" aria-pressed="false">Side</button><button data-view="scale" aria-pressed="false">Scale</button>
+            </div>
+            <canvas id="scene" tabindex="0" aria-label="Interactive eclipse scene. Use arrow keys to rotate or Shift with arrows to pan in Space view. Use plus and minus to zoom." aria-describedby="scene-description"><img src="assets/eclipse-fallback.png" alt="A diagram with Earth between the Sun and Moon"></canvas>
+            <noscript><img class="fallback" src="assets/eclipse-fallback.png" alt="Sun, Earth and Moon aligned. Earth's umbra tapers toward the Moon."><p>Enable JavaScript to change the model.</p></noscript>
+            <p id="scene-description" class="scene-caption">Scene sizes and distances are exaggerated. The scientific measurements use kilometres and degrees.</p>
+            <div class="actions compact camera">
+              <button data-camera="minus" aria-label="Zoom out">−</button><button data-camera="plus" aria-label="Zoom in">+</button><button data-camera="reset">Reset camera</button><button id="full">Fullscreen</button><button id="snapshot">Save PNG</button>
+            </div>
+          </article>
+          <aside class="panel observation" aria-labelledby="obs-title">
+            <p class="kicker">Live observation</p><h3 id="obs-title">Current eclipse</h3>
+            <p id="type" class="result" aria-live="polite">Total lunar eclipse</p>
+            <p id="explanation"></p>
+            <dl id="metrics" class="metrics">
+              <div><dt>Umbra coverage</dt><dd id="umbra">—</dd></div><div><dt>Penumbra only</dt><dd id="penumbra">—</dd></div>
+              <div><dt>Distance from axis</dt><dd id="axis">—</dd></div><div><dt>Phase</dt><dd id="phase">—</dd></div>
+              <div><dt>Umbral magnitude</dt><dd id="magnitude">—</dd></div><div><dt>Simulated time</dt><dd id="time">—</dd></div>
+              <div><dt>Inclination</dt><dd id="angle">—</dd></div><div><dt>Current contact</dt><dd id="contact">—</dd></div>
+            </dl>
+          </aside>
+        </div>
+        <div class="panel controls">
+          <fieldset class="preset"><legend>Choose an eclipse preset</legend><div class="actions">
+            <button data-preset="normal">Normal Full Moon</button><button data-preset="penumbral">Penumbral</button><button data-preset="partial">Partial</button><button data-preset="total">Total</button><button data-preset="central">Central total</button><button data-preset="sequence">Complete sequence</button>
+          </div></fieldset>
+          <div class="timeline">
+            <label for="travel">Moon position <output id="travel-out" for="travel">0</output></label>
+            <input type="range" id="travel" min="-100" max="100" step="1" value="0">
+            <div class="actions transport">
+              <button id="play" class="primary">Play</button><button id="pause">Pause</button><button id="back">Step back</button><button id="next">Step forward</button><button id="restart">Restart</button>
+              <label>Speed <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+            </div>
+            <p class="muted" id="timeline-text">Contact stages for the current model</p>
+            <div id="contacts" class="contacts" aria-describedby="timeline-text"></div>
+          </div>
+          <details open class="advanced">
+            <summary>Orbit and display controls</summary>
+            <div class="sliders">
+              <label>Orbital inclination <output id="incline-out">5.14°</output><input id="incline" type="range" min="0" max="15" step="0.01" value="5.14"></label>
+              <label>Node longitude <output id="node-out">6°</output><input id="node" type="range" min="-180" max="180" step="0.1" value="6"></label>
+              <label>Sun direction <output id="bearing-out">0°</output><input id="bearing" type="range" min="-180" max="180" step="0.1" value="0"></label>
+              <label>Earth–Sun distance <output id="solarDistance-out">149.598 million km</output><input id="solarDistance" type="range" min="147100000" max="152100000" step="1" value="149597870"></label>
+              <label>Earth–Moon distance <output id="lunarDistance-out">384,400 km</output><input id="lunarDistance" type="range" min="356500" max="406700" step="100" value="384400"></label>
+            </div>
+            <div class="actions compact" aria-label="Inclination presets"><button data-tilt="0">0° coplanar</button><button data-tilt="5.14">5.1° lunar</button><button data-tilt="10">10°</button><button data-tilt="15">15°</button></div>
+            <p class="muted orbit-note">At full Moon, change the node longitude and observe how the tilted orbit can carry the Moon above or below Earth’s shadow.</p><div class="actions compact"><button id="realistic">Realistic view</button><button id="scientific">Scientific model</button></div><div class="actions ticks">
+              <label><input id="labels" type="checkbox" checked> Show labels</label><label><input id="shadow" type="checkbox" checked> Show shadow</label><label><input id="path" type="checkbox"> Show orbit</label><label><input id="planes" type="checkbox"> Show planes and nodes</label>
+            </div>
+          </details>
+        </div>
+      </section>
+      <section id="dashboard" aria-labelledby="dashboard-title">
+        <div class="section-heading"><div><p class="kicker">Compare the measurements</p><h2 id="dashboard-title">Eclipse dashboard</h2></div>
+        <label>Chart <select id="chart-mode"><option value="coverage">Shadow coverage</option><option value="distance">Distance from axis</option><option value="brightness">Illustrative brightness</option></select></label></div>
+        <div class="panel chart"><canvas id="chart" aria-label="Model measurements over time" aria-describedby="chart-caption"></canvas><p id="chart-caption"></p></div>
+      </section>
+      <section id="science" aria-labelledby="science-title">
+        <div class="section-heading"><div><p class="kicker">Learn the science</p><h2 id="science-title">Why the Moon turns copper-red</h2></div></div>
+        <article class="panel blood">
+          <img src="assets/total.webp" width="480" height="480" loading="lazy" alt="NASA-textured model of a copper-red Moon in total eclipse">
+          <div><h3>Blood Moon experiment</h3><p>Earth’s atmosphere scatters shorter wavelengths and bends some sunlight into the shadow. Red and orange light can reach the lunar surface and reflect back to us.</p>
+          <label>Illustrative atmosphere <select id="air"><option value="0">Relatively clear</option><option value="1">More suspended particles</option><option value="2">More dust or aerosols</option></select></label>
+          <p id="air-note" class="muted"></p><label>Light path step <output id="light-step-out">1</output><input type="range" id="light-step" min="1" max="6" step="1" value="1"></label><canvas id="atmosphere-diagram" width="560" height="210" aria-label="Illustrative paths of sunlight, scattered light and filtered light" aria-describedby="light-note"></canvas><p id="light-note"></p><button id="blood-view">Observe totality from Earth</button></div>
+        </article>
+        <p class="notice"><strong>Observation safety.</strong> A lunar eclipse is safe to watch with unaided eyes. Use verified solar protection or a supervised indirect method for a solar eclipse. These simulations are educational and do not forecast dates or local viewing circumstances.</p>
+        <div class="panel reading"><h3>Compare the four views</h3><div id="gallery" class="gallery"></div></div>
+      </section>
+      <section id="guided"><div class="section-heading"><div><p class="kicker">Eight short experiments</p><h2>Guided learning</h2></div><span id="lesson-count"></span></div><div id="lessons" class="lesson-list"></div></section>
+      <section id="challenge"><div class="section-heading"><div><p class="kicker">Eclipse Commander</p><h2>Mission to the Moon</h2></div><span id="score"></span></div>
+        <div class="panel reading"><label>Mission <select id="mission"></select></label><p id="mission-text"></p><div id="mission-reason" hidden></div><p id="badges" class="muted" aria-label="Earned achievements"></p><div class="actions"><button id="mission-hint">Show hint</button><button id="mission-check" class="primary">Check mission</button><button id="certificate" disabled>Download certificate</button></div><p id="mission-status" role="status"></p></div>
+      </section>
+      <section id="quiz"><div class="section-heading"><div><p class="kicker">Exam preparation</p><h2>30-question eclipse check</h2></div><span id="quiz-score"></span></div>
+        <div id="question" class="panel reading"></div>
+      </section>
+      <section id="notebook"><div class="section-heading"><div><p class="kicker">Record your experiment</p><h2>Observation notebook</h2></div></div>
+        <div class="panel reading"><form id="observations">
+          <label>Experiment name <input name="title" required maxlength="90"></label>
+          <label>Predicted eclipse <select name="prediction"><option>No eclipse</option><option>Penumbral</option><option>Partial</option><option>Total</option></select></label>
+          <label>Scientific explanation <textarea name="reason" rows="3" maxlength="900"></textarea></label>
+          <label>Conclusion <textarea name="conclusion" rows="3" maxlength="900"></textarea></label>
+          <p id="capture-label" class="muted">Saving records the current simulation settings and coverage.</p>
+          <div class="actions"><button class="primary" type="submit">Save observation</button><button type="button" id="new-record">New record</button><button type="button" id="export-records">Export observations</button><button type="button" id="print-records">Print report</button><button type="button" id="reset-records">Reset notebook</button></div>
+        </form><p id="notebook-status" role="status"></p><ol id="records"></ol></div>
+      </section>
+      <details class="panel reading credits"><summary>Scientific references and media credits</summary>
+        <p>Aligned with <a href="https://ncert.nic.in/textbook/pdf/gecu112.pdf">NCERT Curiosity, Grade 7, Chapter 12</a>. See <a href="https://science.nasa.gov/moon/eclipses/">NASA’s Moon and eclipses reference</a> and <a href="https://science.nasa.gov/eclipses/safety/">NASA’s solar viewing guidance</a>.</p>
+        <p>Earth texture: Reto Stöckli and NASA Earth Observatory, <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/">Blue Marble Next Generation</a>. Lunar texture: NASA Scientific Visualization Studio, NASA/GSFC/Arizona State University LROC, <a href="https://svs.gsfc.nasa.gov/4720/">CGI Moon Kit</a>. Media used under <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/">NASA’s educational and informational usage guidelines</a>. The gallery uses simulated shadow overlays on NASA lunar data. The header is an original generated illustration.</p>
+        <p>The model uses a circular orbit and an extended spherical Sun. It approximates each shadow at the Moon’s axial distance as a circular cross-section. Reported penumbra coverage excludes the umbra. Brightness and atmospheric tint are qualitative. Simulated minutes are relative to the reference opposition position.</p>
+      </details>
+    </div>
+  </main>
+  <dialog id="image-dialog" aria-label="Enlarged eclipse image"><button id="close-image">Close</button><img alt=""></dialog>
+  <footer><div class="wrap site-inner"><a class="brand" href="/">Vyasa Academy</a><a href="/science-virtual-labs/">Back to Science Virtual Labs</a></div></footer>
+</body>
+</html>
