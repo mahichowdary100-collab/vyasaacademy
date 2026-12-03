@@ -1,0 +1,35 @@
+.square-page{--ink:#10213c;--blue:#15627b;--wash:#edf7f7}
+.square-hero{background:#e8f5f5}
+.square-toc{position:static;max-height:none}
+.alg-example{padding:.65rem .9rem;margin:.55rem 0;border:1px solid #c6dce2;border-radius:.7rem;background:#fbfefe}
+.alg-example[open]{border-inline-start:4px solid #176f68}
+.alg-example summary{cursor:pointer;line-height:1.5}
+.alg-figure{margin:1.25rem 0}
+.alg-figure img{width:100%;height:auto;border-radius:.7rem}
+.alg-figure figcaption{padding:.4rem}
+.alg-scroll{max-width:100%;overflow:auto}
+.alg-scroll table{width:100%;border-collapse:collapse}
+.alg-scroll :is(th,td){padding:.5rem .65rem;text-align:start;border-bottom:1px solid #c6dce2}
+.alg-output{overflow-wrap:anywhere}
+.alg-tools{display:flex;flex-wrap:wrap;gap:.7rem 1rem;align-items:flex-end;margin:1rem 0}
+.alg-tools label{display:grid;gap:.2rem;min-inline-size:0;max-inline-size:100%}
+.alg-tools :is(input,select,button){min-inline-size:0;max-inline-size:100%}
+.alg-lab canvas{display:block;width:min(100%,38rem);height:auto;background:#eaf5f7;border-radius:.7rem}
+.alg-lab td input{width:9rem}
+#question-bank-app .square-note-tools :is(input,select,label,button){min-inline-size:0;max-inline-size:100%}
+@page{size:A4;margin:15mm}
+@media print{.alg-example,.alg-figure{break-inside:avoid}}
+.square-page [data-tile-trash]{padding:.55rem;border:1px dashed #478488;border-radius:.4rem}
+.square-page .alg-coin-board{display:grid;grid-template-columns:repeat(var(--coin-columns),minmax(24px,1fr));grid-template-rows:repeat(var(--coin-rows),34px);padding:.6rem;width:min(100%,54rem);overflow:auto;background:#e3f0f2;border-radius:.6rem;align-items:center}
+.square-page .alg-coin-board button{width:30px;height:30px;min-height:0;padding:0;border-radius:50%;border:2px solid #467c87;background:#f5fbfc}
+.square-page .alg-coin-board .coin-occupied{background:#e7b65c;border-color:#72511d}
+.square-page .alg-coin-board .coin-target{border-style:dashed}
+.square-page .alg-coin-board :is(.coin-hint,[aria-pressed=true]){outline:3px solid #153d88;outline-offset:2px}
+.alg-output[aria-label]{background:#f0f7f8;padding:.5rem;border-radius:.4rem;white-space:pre-wrap}
+.alg-lab [aria-invalid=true]{border-color:#a31b28}
+.alg-game canvas{display:block;width:min(100%,48rem);height:auto;border-radius:.7rem;margin:1rem 0}
+.alg-notes-tools progress{width:min(9rem,100%)}
+.alg-notes-tools p:empty{display:none}
+.alg-figure a{display:block}
+@media(min-width:1024px){.square-page .square-toc:not([open]){position:sticky;top:4.7rem;z-index:2}}
+@media print{.alg-topic-nav{display:none!important}}

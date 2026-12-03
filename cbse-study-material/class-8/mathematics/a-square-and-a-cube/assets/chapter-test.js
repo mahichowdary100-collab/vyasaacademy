@@ -821,10 +821,20 @@ var TOTAL_MARKS = 40;
     try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) { }
   }
 
+  function exactQuestion(q) {
+    return typeof q.exact === 'string' && typeof window.VyasaAlgebra?.equivalent === 'function';
+  }
+
+  function correctAutomaticAnswer(q) {
+    if (!exactQuestion(q)) return Number(state.answers[q.id]) === q.answer;
+    try { return window.VyasaAlgebra.equivalent(state.answers[q.id], q.exact); }
+    catch (_) { return false; }
+  }
+
   function reviewStatus(q) {
     if (!answered(q)) { return { cls: "na", label: "Not answered" }; }
-    if (q.type === "mcq" || q.type === "ar") {
-      return Number(state.answers[q.id]) === q.answer ? { cls: "ok", label: "Correct" } : { cls: "no", label: "Incorrect" };
+    if (q.type === "mcq" || q.type === "ar" || exactQuestion(q)) {
+      return correctAutomaticAnswer(q) ? { cls: "ok", label: "Correct" } : { cls: "no", label: "Incorrect" };
     }
     return { cls: "sc", label: "Self-check" };
   }
@@ -846,8 +856,13 @@ var TOTAL_MARKS = 40;
       if (answered(q)) {
         html += '<div class="ct-rv-row"><span class="ct-rv-label">Your answer:</span><div class="ct-rv-ans">' + esc(state.answers[q.id]) + '</div></div>';
       }
+      if (exactQuestion(q)) {
+        html += '<div class="ct-rv-row"><span class="ct-rv-label">Accepted form:</span><div class="ct-rv-ans">' + esc(q.exact) + '</div></div>';
+      }
       var topicParts = chapterConfig.topicNames && q.topicMarks ? Object.keys(q.topicMarks) : [];
-      if (topicParts.length > 1) {
+      if (exactQuestion(q)) {
+        // The exact expression is scored automatically.
+      } else if (topicParts.length > 1) {
         var saved = state.awardedByTopic[q.id] || {};
         topicParts.forEach(function(part) {
           var max = q.topicMarks[part];
@@ -875,16 +890,17 @@ var TOTAL_MARKS = 40;
 
   function buildReview() {
     var auto = 0, inc = 0, unansA = 0;
+    var hasExact = QUESTIONS.some(exactQuestion);
     for (var i = 0; i < QUESTIONS.length; i++) {
       var q = QUESTIONS[i];
-      if (q.type === "mcq" || q.type === "ar") {
+      if (q.type === "mcq" || q.type === "ar" || exactQuestion(q)) {
         if (!answered(q)) { unansA++; }
-        else if (Number(state.answers[q.id]) === q.answer) { auto++; }
+        else if (correctAutomaticAnswer(q)) { auto++; }
         else { inc++; }
       }
     }
-    el.reviewSummary.innerHTML = '<div class="ct-rs-line">Section A was auto-scored: <strong>' + auto + '</strong> correct, <strong>' + inc + '</strong> incorrect' + (unansA ? ', <strong>' + unansA + '</strong> unanswered' : '') + '.</div>'
-      + '<div class="ct-rs-line">For Sections B to E, compare your answer with the model solution and use the mark scheme to award yourself marks. Be honest: self-assessment is only useful if it is strict.</div>';
+    el.reviewSummary.innerHTML = '<div class="ct-rs-line">' + (hasExact ? 'Multiple-choice and exact-answer questions' : 'Section A') + ' auto-scoring: <strong>' + auto + '</strong> correct, <strong>' + inc + '</strong> incorrect' + (unansA ? ', <strong>' + unansA + '</strong> unanswered' : '') + '.</div>'
+      + '<div class="ct-rs-line">For the remaining written questions, compare your answer with the model solution and award marks using the marking scheme.</div>';
     var list = "";
     for (var j = 0; j < QUESTIONS.length; j++) { list += reviewCardHTML(QUESTIONS[j], j); }
     el.reviewList.innerHTML = list;
@@ -916,9 +932,9 @@ var TOTAL_MARKS = 40;
     var autoMarks = 0, selfMarks = 0, cor = 0, inc = 0, una = 0;
     for (var i = 0; i < QUESTIONS.length; i++) {
       var q = QUESTIONS[i];
-      if (q.type === "mcq" || q.type === "ar") {
+      if (q.type === "mcq" || q.type === "ar" || exactQuestion(q)) {
         if (!answered(q)) { una++; }
-        else if (Number(state.answers[q.id]) === q.answer) { autoMarks += q.marks; cor++; }
+        else if (correctAutomaticAnswer(q)) { autoMarks += q.marks; cor++; }
         else { inc++; }
       } else {
         if (!answered(q)) { una++; }
@@ -942,8 +958,12 @@ var TOTAL_MARKS = 40;
     else { band = '<span class="ct-band sp">Start Again</span>'; msg = 'Do not be discouraged. Revise the chapter thoroughly, work through the Practice Paper step by step, and then come back to this test.'; }
     var timeUsed = TIME_LIMIT - state.timeLeft;
     var chips = '';
-    chips += '<div class="ct-rchip good"><div class="ct-rn">' + autoMarks + ' / 8</div><div class="ct-rl">Auto-scored &middot; Section A</div></div>';
-    chips += '<div class="ct-rchip"><div class="ct-rn">' + selfMarks + ' / 32</div><div class="ct-rl">Self-assessed &middot; Sections B to E</div></div>';
+    var autoTotal = QUESTIONS.reduce(function(sum, q) {
+      return sum + (q.type === 'mcq' || q.type === 'ar' || exactQuestion(q) ? q.marks : 0);
+    }, 0);
+    var selfTotal = TOTAL_MARKS - autoTotal;
+    chips += '<div class="ct-rchip good"><div class="ct-rn">' + autoMarks + ' / ' + autoTotal + '</div><div class="ct-rl">Automatically scored</div></div>';
+    chips += '<div class="ct-rchip"><div class="ct-rn">' + selfMarks + ' / ' + selfTotal + '</div><div class="ct-rl">Self-assessed</div></div>';
     chips += '<div class="ct-rchip good"><div class="ct-rn">' + cor + '</div><div class="ct-rl">Correct (auto)</div></div>';
     chips += '<div class="ct-rchip warn"><div class="ct-rn">' + inc + '</div><div class="ct-rl">Incorrect (auto)</div></div>';
     chips += '<div class="ct-rchip ' + (una > 0 ? "warn" : "good") + '"><div class="ct-rn">' + una + '</div><div class="ct-rl">Unanswered</div></div>';
@@ -952,19 +972,28 @@ var TOTAL_MARKS = 40;
     $('ctPct').textContent = pct + '%';
     $('ctBand').innerHTML = band;
     $('ctMsg').textContent = msg;
-    $('ctResultNote').innerHTML = 'Scoring method: Section A (' + autoMarks + '/8) were scored automatically. Sections B to E (' + selfMarks + '/32) reflect the marks you awarded yourself against the model solutions.';
+    $('ctResultNote').innerHTML = 'Automatic score: ' + autoMarks + '/' + autoTotal + '. Self-assessed score: ' + selfMarks + '/' + selfTotal + '.';
     $('ctResultGrid').innerHTML = chips;
     if (chapterConfig.topicNames) {
       var totals = {};
+      var subtopicsToRevisit = new Set();
       QUESTIONS.forEach(function(q) {
         var ids = Object.keys(q.topicMarks || {});
         ids.forEach(function(id) {
           if (!totals[id]) totals[id] = [0, 0];
           totals[id][1] += q.topicMarks[id];
-          if (!answered(q)) return;
-          if (q.type === 'mcq' || q.type === 'ar') totals[id][0] += Number(state.answers[q.id]) === q.answer ? q.topicMarks[id] : 0;
-          else if (ids.length === 1) totals[id][0] += Number(state.awarded[q.id] || 0);
-          else totals[id][0] += (state.awardedByTopic[q.id] || {})[id] || 0;
+          var earned = 0;
+          if (answered(q)) {
+            if (q.type === 'mcq' || q.type === 'ar' || exactQuestion(q)) earned = correctAutomaticAnswer(q) ? q.topicMarks[id] : 0;
+            else if (ids.length === 1) earned = Number(state.awarded[q.id] || 0);
+            else earned = (state.awardedByTopic[q.id] || {})[id] || 0;
+          }
+          totals[id][0] += earned;
+          if (earned < q.topicMarks[id] && chapterConfig.subtopics) {
+            (q.subtopicIds || []).filter(function(subtopic) {
+              return subtopic.startsWith(id + '.');
+            }).forEach(function(subtopic) { subtopicsToRevisit.add(subtopic); });
+          }
         });
       });
       var report = $('testTopicResults');
@@ -975,6 +1004,12 @@ var TOTAL_MARKS = 40;
       report.textContent = summary + (revision.length ? ' · Review: ' + revision.map(function(id) {
         return chapterConfig.topicNames[id];
       }).join(', ') : '');
+      var diagnostic = $('testSubtopicResults');
+      if (diagnostic && chapterConfig.subtopics) {
+        diagnostic.textContent = subtopicsToRevisit.size
+          ? 'Revisit the subtopics associated with missed marks: ' + Array.from(subtopicsToRevisit, function(id) { return chapterConfig.subtopics[id]; }).join('; ') + '.'
+          : 'Full marks across the assessed topics.';
+      }
     } else {
       var byTopic = {};
       QUESTIONS.forEach(function(q) {

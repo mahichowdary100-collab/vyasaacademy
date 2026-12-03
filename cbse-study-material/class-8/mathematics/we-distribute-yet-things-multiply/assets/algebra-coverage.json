@@ -1,0 +1,181 @@
+{
+  "topics": [
+    {
+      "id": "A01",
+      "title": "Distributive property",
+      "section": "6.1",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "A01.1": "Addition and arrays",
+        "A01.2": "Subtraction and reversed order",
+        "A01.3": "Terms, signs and prerequisites"
+      }
+    },
+    {
+      "id": "A02",
+      "title": "Product increments and decrements",
+      "section": "6.1",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "A02.1": "Unit changes",
+        "A02.2": "Signed or unequal changes",
+        "A02.3": "Unchanged-product condition"
+      }
+    },
+    {
+      "id": "A03",
+      "title": "Identities and equivalent expressions",
+      "section": "6.1",
+      "bank": 10,
+      "quiz": 2,
+      "test": 2,
+      "subtopics": {
+        "A03.1": "Identity versus equation",
+        "A03.2": "Proof and counterexample"
+      }
+    },
+    {
+      "id": "A04",
+      "title": "Identity 1 and multiplication grids",
+      "section": "6.1",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A04.1": "Four products",
+        "A04.2": "Grid entries and dimensions",
+        "A04.3": "Common-term products"
+      }
+    },
+    {
+      "id": "A05",
+      "title": "Multiplication and simplification",
+      "section": "6.1",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A05.1": "Coefficients, signs and powers",
+        "A05.2": "Distribute to every term",
+        "A05.3": "Collect like terms and cubing"
+      }
+    },
+    {
+      "id": "A06",
+      "title": "Fast multiplication",
+      "section": "6.1",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "A06.1": "Multiply by 11",
+        "A06.2": "Multiply by 101, 1001 and other shifted sums",
+        "A06.3": "Multiply by 99, 999 and other shifted differences",
+        "A06.4": "Multiplication by parts and historical attribution"
+      }
+    },
+    {
+      "id": "A07",
+      "title": "Identity 1A — Square of a sum",
+      "section": "6.2",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A07.1": "Algebraic expansion",
+        "A07.2": "Four-region visual proof",
+        "A07.3": "Fast squaring and sign of 2ab"
+      }
+    },
+    {
+      "id": "A08",
+      "title": "Identity 1B — Square of a difference",
+      "section": "6.2",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A08.1": "Algebra and signed substitution",
+        "A08.2": "Strip overlap visual proof",
+        "A08.3": "Fast squaring and reversed differences"
+      }
+    },
+    {
+      "id": "A09",
+      "title": "Identity 1C — Difference of squares",
+      "section": "6.2",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A09.1": "Algebraic cancellation",
+        "A09.2": "Cut-and-rearrange proof",
+        "A09.3": "Midpoint shortcut and reverse factoring"
+      }
+    },
+    {
+      "id": "A10",
+      "title": "Pattern investigations",
+      "section": "6.2–6.4",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "A10.1": "Sum and difference of squares of sums",
+        "A10.2": "Higher-power telescoping",
+        "A10.3": "Consecutive squares and residues",
+        "A10.4": "Growing tile and dot patterns"
+      }
+    },
+    {
+      "id": "A11",
+      "title": "Mind the Mistake, Mend the Mistake",
+      "section": "6.3",
+      "bank": 8,
+      "quiz": 2,
+      "test": 2,
+      "subtopics": {
+        "A11.1": "Missing distribution and cross-products",
+        "A11.2": "Invalid collecting, signs and powers"
+      }
+    },
+    {
+      "id": "A12",
+      "title": "Alternative methods and applications",
+      "section": "6.4",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "A12.1": "Calendar diagonal products",
+        "A12.2": "Area decompositions and borders",
+        "A12.3": "Fixed-sum products and alternative squaring"
+      }
+    },
+    {
+      "id": "A13",
+      "title": "Textbook reasoning and puzzles",
+      "section": "6.4; Puzzle Time",
+      "bank": 4,
+      "quiz": 1,
+      "test": 1,
+      "subtopics": {
+        "A13.1": "Coin Conjoin",
+        "A13.2": "Math Talk and multiple representations"
+      }
+    }
+  ],
+  "unmapped": {
+    "Question bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}
