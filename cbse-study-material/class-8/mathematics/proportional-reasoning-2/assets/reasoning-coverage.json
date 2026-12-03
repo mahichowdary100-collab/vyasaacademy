@@ -1,0 +1,153 @@
+{
+  "topics": [
+    {
+      "id": "P01",
+      "title": "Ratio, proportion and Rule of Three",
+      "reference": "3.1",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "P01.1": "Order, units and simplification",
+        "P01.2": "Recipe equivalence and cross-products",
+        "P01.3": "Rule of Three and constant quotient"
+      }
+    },
+    {
+      "id": "P02",
+      "title": "Maps and representative fractions",
+      "reference": "3.2",
+      "bank": 18,
+      "quiz": 4,
+      "test": 5,
+      "subtopics": {
+        "P02.1": "RF and matching units",
+        "P02.2": "Map distance from ground distance",
+        "P02.3": "Ground distance from map distance",
+        "P02.4": "Compare scales and distinguish geographic from travel distance"
+      }
+    },
+    {
+      "id": "P03",
+      "title": "Ratios with several terms",
+      "reference": "3.3",
+      "bank": 14,
+      "quiz": 3,
+      "test": 3,
+      "subtopics": {
+        "P03.1": "Ordered terms and HCF",
+        "P03.2": "One common factor and missing quantities",
+        "P03.3": "Recipe and mixture totals"
+      }
+    },
+    {
+      "id": "P04",
+      "title": "Sharing and reverse distribution",
+      "reference": "3.4",
+      "bank": 18,
+      "quiz": 3,
+      "test": 5,
+      "subtopics": {
+        "P04.1": "Split a whole and check the sum",
+        "P04.2": "Find a total from a known share",
+        "P04.3": "Use the difference of ratio weights"
+      }
+    },
+    {
+      "id": "P05",
+      "title": "Angles, sides, coins and commerce",
+      "reference": "3.4",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "P05.1": "Geometry and triangle construction",
+        "P05.2": "Coin counts, values and commercial splits"
+      }
+    },
+    {
+      "id": "P06",
+      "title": "Construct a pie chart",
+      "reference": "3.5",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "P06.1": "Totals, fractions and percentages",
+        "P06.2": "Central angles from quantities",
+        "P06.3": "Draw and label consecutive sectors"
+      }
+    },
+    {
+      "id": "P07",
+      "title": "Read a pie chart",
+      "reference": "3.5",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "P07.1": "Read and compare sectors",
+        "P07.2": "Reconstruct totals and missing angles",
+        "P07.3": "Convert sectors to hours and counts"
+      }
+    },
+    {
+      "id": "P08",
+      "title": "Inverse proportions and tables",
+      "reference": "3.6",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "P08.1": "Constant product and checking a table",
+        "P08.2": "Reciprocal scaling",
+        "P08.3": "Complete an unknown pair"
+      }
+    },
+    {
+      "id": "P09",
+      "title": "Workers, speed, pumps and supplies",
+      "reference": "3.6",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "P09.1": "Workforce, pumps and fixed resources",
+        "P09.2": "Speed, duration and fixed distance",
+        "P09.3": "Consumption, supplies, budgets and arrangements"
+      }
+    },
+    {
+      "id": "P10",
+      "title": "Combined work rates",
+      "reference": "3.6",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "P10.1": "Convert solo time to one-job rate",
+        "P10.2": "Add rates and identify time, work or rate"
+      }
+    },
+    {
+      "id": "P11",
+      "title": "Select a model and its assumptions",
+      "reference": "3.6",
+      "bank": 4,
+      "quiz": 1,
+      "test": 1,
+      "subtopics": {
+        "P11.1": "Direct, inverse and neither, with the quantity held fixed"
+      }
+    }
+  ],
+  "unmapped": {
+    "Question bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}

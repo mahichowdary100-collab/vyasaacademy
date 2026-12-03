@@ -1,0 +1,25 @@
+.pr-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:1rem}
+.alg-example {padding:1rem 1.2rem;background:#f1f8fd;border:1px solid #b6cedf;border-radius:.7rem;margin:.9rem 0;color:#15314a}
+.pr-answer {padding:.7rem .9rem;background:#eaf6f2;border-inline-start:4px solid #247866;color:#133b37;white-space:pre-line;overflow-wrap:anywhere}
+.pr-controls {display:flex;flex-wrap:wrap;gap:.65rem;align-items:end;margin:.8rem 0}
+.pr-controls label {display:grid;gap:.3rem;min-width:0;max-width:100%;color:#102e42}
+.pr-controls input,.pr-controls select,.pr-controls button,.square-note button {padding:.55rem .75rem;border:1px solid #597c94;border-radius:.45rem;background:#fff;color:#153b57;max-width:100%;min-height:44px;font:inherit}
+.pr-controls button:not([disabled]),.square-note button:not([disabled]) {cursor:pointer}
+.pr-controls button[disabled] {opacity:.65}
+.pr-controls button[aria-pressed=true],.pr-controls button:hover:not([disabled]) {background:#e0eff8}
+.pr-controls :focus-visible {outline:3px solid #0a70a7;outline-offset:2px}
+.pr-canvas {display:block;width:min(100%,48rem);height:auto;aspect-ratio:750/380;background:#f4f9fd;border:1px solid #adc6d7;border-radius:.65rem;margin:1rem 0}
+.pr-figure {margin:.8rem 0}
+.pr-figure img,.pr-assess img {display:block;max-width:100%;height:auto;border-radius:.6rem;border:1px solid #b6cedf}
+.pr-assess img,#question-bank-app [data-question] > img {width:min(100%,24rem);height:auto;aspect-ratio:40/21;object-fit:contain}
+.pr-scroll,.alg-scroll {overflow-x:auto;margin-bottom:.6rem}
+.pr-scroll table {width:max-content;min-width:min(100%,30rem);border-collapse:collapse}
+.pr-scroll :is(th,td) {padding:.4rem .75rem;border:1px solid #bed2df;text-align:left}
+.pr-scroll th {background:#edf6fb}
+#question-bank-app .square-note-tools > label {min-width:0;max-width:100%;display:flex;flex-wrap:wrap;gap:.25rem .5rem;align-items:center}
+#question-bank-app .square-note-tools select,#question-bank-app .square-note-tools input[type=search] {min-width:0;max-width:100%;width:min(17rem,100%)}
+#question-bank-app article {min-width:0;overflow-wrap:anywhere}
+#question-bank-app pre {white-space:pre-wrap}
+@media print {.pr-controls,.square-tabs,.square-note button {display:none!important}.alg-example,figure {break-inside:avoid}.alg-example,.pr-answer {color:#000;background:white}}
+
+@media print { body[data-print-certificate] [data-reasoning-game] > :not(.pr-certificate) {display:none!important} body[data-print-certificate] .pr-certificate {display:block!important;border:2px solid #163e54;padding:2rem} }
