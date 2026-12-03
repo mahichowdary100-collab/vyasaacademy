@@ -1,0 +1,166 @@
+{
+  "topics": [
+    {
+      "id": "P01",
+      "title": "Similarity and image scaling",
+      "section": "7.1",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "P01.1": "Aspect ratio and orientation",
+        "P01.2": "Uniform scale and distortion"
+      }
+    },
+    {
+      "id": "P02",
+      "title": "Multiplicative and additive change",
+      "section": "7.1, 7.4",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "P02.1": "Common multiplier",
+        "P02.2": "Equal additions and age differences"
+      }
+    },
+    {
+      "id": "P03",
+      "title": "Ratios and their interpretation",
+      "section": "7.2",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "P03.1": "Order and ratio notation",
+        "P03.2": "Part-to-part and part-to-whole",
+        "P03.3": "Brick patterns and body measurements"
+      }
+    },
+    {
+      "id": "P04",
+      "title": "Equivalent ratios and simplest form",
+      "section": "7.3",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "P04.1": "HCF reduction",
+        "P04.2": "Equivalent integer ratios",
+        "P04.3": "Same-unit normalisation"
+      }
+    },
+    {
+      "id": "P05",
+      "title": "Comparing ratios and proportions",
+      "section": "7.3–7.4",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "P05.1": "Proportion notation",
+        "P05.2": "Cross-product comparison",
+        "P05.3": "Unit comparison and density"
+      }
+    },
+    {
+      "id": "P06",
+      "title": "Missing terms and scaling factors",
+      "section": "7.4",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "P06.1": "Missing positions",
+        "P06.2": "Fractional scale factors"
+      }
+    },
+    {
+      "id": "P07",
+      "title": "Cross multiplication and Rule of Three",
+      "section": "7.4",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "P07.1": "Derive and use ad=bc",
+        "P07.2": "Trairasika roles",
+        "P07.3": "Check aligned quantities and units"
+      }
+    },
+    {
+      "id": "P08",
+      "title": "Unitary method and applications",
+      "section": "7.4",
+      "bank": 12,
+      "quiz": 3,
+      "test": 3,
+      "subtopics": {
+        "P08.1": "One-unit rate",
+        "P08.2": "Constant rate in transport and supply",
+        "P08.3": "Recipes and value comparisons"
+      }
+    },
+    {
+      "id": "P09",
+      "title": "Mixtures and concentrations",
+      "section": "7.4–7.5",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "P09.1": "Lemonade scaling",
+        "P09.2": "Filter coffee and concentration",
+        "P09.3": "Change one component"
+      }
+    },
+    {
+      "id": "P10",
+      "title": "Non-proportional reasoning",
+      "section": "7.4, 7.6",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "P10.1": "Age or fixed offset",
+        "P10.2": "Variable unit price and inverse time",
+        "P10.3": "Binairo constraints and verification"
+      }
+    },
+    {
+      "id": "P11",
+      "title": "Sharing in a given ratio",
+      "section": "7.5",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "P11.1": "Total parts and two shares",
+        "P11.2": "Reverse from a known share",
+        "P11.3": "Countable objects and multi-part extension"
+      }
+    },
+    {
+      "id": "P12",
+      "title": "Unit conversions",
+      "section": "7.6",
+      "bank": 10,
+      "quiz": 3,
+      "test": 3,
+      "subtopics": {
+        "P12.1": "Length, mass and capacity",
+        "P12.2": "Time and area",
+        "P12.3": "Land and temperature conversion"
+      }
+    }
+  ],
+  "unmapped": {
+    "Question bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}

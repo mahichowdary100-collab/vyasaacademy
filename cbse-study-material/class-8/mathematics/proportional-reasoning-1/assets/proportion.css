@@ -1,0 +1,34 @@
+.square-page{--ink:#10213c;--blue:#135e60;--wash:#edf7f7}
+.square-hero{background:#e8f5f5}
+.square-toc{position:static;max-height:none}
+.alg-example{padding:.65rem .9rem;margin:.55rem 0;border:1px solid #c6dce2;border-radius:.7rem;background:#fbfefe}
+.alg-example[open]{border-inline-start:4px solid #176f68}
+.alg-example summary{cursor:pointer;line-height:1.5}
+.alg-figure{margin:1.25rem 0}
+.alg-figure img{width:100%;height:auto;border-radius:.7rem}
+.alg-figure figcaption{padding:.4rem}
+.alg-scroll{max-width:100%;overflow:auto}
+.alg-scroll table{width:100%;border-collapse:collapse}
+.alg-scroll :is(th,td){padding:.5rem .65rem;text-align:start;border-bottom:1px solid #c6dce2}
+.alg-output{overflow-wrap:anywhere}
+.alg-tools{display:flex;flex-wrap:wrap;gap:.7rem 1rem;align-items:flex-end;margin:1rem 0}
+.alg-tools label{display:grid;gap:.2rem;min-inline-size:0;max-inline-size:100%}
+.alg-tools :is(input,select,button){min-inline-size:0;max-inline-size:100%}
+#question-bank-app .square-note-tools :is(input,select,label,button){min-inline-size:0;max-inline-size:100%}
+@page{size:A4;margin:15mm}
+@media print{.alg-example,.alg-figure{break-inside:avoid}}
+.alg-output[aria-label]{background:#f0f7f8;padding:.5rem;border-radius:.4rem;white-space:pre-wrap}
+.alg-notes-tools progress{width:min(9rem,100%)}
+.alg-notes-tools p:empty{display:none}
+.alg-figure a{display:block}
+@media(min-width:1024px){.square-page .square-toc:not([open]){position:sticky;top:4.7rem;z-index:2}}
+@media print{.alg-topic-nav{display:none!important}}
+.prop-lab canvas{display:block;width:min(100%,42rem);height:auto;border-radius:.75rem;background:#ecf7f6}
+.square-page .prop-board{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.3rem;width:min(100%,22rem);margin-block:1rem}
+.square-page .prop-board button{padding:0;min-height:0;aspect-ratio:1;border-radius:.4rem;font-size:1.2rem;font-weight:700}
+.square-page .prop-board button:disabled{opacity:1;background:#d4e8ee;color:#173552}
+.square-page .prop-board button[data-value="1"]:not(:disabled){background:#e7f8f0}
+.square-page .prop-board button[data-value="0"]:not(:disabled){background:#fbefd4}
+.prop-game canvas{display:block;width:min(100%,48rem);height:auto;border-radius:.7rem;margin:1rem 0}
+.prop-game [hidden]{display:none!important}
+.bank-text-model{white-space:pre-wrap;overflow-wrap:anywhere;padding:.65rem;background:#eef7f5;border-radius:.5rem}

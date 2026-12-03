@@ -83,6 +83,12 @@
     let selfCheck=null;
     actions.append(hintToggle,answerToggle,bookmark);
     card.append(detail,prompt);
+    if (config?.showTextModels && q.visual) {
+      const model=make("pre",q.visual);
+      model.className="bank-text-model";
+      model.setAttribute("aria-label","Problem data");
+      card.append(model);
+    }
     if (q.image?.src && q.image.alt) {
       const image=make("img");
       image.src=q.image.src;
@@ -113,9 +119,9 @@
       const label=make("label","Your answer"), input=make("input");
       const submit=make("button","Check answer");
       input.type="text";
-      input.inputMode="numeric";
+      input.inputMode=config?.compareBlank ? "text" : "numeric";
       input.autocomplete="off";
-      input.maxLength=24;
+      input.maxLength=config?.compareBlank ? 52 : 24;
       input.value=state[q.id]?.answer ?? "";
       prompt.id="bank-prompt-"+q.id;
       input.setAttribute("aria-describedby",prompt.id);
@@ -127,6 +133,11 @@
         if (!answer) {
           feedback.textContent="Enter your answer first.";
           input.focus();
+          return;
+        }
+        if (config?.compareBlank) {
+          try { recordResult(q,config.compareBlank(answer,q.blankAnswer),feedback,answer); }
+          catch (error) { feedback.textContent=error.message; input.focus(); }
           return;
         }
         const number=readWholeNumber(answer);
