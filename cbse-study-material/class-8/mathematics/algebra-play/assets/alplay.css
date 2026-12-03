@@ -1,0 +1,53 @@
+.ap-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:1rem}
+.alg-example {padding:1rem 1.2rem;background:#f1f8fd;border:1px solid #b6cedf;border-radius:.7rem;margin:.9rem 0;color:#15314a}
+.ap-answer {padding:.7rem .9rem;background:#eaf6f2;border-inline-start:4px solid #247866;color:#133b37;white-space:pre-line;overflow-wrap:anywhere}
+.ap-controls {display:flex;flex-wrap:wrap;gap:.65rem;align-items:end;margin:.8rem 0}
+.ap-controls label {display:grid;gap:.3rem;min-width:0;max-width:100%;color:#102e42}
+.ap-controls input,.ap-controls select,.ap-controls button,.square-note button {padding:.55rem .75rem;border:1px solid #597c94;border-radius:.45rem;background:#fff;color:#153b57;max-width:100%;min-height:44px;font:inherit}
+.ap-controls button:not([disabled]),.square-note button:not([disabled]) {cursor:pointer}
+.ap-controls button[disabled] {opacity:.65}
+.ap-controls button[aria-pressed=true],.ap-controls button:hover:not([disabled]) {background:#e0eff8}
+.ap-controls :focus-visible {outline:3px solid #0a70a7;outline-offset:2px}
+.ap-canvas {display:block;width:min(100%,48rem);height:auto;aspect-ratio:750/380;background:#f4f9fd;border:1px solid #adc6d7;border-radius:.65rem;margin:1rem 0}
+.ap-figure {margin:.8rem 0}
+.ap-figure img,.ap-assess img {display:block;max-width:100%;height:auto;border-radius:.6rem;border:1px solid #b6cedf}
+.ap-assess img,#question-bank-app [data-question] > img {width:min(100%,24rem);height:auto;aspect-ratio:40/21;object-fit:contain}
+.ap-scroll,.alg-scroll {overflow-x:auto;margin-bottom:.6rem}
+.ap-scroll table {width:max-content;min-width:min(100%,30rem);border-collapse:collapse}
+.ap-scroll :is(th,td) {padding:.4rem .75rem;border:1px solid #bed2df;text-align:left}
+.ap-scroll th {background:#edf6fb}
+#question-bank-app .square-note-tools > label {min-width:0;max-width:100%;display:flex;flex-wrap:wrap;gap:.25rem .5rem;align-items:center}
+#question-bank-app .square-note-tools select,#question-bank-app .square-note-tools input[type=search] {min-width:0;max-width:100%;width:min(17rem,100%)}
+#question-bank-app article {min-width:0;overflow-wrap:anywhere}
+#question-bank-app pre {white-space:pre-wrap}
+@media print {.ap-controls,.square-tabs,.square-note button {display:none!important}.alg-example,figure {break-inside:avoid}.alg-example,.ap-answer {color:#000;background:white}}
+
+@media print { body[data-print-certificate] [data-alplay-game] > :not(.ap-certificate) {display:none!important} body[data-print-certificate] .ap-certificate {display:block!important;border:2px solid #163e54;padding:2rem} }
+
+.ap-pyramid {display:grid;gap:.3rem;padding:.5rem;min-width:max-content}
+.ap-pyramid .ap-row {display:flex;gap:.3rem;justify-content:center}
+.ap-pyramid .ap-cell {display:grid;place-items:center;min-width:3.2rem;padding:.4rem .65rem;min-height:2.6rem;border-radius:.45rem;border:1px solid #3e6c92;background:#d7edf5;font-variant-numeric:tabular-nums;color:#183a55}
+[data-lab] table {border-collapse:collapse;margin:.65rem 0}
+[data-lab] :is(th,td) {border:1px solid #adc6dc;padding:.45rem .7rem;text-align:left}
+[data-lab] thead {background:#eaf4f9}
+[data-lab] tr[data-best] {background:#d9f4e7}
+
+@media print { body[data-print-certificate] [data-alplay-game] > :not(.ap-certificate) {display:none!important} body[data-print-certificate] .ap-certificate {display:block!important;border:2px solid #163e54;padding:2rem} }
+
+.ap-tiles {display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.7rem 0}
+.ap-tiles button {min-width:2.8rem}
+.ap-tiles [data-slot] {border-style:dashed;background:#edf6fa}
+.ap-tiles [aria-pressed=true] {background:#d5f4e5}
+.ap-tiles button:focus-visible {outline:3px solid #145889;outline-offset:2px}
+.ap-weight-graph {display:block;width:min(100%,40rem);aspect-ratio:2/1;height:auto;background:#f2f8fc;border:1px solid #a8c5d8;border-radius:.7rem;margin:.65rem 0}
+
+.ap-search label {display:block;margin:.4rem 0}
+.ap-search input,.ap-search progress {width:min(100%,25rem)}
+.ap-search input {font:inherit;padding:.45rem .65rem;border:1px solid #68859c;border-radius:.45rem}
+.ap-search progress {accent-color:#217465}
+.ap-contents:not([open]) {position:sticky;top:4.1rem;z-index:1}
+.ap-contents[open] {position:static}
+.alg-example summary {font-weight:700;cursor:pointer}
+@media print {.ap-search,.ap-contents {display:none!important}}
+
+.ap-pyramid button.ap-cell[aria-pressed=true] {background:#c8ede0;border-color:#336e59}

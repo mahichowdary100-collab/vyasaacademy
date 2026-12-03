@@ -1,0 +1,153 @@
+{
+  "topics": [
+    {
+      "id": "A01",
+      "title": "Algebraic representation and reasoning",
+      "reference": "6.1",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "A01.1": "Translate and simplify",
+        "A01.2": "Verify examples versus general proof"
+      }
+    },
+    {
+      "id": "A02",
+      "title": "Number tricks and constant results",
+      "reference": "6.2",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A02.1": "Track operations",
+        "A02.2": "Explain cancellation",
+        "A02.3": "Design and test a trick"
+      }
+    },
+    {
+      "id": "A03",
+      "title": "Reverse operations and date tricks",
+      "reference": "6.2",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "A03.1": "Undo affine operations",
+        "A03.2": "Place-value encoding and valid dates"
+      }
+    },
+    {
+      "id": "A04",
+      "title": "Number pyramids and missing entries",
+      "reference": "6.3",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A04.1": "Build rows from adjacent sums",
+        "A04.2": "Work backwards by subtraction",
+        "A04.3": "Solve for a missing letter-number"
+      }
+    },
+    {
+      "id": "A05",
+      "title": "Pyramid generalisation and sequences",
+      "reference": "6.3",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A05.1": "Three- and four-row coefficients",
+        "A05.2": "Growing coefficient rows",
+        "A05.3": "Virahāṅka-Fibonacci shift"
+      }
+    },
+    {
+      "id": "A06",
+      "title": "Calendar Magic and grids",
+      "reference": "6.4",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A06.1": "Use grid strides",
+        "A06.2": "Recover a 2 × 2 block",
+        "A06.3": "Generalise to other shapes"
+      }
+    },
+    {
+      "id": "A07",
+      "title": "Algebra Grids and shape puzzles",
+      "reference": "6.4",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A07.1": "Translate shapes into equations",
+        "A07.2": "Eliminate or substitute",
+        "A07.3": "Verify all row and column clues"
+      }
+    },
+    {
+      "id": "A08",
+      "title": "Largest product and digit arrangements",
+      "reference": "6.5",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A08.1": "Enumerate without leading zero",
+        "A08.2": "Compare products with fixed multiplier",
+        "A08.3": "Prove the best arrangement and handle ties"
+      }
+    },
+    {
+      "id": "A09",
+      "title": "Digit reversal and divisibility",
+      "reference": "6.6",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "A09.1": "Place value and reversal",
+        "A09.2": "Difference and divisibility by 9",
+        "A09.3": "Sum and divisibility by 11"
+      }
+    },
+    {
+      "id": "A10",
+      "title": "Cyclic digits and repeated blocks",
+      "reference": "6.6",
+      "bank": 12,
+      "quiz": 3,
+      "test": 3,
+      "subtopics": {
+        "A10.1": "Cyclic sum, 37, 3 and 111",
+        "A10.2": "Repeated blocks and the factor 1001",
+        "A10.3": "Leading zeros and inverse checks"
+      }
+    },
+    {
+      "id": "A11",
+      "title": "Word puzzles and investigations",
+      "reference": "6.6",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "A11.1": "Model unknowns and constraints",
+        "A11.2": "Sequences, fees and generalisation"
+      }
+    }
+  ],
+  "unmapped": {
+    "Question bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}
