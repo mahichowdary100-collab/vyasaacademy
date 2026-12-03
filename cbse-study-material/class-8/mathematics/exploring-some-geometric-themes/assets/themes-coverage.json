@@ -1,0 +1,183 @@
+{
+  "topics": [
+    {
+      "id": "G01",
+      "title": "Fractals and self-similarity",
+      "reference": "4.1",
+      "bank": 8,
+      "quiz": 2,
+      "test": 2,
+      "subtopics": {
+        "G01.1": "Repeated rules and self-similarity",
+        "G01.2": "Natural examples and limits"
+      }
+    },
+    {
+      "id": "G02",
+      "title": "Sierpinski Carpet",
+      "reference": "4.1",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "G02.1": "Construction and remaining square count",
+        "G02.2": "New and total holes",
+        "G02.3": "Scale factor and remaining area"
+      }
+    },
+    {
+      "id": "G03",
+      "title": "Sierpinski Gasket",
+      "reference": "4.1",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "G03.1": "Midpoint construction and retained triangles",
+        "G03.2": "New and total holes",
+        "G03.3": "Side and area scaling"
+      }
+    },
+    {
+      "id": "G04",
+      "title": "Koch Snowflake",
+      "reference": "4.1",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "G04.1": "Outward replacement and side count",
+        "G04.2": "Length of one segment",
+        "G04.3": "Perimeter growth and bounded area"
+      }
+    },
+    {
+      "id": "G05",
+      "title": "Fractals in art and architecture",
+      "reference": "4.1",
+      "bank": 4,
+      "quiz": 1,
+      "test": 1,
+      "subtopics": {
+        "G05.1": "Recognise repeated scale in documented examples"
+      }
+    },
+    {
+      "id": "G06",
+      "title": "Visualise solids and their properties",
+      "reference": "4.2",
+      "bank": 10,
+      "quiz": 2,
+      "test": 2,
+      "subtopics": {
+        "G06.1": "Profiles change with viewpoint",
+        "G06.2": "Faces, edges and vertices"
+      }
+    },
+    {
+      "id": "G07",
+      "title": "Prisms, pyramids and other solids",
+      "reference": "4.2",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "G07.1": "n-sided prism counts",
+        "G07.2": "n-sided pyramid counts",
+        "G07.3": "Tetrahedron, octahedron and curved solids"
+      }
+    },
+    {
+      "id": "G08",
+      "title": "Cube and cuboid nets",
+      "reference": "4.2",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "G08.1": "Connectivity, hinges and square rotations",
+        "G08.2": "Validity, overlap and eleven free cube nets",
+        "G08.3": "Cuboid face dimensions and flaps"
+      }
+    },
+    {
+      "id": "G09",
+      "title": "Nets of other solids",
+      "reference": "4.2",
+      "bank": 10,
+      "quiz": 2,
+      "test": 2,
+      "subtopics": {
+        "G09.1": "Polygonal solids and matching seams",
+        "G09.2": "Cylinders, cones and sphere limitation"
+      }
+    },
+    {
+      "id": "G10",
+      "title": "Shortest surface paths",
+      "reference": "4.2",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "G10.1": "Unfolding preserves length",
+        "G10.2": "Candidate paths and checking the net",
+        "G10.3": "Compare exact lengths on a cuboid"
+      }
+    },
+    {
+      "id": "G11",
+      "title": "Orthogonal projections",
+      "reference": "4.2",
+      "bank": 8,
+      "quiz": 1,
+      "test": 2,
+      "subtopics": {
+        "G11.1": "Project points, lines and planes and track loss of length"
+      }
+    },
+    {
+      "id": "G12",
+      "title": "Front, top and side views",
+      "reference": "4.2",
+      "bank": 8,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "G12.1": "Project and label silhouettes",
+        "G12.2": "Reconstruct stacks and account for hidden cubes"
+      }
+    },
+    {
+      "id": "G13",
+      "title": "Isometric drawings",
+      "reference": "4.2",
+      "bank": 8,
+      "quiz": 1,
+      "test": 3,
+      "subtopics": {
+        "G13.1": "Equal projected axis units and isometric grid construction"
+      }
+    },
+    {
+      "id": "G14",
+      "title": "Spatial reasoning and optical illusions",
+      "reference": "4.2",
+      "bank": 4,
+      "quiz": 1,
+      "test": 1,
+      "subtopics": {
+        "G14.1": "Local appearance versus global 3D consistency"
+      }
+    }
+  ],
+  "unmapped": {
+    "Question bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}
