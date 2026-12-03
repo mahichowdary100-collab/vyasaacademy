@@ -539,6 +539,7 @@ var TOTAL_MARKS = 40;
     answers: {},
     marked: {},
     awarded: {},
+    awardedByTopic: {},
     timeLeft: TIME_LIMIT,
     current: 0,
     timerId: null,
@@ -845,12 +846,27 @@ var TOTAL_MARKS = 40;
       if (answered(q)) {
         html += '<div class="ct-rv-row"><span class="ct-rv-label">Your answer:</span><div class="ct-rv-ans">' + esc(state.answers[q.id]) + '</div></div>';
       }
-      var sel = state.awarded[q.id] !== undefined ? Number(state.awarded[q.id]) : 0;
-      html += '<div class="ct-selfsel"><label for="aw-' + q.id + '">Award yourself marks (out of ' + q.marks + '):</label><select id="aw-' + q.id + '">';
-      for (var m = 0; m <= q.marks; m++) {
-        html += '<option value="' + m + '"' + (m === sel ? " selected" : "") + '>' + m + ' / ' + q.marks + '</option>';
+      var topicParts = chapterConfig.topicNames && q.topicMarks ? Object.keys(q.topicMarks) : [];
+      if (topicParts.length > 1) {
+        var saved = state.awardedByTopic[q.id] || {};
+        topicParts.forEach(function(part) {
+          var max = q.topicMarks[part];
+          var id = 'aw-' + q.id + '-' + part;
+          html += '<div class="ct-selfsel"><label for="' + id + '">Award marks for ' + esc(chapterConfig.topicNames[part]) + ':</label>'
+            + '<select id="' + id + '" data-award-question="' + q.id + '" data-award-topic="' + part + '">';
+          for (var i = 0; i <= max; i++) {
+            html += '<option value="' + i + '"' + (i === (saved[part] || 0) ? ' selected' : '') + '>' + i + ' / ' + max + '</option>';
+          }
+          html += '</select></div>';
+        });
+      } else {
+        var sel = state.awarded[q.id] !== undefined ? Number(state.awarded[q.id]) : 0;
+        html += '<div class="ct-selfsel"><label for="aw-' + q.id + '">Award yourself marks (out of ' + q.marks + '):</label><select id="aw-' + q.id + '">';
+        for (var m = 0; m <= q.marks; m++) {
+          html += '<option value="' + m + '"' + (m === sel ? " selected" : "") + '>' + m + ' / ' + q.marks + '</option>';
+        }
+        html += '</select></div>';
       }
-      html += '</select></div>';
     }
     html += '<div class="ct-rv-sol"><span class="ct-rv-label">Model solution &amp; mark scheme</span>' + q.solution + '</div>';
     html += '</div>';
@@ -881,8 +897,15 @@ var TOTAL_MARKS = 40;
     for (var i = 0; i < selfs.length; i++) {
       (function (sel) {
         sel.addEventListener('change', function () {
-          var id = sel.id.replace('aw-', '');
-          state.awarded[id] = Number(sel.value);
+          var id = sel.dataset.awardQuestion || sel.id.replace('aw-', '');
+          if (sel.dataset.awardTopic) {
+            var parts = state.awardedByTopic[id] || {};
+            parts[sel.dataset.awardTopic] = Number(sel.value);
+            state.awardedByTopic[id] = parts;
+            state.awarded[id] = Object.values(parts).reduce(function(sum, value) { return sum + value; }, 0);
+          } else {
+            state.awarded[id] = Number(sel.value);
+          }
         });
       })(selfs[i]);
     }
@@ -931,17 +954,40 @@ var TOTAL_MARKS = 40;
     $('ctMsg').textContent = msg;
     $('ctResultNote').innerHTML = 'Scoring method: Section A (' + autoMarks + '/8) were scored automatically. Sections B to E (' + selfMarks + '/32) reflect the marks you awarded yourself against the model solutions.';
     $('ctResultGrid').innerHTML = chips;
-    var byTopic = {};
-    QUESTIONS.forEach(function(q) {
-      if (!byTopic[q.topic]) byTopic[q.topic] = [0,0];
-      byTopic[q.topic][1] += q.marks;
-      if (answered(q)) {
-        byTopic[q.topic][0] += q.type === "mcq" ? (Number(state.answers[q.id]) === q.answer ? q.marks : 0) : Number(state.awarded[q.id] || 0);
-      }
-    });
-    $('testTopicResults').textContent = Object.keys(byTopic).map(function(topic) {
-      return topic + " " + byTopic[topic].join("/");
-    }).join(" · ");
+    if (chapterConfig.topicNames) {
+      var totals = {};
+      QUESTIONS.forEach(function(q) {
+        var ids = Object.keys(q.topicMarks || {});
+        ids.forEach(function(id) {
+          if (!totals[id]) totals[id] = [0, 0];
+          totals[id][1] += q.topicMarks[id];
+          if (!answered(q)) return;
+          if (q.type === 'mcq' || q.type === 'ar') totals[id][0] += Number(state.answers[q.id]) === q.answer ? q.topicMarks[id] : 0;
+          else if (ids.length === 1) totals[id][0] += Number(state.awarded[q.id] || 0);
+          else totals[id][0] += (state.awardedByTopic[q.id] || {})[id] || 0;
+        });
+      });
+      var report = $('testTopicResults');
+      var revision = Object.keys(totals).filter(function(id) { return totals[id][0] < totals[id][1]; });
+      var summary = Object.keys(chapterConfig.topicNames).map(function(id) {
+        return chapterConfig.topicNames[id] + ' ' + totals[id].join('/');
+      }).join(' · ');
+      report.textContent = summary + (revision.length ? ' · Review: ' + revision.map(function(id) {
+        return chapterConfig.topicNames[id];
+      }).join(', ') : '');
+    } else {
+      var byTopic = {};
+      QUESTIONS.forEach(function(q) {
+        if (!byTopic[q.topic]) byTopic[q.topic] = [0,0];
+        byTopic[q.topic][1] += q.marks;
+        if (answered(q)) {
+          byTopic[q.topic][0] += q.type === "mcq" ? (Number(state.answers[q.id]) === q.answer ? q.marks : 0) : Number(state.awarded[q.id] || 0);
+        }
+      });
+      $('testTopicResults').textContent = Object.keys(byTopic).map(function(topic) {
+        return topic + " " + byTopic[topic].join("/");
+      }).join(" · ");
+    }
     showView('resultView');
     try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) { }
   }

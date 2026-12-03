@@ -1,0 +1,525 @@
+{
+  "topics": [
+    {
+      "id": "N01",
+      "title": "Consecutive numbers",
+      "subtopics": [
+        {
+          "id": "N01.1",
+          "title": "consecutive representation and sums"
+        },
+        {
+          "id": "N01.2",
+          "title": "placing plus and minus signs"
+        },
+        {
+          "id": "N01.3",
+          "title": "existence and multiple representations"
+        }
+      ],
+      "notes": [
+        "N01"
+      ],
+      "examples": 3,
+      "bank": 12,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        112,
+        113,
+        122
+      ],
+      "lab": "consecutive"
+    },
+    {
+      "id": "N02",
+      "title": "Parity",
+      "subtopics": [
+        {
+          "id": "N02.1",
+          "title": "even and odd integers"
+        },
+        {
+          "id": "N02.2",
+          "title": "parity of sums, differences and products"
+        },
+        {
+          "id": "N02.3",
+          "title": "parity under sign changes"
+        }
+      ],
+      "notes": [
+        "N02"
+      ],
+      "examples": 3,
+      "bank": 12,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        114
+      ],
+      "lab": "parity"
+    },
+    {
+      "id": "N03",
+      "title": "Breaking Even",
+      "subtopics": [
+        {
+          "id": "N03.1",
+          "title": "prove an expression always even"
+        },
+        {
+          "id": "N03.2",
+          "title": "example and counterexample"
+        }
+      ],
+      "notes": [
+        "N03"
+      ],
+      "examples": 3,
+      "bank": 8,
+      "quiz": [
+        1,
+        1,
+        1
+      ],
+      "test": [
+        2,
+        2,
+        2
+      ],
+      "solutionPages": [
+        115
+      ],
+      "lab": "breaking"
+    },
+    {
+      "id": "N04",
+      "title": "Pairs to Make Fours",
+      "subtopics": [
+        {
+          "id": "N04.1",
+          "title": "even residue classes modulo four"
+        },
+        {
+          "id": "N04.2",
+          "title": "same-class and mixed-class sums"
+        }
+      ],
+      "notes": [
+        "N04"
+      ],
+      "examples": 3,
+      "bank": 8,
+      "quiz": [
+        1,
+        1,
+        1
+      ],
+      "test": [
+        2,
+        2,
+        2
+      ],
+      "solutionPages": [
+        116
+      ],
+      "lab": "fours"
+    },
+    {
+      "id": "N05",
+      "title": "Factors and multiples",
+      "subtopics": [
+        {
+          "id": "N05.1",
+          "title": "factor and multiple relationships"
+        },
+        {
+          "id": "N05.2",
+          "title": "common multiples and nested sets"
+        }
+      ],
+      "notes": [
+        "N05"
+      ],
+      "examples": 3,
+      "bank": 10,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        2,
+        2,
+        2
+      ],
+      "solutionPages": [
+        120,
+        133,
+        134
+      ],
+      "lab": "multiples"
+    },
+    {
+      "id": "N06",
+      "title": "Always, Sometimes, or Never",
+      "subtopics": [
+        {
+          "id": "N06.1",
+          "title": "universal algebraic proof"
+        },
+        {
+          "id": "N06.2",
+          "title": "examples and counterexamples"
+        }
+      ],
+      "notes": [
+        "N06"
+      ],
+      "examples": 3,
+      "bank": 12,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        118,
+        121,
+        122,
+        133,
+        135
+      ],
+      "lab": "logic"
+    },
+    {
+      "id": "N07",
+      "title": "Remainders",
+      "subtopics": [
+        {
+          "id": "N07.1",
+          "title": "quotient and remainder forms"
+        },
+        {
+          "id": "N07.2",
+          "title": "combining and normalising remainders"
+        },
+        {
+          "id": "N07.3",
+          "title": "multiple remainder conditions"
+        }
+      ],
+      "notes": [
+        "N07"
+      ],
+      "examples": 3,
+      "bank": 14,
+      "quiz": [
+        3,
+        3,
+        3
+      ],
+      "test": [
+        4,
+        4,
+        4
+      ],
+      "solutionPages": [
+        121,
+        122,
+        123,
+        132,
+        133
+      ],
+      "lab": "combine"
+    },
+    {
+      "id": "N08",
+      "title": "Place value and divisibility shortcuts",
+      "subtopics": [
+        {
+          "id": "N08.1",
+          "title": "expand decimal digits"
+        },
+        {
+          "id": "N08.2",
+          "title": "units tests for 2, 5 and 10"
+        },
+        {
+          "id": "N08.3",
+          "title": "suffix tests and proofs for 4 and 8"
+        }
+      ],
+      "notes": [
+        "N08"
+      ],
+      "examples": 3,
+      "bank": 12,
+      "quiz": [
+        3,
+        3,
+        3
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        123
+      ],
+      "lab": "proof"
+    },
+    {
+      "id": "N09",
+      "title": "Divisibility by nine",
+      "subtopics": [
+        {
+          "id": "N09.1",
+          "title": "digit-sum proof"
+        },
+        {
+          "id": "N09.2",
+          "title": "remainders and digit permutations"
+        }
+      ],
+      "notes": [
+        "N09"
+      ],
+      "examples": 3,
+      "bank": 10,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        124,
+        125,
+        126,
+        132
+      ],
+      "lab": "divisibility"
+    },
+    {
+      "id": "N10",
+      "title": "Divisibility by three",
+      "subtopics": [
+        {
+          "id": "N10.1",
+          "title": "digit-sum proof for three"
+        },
+        {
+          "id": "N10.2",
+          "title": "sum of remainders"
+        }
+      ],
+      "notes": [
+        "N10"
+      ],
+      "examples": 3,
+      "bank": 8,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        2,
+        2,
+        2
+      ],
+      "solutionPages": [
+        126,
+        132,
+        133
+      ],
+      "lab": "divisibility"
+    },
+    {
+      "id": "N11",
+      "title": "Divisibility by eleven",
+      "subtopics": [
+        {
+          "id": "N11.1",
+          "title": "alternating place-value proof"
+        },
+        {
+          "id": "N11.2",
+          "title": "normalise a negative alternating sum"
+        }
+      ],
+      "notes": [
+        "N11"
+      ],
+      "examples": 3,
+      "bank": 10,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        127,
+        128,
+        129,
+        133
+      ],
+      "lab": "divisibility"
+    },
+    {
+      "id": "N12",
+      "title": "Combined divisibility",
+      "subtopics": [
+        {
+          "id": "N12.1",
+          "title": "least common multiple condition"
+        },
+        {
+          "id": "N12.2",
+          "title": "missing digits with combined rules"
+        }
+      ],
+      "notes": [
+        "N12"
+      ],
+      "examples": 3,
+      "bank": 8,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        2,
+        2,
+        2
+      ],
+      "solutionPages": [
+        129,
+        130,
+        132,
+        133
+      ],
+      "lab": "combined"
+    },
+    {
+      "id": "N13",
+      "title": "Digital roots",
+      "subtopics": [
+        {
+          "id": "N13.1",
+          "title": "repeated digit sums and zero"
+        },
+        {
+          "id": "N13.2",
+          "title": "cycles and arithmetic checks"
+        },
+        {
+          "id": "N13.3",
+          "title": "historical context and congruence"
+        }
+      ],
+      "notes": [
+        "N13"
+      ],
+      "examples": 3,
+      "bank": 12,
+      "quiz": [
+        3,
+        3,
+        3
+      ],
+      "test": [
+        4,
+        4,
+        4
+      ],
+      "solutionPages": [
+        130,
+        131
+      ],
+      "lab": "roots"
+    },
+    {
+      "id": "N14",
+      "title": "Digits in Disguise",
+      "subtopics": [
+        {
+          "id": "N14.1",
+          "title": "distinct digits and leading-zero rule"
+        },
+        {
+          "id": "N14.2",
+          "title": "addition and repeated addition with carries"
+        },
+        {
+          "id": "N14.3",
+          "title": "multiplication and logical elimination"
+        }
+      ],
+      "notes": [
+        "N14"
+      ],
+      "examples": 3,
+      "bank": 14,
+      "quiz": [
+        3,
+        3,
+        3
+      ],
+      "test": [
+        4,
+        4,
+        4
+      ],
+      "solutionPages": [
+        131,
+        132,
+        133
+      ],
+      "lab": "cryptarithm"
+    }
+  ],
+  "unmapped": {
+    "bank": [],
+    "test1": [],
+    "test2": [],
+    "test3": [],
+    "quiz1": [],
+    "quiz2": [],
+    "quiz3": []
+  }
+}

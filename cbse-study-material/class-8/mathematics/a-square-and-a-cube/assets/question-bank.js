@@ -9,6 +9,8 @@
   try { state=JSON.parse(localStorage.getItem(key)) || {}; } catch { /* Optional browser storage. */ }
   const list=host.querySelector("[data-bank-list]");
   const filters=[...host.querySelectorAll("[data-filter]")];
+  const search=host.querySelector("[data-bank-search]");
+  const advice=host.querySelector("[data-bank-advice]");
   const missed=host.querySelector("[data-only-missed]"), bookmarked=host.querySelector("[data-only-bookmarked]");
   const prior=host.querySelector("[data-bank-back]"), next=host.querySelector("[data-bank-next]");
   const pageSize=8;
@@ -30,7 +32,10 @@
     catch { /* This session still retains progress. */ }
   }
   function matches() {
-    return questions.filter(q => filters.every(filter=>!filter.value || String(q[filter.dataset.filter])===filter.value) &&
+    const term=search?.value.trim().toLowerCase();
+    return questions.filter(q => filters.every(filter=>!filter.value ||
+      [q[filter.dataset.filter]].flat().map(String).includes(filter.value)) &&
+      (!term || (q.prompt+" "+q.topic+" "+(q.objective ?? "")).toLowerCase().includes(term)) &&
       (!missed.checked || state[q.id]?.result==="incorrect") && (!bookmarked.checked || state[q.id]?.bookmarked));
   }
   function readWholeNumber(text) {
@@ -151,6 +156,34 @@
   function count(items) {
     const attempted=questions.filter(q=>state[q.id]?.result).length;
     host.querySelector("[data-bank-count]").textContent=items.length+" matches · "+attempted+" of "+questions.length+" attempted";
+    if (!advice || !config?.recommendations) return;
+    const wrong=new Map();
+    for (const q of questions) {
+      if (state[q.id]?.result==="incorrect") wrong.set(q.topicId,(wrong.get(q.topicId) ?? 0)+1);
+    }
+    const weakest=[...wrong].sort((a,b)=>b[1]-a[1])[0];
+    const nextTopic=weakest && config.recommendations[weakest[0]];
+    advice.replaceChildren();
+    if (!nextTopic) {
+      advice.append(make("p","Check a few answers to get revision suggestions."));
+      return;
+    }
+    advice.append(make("p","Review "+nextTopic.title+" · "+weakest[1]+" question"+(weakest[1]===1?"":"s")+" to retry."));
+    const links=make("div");
+    links.className="square-actions";
+    for (const [label,url] of Object.entries(nextTopic.links)) {
+      const link=make("a",label);
+      link.href=url;
+      links.append(link);
+    }
+    links.append(button("Practise this topic",()=>{
+      filters.forEach(filter=>{filter.value=filter.dataset.filter==="topic"?nextTopic.title:"";});
+      if (search) search.value="";
+      missed.checked=bookmarked.checked=false;
+      page=0;
+      draw();
+    }));
+    advice.append(links);
   }
   function draw(only=null) {
     const items=matches();
@@ -165,10 +198,12 @@
     count(items);
   }
   for (const filter of filters) {
-    const values=[...new Set(questions.map(q=>q[filter.dataset.filter]))];
-    for (const value of values) filter.add(new Option(value,value));
+    const values=[...new Set(questions.flatMap(q=>q[filter.dataset.filter] ?? []))];
+    const labels=config?.filterLabels?.[filter.dataset.filter] ?? {};
+    for (const value of values) filter.add(new Option(labels[value] ?? value,value));
   }
   for (const filter of [...filters,bookmarked,missed]) filter.addEventListener("change",()=>{ page=0; draw(); });
+  search?.addEventListener("input",()=>{ page=0; draw(); });
   prior.addEventListener("click",()=>{ page--; draw(); });
   next.addEventListener("click",()=>{ page++; draw(); });
   host.querySelector("[data-random]").addEventListener("click",()=>{
@@ -177,6 +212,7 @@
   });
   host.querySelector("[data-clear]").addEventListener("click",()=>{
     filters.forEach(filter=>{ filter.value=""; });
+    if (search) search.value="";
     missed.checked=bookmarked.checked=false;
     page=0;
     draw();

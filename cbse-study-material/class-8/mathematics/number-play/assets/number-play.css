@@ -1,0 +1,34 @@
+.square-page{--ink:#101e38;--blue:#1657a5}
+.square-page .square-hero{background:#eef6fd}
+.np-example{padding:.62rem .84rem;margin:.6rem 0;border:1px solid #cfdeeb;border-radius:.65rem;background:#fcfeff}
+.np-example[open]{border-inline-start:4px solid #0d836c}
+.np-example p:last-child{margin-bottom:.35rem}
+.np-art{margin:1rem 0}.np-art img{width:100%;height:auto;border-radius:12px}.np-art figcaption{padding:.45rem 0;font-size:.9rem}
+.np-scroll{max-width:100%;overflow:auto;margin:.7rem 0}
+.np-scroll table{width:100%;border-collapse:collapse}
+.np-scroll th,.np-scroll td{padding:.55rem .7rem;text-align:left;vertical-align:top;border-bottom:1px solid #d5e4f1}
+.np-columns{max-width:100%;padding:.65rem .8rem;border-radius:8px;background:#eaf2fd;color:#142648;overflow:auto;white-space:pre-wrap;font-size:.98em}
+.np-flex{display:flex;flex-wrap:wrap;gap:.65rem 1rem;align-items:flex-end}
+.np-flex label,.np-lab label{display:grid;gap:.35rem;min-width:0;font-weight:600}
+.np-lab [data-mode]{width:min(100%,18rem);margin-bottom:.65rem}
+.np-flex :is(input,select){width:min(100%,22rem)}
+.np-flex .np-check{display:flex;align-items:center;gap:.4rem}
+.np-flex .np-check input{min-height:0;width:18px;height:18px}
+.np-output:not(:empty){padding:.65rem .8rem;margin:.7rem 0;background:#f1faf9;border-radius:8px;overflow-wrap:anywhere}
+.np-counters{font-size:1.15rem;letter-spacing:.16em;color:#0a5e57}
+.np-game [data-badges]{columns:2}
+.np-mills{position:relative;width:min(100%,33rem);aspect-ratio:1;margin:1rem auto;background:#f5eee2;border-radius:.5rem}
+.np-mills canvas{display:block;width:100%;height:100%;border-radius:inherit}
+.square-page .np-mills button{position:absolute;transform:translate(-50%,-50%);width:7.3%;height:7.3%;min-height:0;padding:0;border-radius:50%;border:2px solid #554638;background:#fff9ef}
+.square-page .np-mills button[data-player="1"]{background:#164da1;border-color:#0b2c59}
+.square-page .np-mills button[data-player="2"]{background:#efab36;border-color:#804610}
+.square-page .np-mills button[aria-pressed=true]{outline:3px solid #48732c;outline-offset:3px}
+@media(max-width:720px){.np-game [data-badges]{columns:1}.square-toc{position:static;max-height:none}}
+@media print{.np-art{break-inside:avoid}.np-example{break-inside:avoid}}
+@page{size:A4;margin:15mm}
+
+#question-bank-app .square-note-tools label,
+#question-bank-app .square-note-tools :is(input, select, button) {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
