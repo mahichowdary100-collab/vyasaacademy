@@ -227,14 +227,50 @@
           tell((ok?"Valid cube net.":"Invalid: check connectivity and distinct face directions.")+" Fold "+Math.round(progress*100)+"%. The eleven layouts group rotations and reflections together.");
         }else if(key==="solid-net"){
           const [items,label]=netModel(mode,a,b,c);viewport(items);tell(label);
+
         }else if(key==="surface"){
-          const model=render3(rect3(a,b,c),yaw,pitch).map(item=>({...item,p:item.p.map(([x,y])=>[x-a*1.2,y])}));
-          const variants=G.shortest(a,b,c),which=Number(val("route"));
-          const w=mode==="corners"?variants[which].width:a+c,h=mode==="corners"?variants[which].height:b;
-          const x=a+b*.6+4,y=-h+c*.6;
-          const p=mode==="corners"?[[x,y+h],[x+w,y]]:[[x+c/2,y+h/2],[x+c+a/2,y+h/2]];
-          viewport([...model,poly(sq(x,y,w,h),"#b3d5e5"),line([[x+(mode==="corners"?variants[which].seam:c),y],[x+(mode==="corners"?variants[which].seam:c),y+h]],"#3e6b8b",1.5),line(p,"#a54926",4),...p.map(one=>line([one],"#9b3d25",5))]);
-          tell(mode==="corners"?"Unfolding "+(which+1)+": "+w+" × "+h+" rectangle, diagonal √"+variants[which].squared+" ≈ "+number(Math.sqrt(variants[which].squared))+". Squared candidate lengths: "+variants.map(o=>o.squared).join(", ")+".":"Across the centre line of the unfolded strips: "+c+"/2 + "+a+"/2 = "+number((c+a)/2)+".");
+          lab.querySelector("[data-custom-path]").hidden=mode!=="custom";
+          const endpoints=mode==="custom"?[
+            {face:n("from"),u:n("su")/100,v:n("sv")/100},
+            {face:n("to"),u:n("eu")/100,v:n("ev")/100}
+          ]:mode==="centres"?[{face:0,u:.5,v:.5},{face:5,u:.5,v:.5}]:
+            [{face:0,u:0,v:0},{face:1,u:1,v:1}];
+          const config=JSON.stringify([a,b,c,endpoints]);
+          if(state.routeConfig!==config){
+            state.routes=G.cuboidRoutes([a,b,c],...endpoints);
+            state.routeConfig=config;
+            const previous=Math.max(0,n("route"));
+            const labels=state.routes.map((route,i)=>{
+              const prefix=i===0?"Shortest: ":"";
+              return new Option(prefix+route.faces.map(f=>G.faceLabels[f]).join(" → ")+" ("+number(Math.sqrt(route.squared))+")",String(i));
+            });
+            fields.route.replaceChildren(...labels);
+            set("route",Math.min(previous,Math.max(0,state.routes.length-1)));
+          }
+          const best=state.routes[0],route=state.routes[n("route")];
+          if(!route){tell("No connected unfolding for the current positions.");return;}
+          const model=render3(rect3(a,b,c),yaw,pitch);
+          const modelPoints=model.flatMap(item=>item.p);
+          const left=Math.max(...modelPoints.map(p=>p[0]));
+          const netLeft=Math.min(...route.panels.flat().map(p=>p[0]));
+          const offset=left-netLeft+Math.max(a,b,c)*.36;
+          const shift=([x,y])=>[x+offset,y];
+          const start=shift(route.from), finish=shift(route.to), t=n("progress")/100;
+          const position=[start[0]+(finish[0]-start[0])*t,start[1]+(finish[1]-start[1])*t];
+          const boxMarkers=[route.pointA,route.pointB].map((point,i)=>line([rotate(point,yaw,pitch).slice(0,2)],i?"#195675":"#9e441e",5));
+          viewport([
+            ...model,...boxMarkers,
+            ...route.panels.map((panel,i)=>poly(panel.map(shift),colours[i%colours.length])),
+            {...line([start,finish],"#5a6571",2.5),dash:[5,4]},
+            line([start,position],"#a14224",4),
+            ...route.crossings.map(point=>line([shift(point)],"#a14224",3)),
+            line([start],"#9e441e",6),line([finish],"#195675",6),line([position],"#a14224",7)
+          ]);
+          tell("Start ("+route.pointA.map(number).join(", ")+"), finish ("+route.pointB.map(number).join(", ")+"). "+
+            "Selected route: "+route.faces.map(f=>G.faceLabels[f]).join(" → ")+". Unfolded displacement "+
+            number(Math.abs(route.dx))+" by "+number(Math.abs(route.dy))+". Length √"+number(route.squared)+" ≈ "+
+            number(Math.sqrt(route.squared))+" units. Shortest length "+number(Math.sqrt(best.squared))+
+            " units across "+state.routes.length+" valid face sequence(s). A cuboid marker can be hidden by a face.");
         }else if(key==="projection"){
           const origin=[n("x"),n("y"),n("z")], clamp=mode==="point"?[[0,0,0]]:mode==="line"?[[0,0,0],[2,1,3]]:mode==="plane"?[[0,0,0],[2,0,0],[2,2,1],[0,2,1]]:rect3(2,2,2).flat();
           const angle=yaw*T;
@@ -332,6 +368,9 @@
     for(const b of lab.querySelectorAll("[data-act]"))b.addEventListener("click",()=>{
       const action=b.dataset.act;
       if(action==="reset"){cancelAnimationFrame(state.frame);Object.entries(src).forEach(([k,v])=>set(k,v));state.blocks=[];state.points=[];state.strokes=[];state.past=[];state.future=[];state.target=false;}
+      if(action==="textbook"){
+        for(const [k,v] of Object.entries({mode:"custom",a:30,b:12,c:12,from:0,to:1,su:50,sv:100/12,eu:50,ev:1100/12,route:0,progress:100}))set(k,v);
+      }
       if(action==="next"){
         if(fields.n)set("n",(n("n")+1)%(Number(fields.n.max)+1));
         else{set("path",val("path")==="impossible"?"closed":"impossible");set("answer","");}

@@ -54,3 +54,30 @@ test("isometric unit scales and a false apparent join",()=>{
   assert.equal(G.close([[1,0,0],[0,1,0],[0,0,1]]),false);
   assert.equal(G.close([[1,0,0],[-1,0,0]]),true);
 });
+
+test("arbitrary endpoints recover the textbook ant route and all squared distances",()=>{
+  const routes=G.cuboidRoutes([30,12,12],{face:0,u:1/2,v:1/12},{face:1,u:1/2,v:11/12});
+  assert.equal(routes.length,16);
+  assert.equal(routes[0].squared,1600);
+  assert.deepEqual([...new Set(routes.map(r=>r.squared))],[1600,1658,1764,1864,2258,3280]);
+  assert.deepEqual(routes[0].pointA,[0,6,1]);
+  assert.deepEqual(routes[0].pointB,[30,6,11]);
+});
+test("general unfolding and opposite corner formula agree across dimensions",()=>{
+  for(const dims of [[1,1,1],[16,4,3],[2,5,7],[6.5,3.25,9.5],[12,30,12]]){
+    for(let axis=0;axis<3;axis++){
+      const candidates=G.cuboidRoutes(dims,{face:axis*2,u:0,v:0},{face:axis*2+1,u:1,v:1});
+      assert.equal(candidates[0].squared,G.shortest(...dims)[0].squared);
+    }
+  }
+});
+test("same-face, adjacent-face and zero-distance boundary endpoints",()=>{
+  const adjacent=G.cuboidRoutes([8,4,4],{face:1,u:.5,v:.5},{face:2,u:.75,v:0});
+  assert.equal(adjacent[0].squared,20);
+  const same=G.cuboidRoutes([8,4,4],{face:5,u:.25,v:0},{face:5,u:.75,v:1});
+  assert.equal(same[0].squared,32);
+  assert.deepEqual(same[0].faces,[5]);
+  const shared=G.cuboidRoutes([8,4,4],{face:0,u:0,v:0},{face:2,u:0,v:0});
+  assert.equal(shared[0].squared,0);
+  assert.throws(()=>G.cuboidRoutes([8,4,4],{face:7,u:.5,v:.5},{face:3,u:0,v:0}),/select a face/i);
+});

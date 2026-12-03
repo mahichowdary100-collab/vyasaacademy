@@ -27,3 +27,7 @@
 .gt-canvas[data-orbit] {cursor:grab;touch-action:none}.gt-canvas[data-orbit]:active{cursor:grabbing}.gt-extra {display:flex;flex-wrap:wrap;gap:1rem}.gt-status {max-width:55rem}
 
 @media print { body[data-print-certificate] [data-themes-game] > :not(.gt-certificate) {display:none!important} body[data-print-certificate] .gt-certificate {display:block!important;border:2px solid #163e54;padding:2rem} }
+
+#surface [data-custom-path] {min-inline-size:0;border:1px solid #adc6d7;border-radius:.55rem;margin:.7rem 0;padding:.6rem .85rem}
+#surface [data-custom-path] > p {margin:.35rem 0}
+#surface [data-input="route"] {width:min(28rem,100%)}
