@@ -1,0 +1,150 @@
+{
+  "topics": [
+    {
+      "id": "B01",
+      "title": "Doubling a square",
+      "reference": "2.1",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "B01.1": "Area scale and repeated doubling",
+        "B01.2": "Diagonal construction and congruent pieces"
+      }
+    },
+    {
+      "id": "B02",
+      "title": "Halving a square",
+      "reference": "2.2",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "B02.1": "Midpoint construction and proof",
+        "B02.2": "Repeated halving and side scale"
+      }
+    },
+    {
+      "id": "B03",
+      "title": "Isosceles right triangles",
+      "reference": "2.3",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "B03.1": "Hypotenuse recognition",
+        "B03.2": "Equal legs, hypotenuse, area and perimeter"
+      }
+    },
+    {
+      "id": "B04",
+      "title": "The number √2",
+      "reference": "2.3",
+      "bank": 18,
+      "quiz": 4,
+      "test": 5,
+      "subtopics": {
+        "B04.1": "Unit diagonal and exact values",
+        "B04.2": "Successive decimal bounds",
+        "B04.3": "Nontermination",
+        "B04.4": "Prime-exponent argument and irrationality"
+      }
+    },
+    {
+      "id": "B05",
+      "title": "Combining squares and geometric proofs",
+      "reference": "2.4",
+      "bank": 16,
+      "quiz": 3,
+      "test": 5,
+      "subtopics": {
+        "B05.1": "Two-square construction",
+        "B05.2": "Congruence and conservation of area",
+        "B05.3": "Right angles and equal hypotenuses"
+      }
+    },
+    {
+      "id": "B06",
+      "title": "Theorem and unknown lengths",
+      "reference": "2.4",
+      "bank": 22,
+      "quiz": 4,
+      "test": 5,
+      "subtopics": {
+        "B06.1": "Right-triangle condition and side labels",
+        "B06.2": "Finding a hypotenuse or leg",
+        "B06.3": "Exact radicals, units, area and perimeter"
+      }
+    },
+    {
+      "id": "B07",
+      "title": "Integer and primitive triples",
+      "reference": "2.5",
+      "bank": 18,
+      "quiz": 4,
+      "test": 4,
+      "subtopics": {
+        "B07.1": "Validation and small triples",
+        "B07.2": "Scaling and infinitely many triples",
+        "B07.3": "HCF, primitivity and reduction"
+      }
+    },
+    {
+      "id": "B08",
+      "title": "Odd-square triple generator",
+      "reference": "2.5",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "B08.1": "Odd squares and consecutive squares",
+        "B08.2": "Primitivity and limits of the method"
+      }
+    },
+    {
+      "id": "B09",
+      "title": "Fermat’s Last Theorem",
+      "reference": "2.6",
+      "bank": 6,
+      "quiz": 1,
+      "test": 1,
+      "subtopics": {
+        "B09.1": "Positive integers, exponent above two, proof versus checking"
+      }
+    },
+    {
+      "id": "B10",
+      "title": "Diagonals, figures and grids",
+      "reference": "2.7",
+      "bank": 16,
+      "quiz": 4,
+      "test": 5,
+      "subtopics": {
+        "B10.1": "Square and rectangle diagonals",
+        "B10.2": "Rhombus and equilateral geometry",
+        "B10.3": "Lattice-square construction and areas"
+      }
+    },
+    {
+      "id": "B11",
+      "title": "Līlāvatī and practical measurement",
+      "reference": "2.7",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "B11.1": "Fixed stem model and depth equation",
+        "B11.2": "Planning measurements and checking feasibility"
+      }
+    }
+  ],
+  "unmapped": {
+    "Question bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}
