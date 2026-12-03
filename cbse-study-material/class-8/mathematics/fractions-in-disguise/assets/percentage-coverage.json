@@ -1,0 +1,144 @@
+{
+  "topics": [
+    {
+      "id": "F01",
+      "title": "Meaning and conversion",
+      "section": "1.1",
+      "bank": 18,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "F01.1": "Per hundred and bar models",
+        "F01.2": "Fraction, decimal and percent",
+        "F01.3": "Exact versus rounded percentages"
+      }
+    },
+    {
+      "id": "F02",
+      "title": "Percent of a quantity",
+      "section": "1.2",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "F02.1": "Percent as operator",
+        "F02.2": "Mental decomposition and estimation",
+        "F02.3": "Percent commutation and aligned units"
+      }
+    },
+    {
+      "id": "F03",
+      "title": "Unknown parts and whole quantities",
+      "section": "1.2",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "F03.1": "Find the rate",
+        "F03.2": "Recover the whole",
+        "F03.3": "Remaining parts and nested percentages"
+      }
+    },
+    {
+      "id": "F04",
+      "title": "Comparing proportions",
+      "section": "1.2–1.3",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "F04.1": "Part-to-whole ratios and over 100%",
+        "F04.2": "Comparing rates versus amounts",
+        "F04.3": "Food composition and graph interpretation"
+      }
+    },
+    {
+      "id": "F05",
+      "title": "Increase and decrease",
+      "section": "1.3",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "F05.1": "Original-base change",
+        "F05.2": "Multipliers and percentage points",
+        "F05.3": "Reverse-direction comparison"
+      }
+    },
+    {
+      "id": "F06",
+      "title": "Profit and loss",
+      "section": "1.3",
+      "bank": 18,
+      "quiz": 4,
+      "test": 5,
+      "subtopics": {
+        "F06.1": "Cost and selling price",
+        "F06.2": "Reverse from profit or loss",
+        "F06.3": "Gross versus net profit",
+        "F06.4": "Profit on cost versus revenue"
+      }
+    },
+    {
+      "id": "F07",
+      "title": "Marked price and discounts",
+      "section": "1.3",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "F07.1": "Marked price, discount and sale price",
+        "F07.2": "Effective bundle discounts",
+        "F07.3": "Discounts with different bases"
+      }
+    },
+    {
+      "id": "F08",
+      "title": "GST and tax-inclusive prices",
+      "section": "1.3",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopics": {
+        "F08.1": "Tax amount and final price",
+        "F08.2": "Reverse tax and split tax lines"
+      }
+    },
+    {
+      "id": "F09",
+      "title": "Growth and decline",
+      "section": "1.3",
+      "bank": 18,
+      "quiz": 4,
+      "test": 5,
+      "subtopics": {
+        "F09.1": "Simple versus compound interest",
+        "F09.2": "Repeated growth and doubling",
+        "F09.3": "Depreciation and population decline",
+        "F09.4": "Amount versus interest and rounding"
+      }
+    },
+    {
+      "id": "F10",
+      "title": "Successive and reverse changes",
+      "section": "1.3; Puzzle Time",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopics": {
+        "F10.1": "Successive factors and changing bases",
+        "F10.2": "Reverse and recovery calculations",
+        "F10.3": "Peaceful Knights"
+      }
+    }
+  ],
+  "unmapped": {
+    "Question bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}
