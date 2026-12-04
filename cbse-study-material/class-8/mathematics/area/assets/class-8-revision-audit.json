@@ -1,0 +1,242 @@
+{
+  "counts": {
+    "notes": 13,
+    "solutions": 13,
+    "quiz": 13,
+    "practice-paper": 13,
+    "test": 13,
+    "question-bank": 13,
+    "mind-map": 13,
+    "quick-revision": 13,
+    "activities": 13,
+    "game": 12
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "slug": "a-square-and-a-cube",
+      "title": "A Square and A Cube",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities"
+      ]
+    },
+    {
+      "chapter": 2,
+      "slug": "power-play",
+      "title": "Power Play",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 3,
+      "slug": "a-story-of-numbers",
+      "title": "A Story of Numbers",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 4,
+      "slug": "quadrilaterals",
+      "title": "Quadrilaterals",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 5,
+      "slug": "number-play",
+      "title": "Number Play",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 6,
+      "slug": "we-distribute-yet-things-multiply",
+      "title": "We Distribute, Yet Things Multiply",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 7,
+      "slug": "proportional-reasoning-1",
+      "title": "Proportional Reasoning-1",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 8,
+      "slug": "fractions-in-disguise",
+      "title": "Fractions in Disguise",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 9,
+      "slug": "baudhayana-pythagoras-theorem",
+      "title": "The Baudhāyana-Pythagoras Theorem",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 10,
+      "slug": "proportional-reasoning-2",
+      "title": "Proportional Reasoning-2",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 11,
+      "slug": "exploring-some-geometric-themes",
+      "title": "Exploring Some Geometric Themes",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 12,
+      "slug": "tales-by-dots-and-lines",
+      "title": "Tales by Dots and Lines",
+      "available": []
+    },
+    {
+      "chapter": 13,
+      "slug": "algebra-play",
+      "title": "Algebra Play",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    },
+    {
+      "chapter": 14,
+      "slug": "area",
+      "title": "Area",
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
+    }
+  ]
+}

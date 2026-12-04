@@ -416,6 +416,81 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/activities/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/coverage/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/game/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/mind-map/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/notes/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/practice-paper/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/question-bank/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/quick-revision/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/quiz/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/quiz/variant-b/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/quiz/variant-c/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/solutions/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/test/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/test/variant-b/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/area/test/variant-c/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/baudhayana-pythagoras-theorem/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -999,6 +1074,11 @@
   </url>
   <url>
     <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/test/variant-c/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/revision/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/tales-by-dots-and-lines/</loc>

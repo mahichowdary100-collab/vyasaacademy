@@ -1,0 +1,219 @@
+{
+  "registry": [
+    {
+      "id": "rectangles",
+      "title": "Rectangle and Squares",
+      "pages": "148–152",
+      "subtopics": {
+        "units": "Unit squares and estimation",
+        "partition": "Equal-area partitions and rangoli",
+        "rect": "Rectangle and square formulas",
+        "inverse": "Missing sidelengths",
+        "perimeter": "Area and perimeter comparisons",
+        "path": "Uniform and unequal borders",
+        "cross": "Crosspaths and composite shapes",
+        "spiral": "Spiral and cut-and-rearrange investigations"
+      }
+    },
+    {
+      "id": "triangles",
+      "title": "Triangles",
+      "pages": "153–159",
+      "subtopics": {
+        "tri-form": "Right and acute triangle derivations",
+        "external": "Obtuse triangles and external altitudes",
+        "alt-base": "Alternative base–height pairs and missing heights",
+        "median": "Common heights, medians and equal-area ratios",
+        "dissection": "Equal-area historical constructions",
+        "reflection": "Shortest paths by reflection"
+      }
+    },
+    {
+      "id": "polygons",
+      "title": "Area of any Polygon",
+      "pages": "159–160",
+      "subtopics": {
+        "fan": "Triangulation of convex and concave polygons",
+        "survey": "Composite polygon and field measurement"
+      }
+    },
+    {
+      "id": "parallelograms",
+      "title": "Parallelogram",
+      "pages": "161–164",
+      "subtopics": {
+        "para-form": "Dissection and diagonal derivations",
+        "shear": "Equal-area shearing and comparisons",
+        "para-base": "Alternative bases and perpendicular heights"
+      }
+    },
+    {
+      "id": "rhombus-trapezium",
+      "title": "Rhombus and Trapezium",
+      "pages": "164–170",
+      "subtopics": {
+        "rhombus": "Rhombus diagonals and base–height method",
+        "rhombus-inverse": "Missing diagonals and side connections",
+        "trapezium": "Trapezium derivations",
+        "trap-inverse": "Missing side lengths and heights",
+        "hexagon": "Regular hexagon and midpoint constructions"
+      }
+    },
+    {
+      "id": "applications",
+      "title": "Areas in Real Life",
+      "pages": "170–171",
+      "subtopics": {
+        "metric": "Metric area conversions and hectares",
+        "imperial": "Square inches, square feet and acres",
+        "measure": "Estimation, scale, materials and cost"
+      }
+    }
+  ],
+  "assessment": [
+    {
+      "id": "AR01",
+      "title": "Unit squares and partitions",
+      "bank": 10,
+      "quiz": 2,
+      "test": 2,
+      "subtopicIds": [
+        "units",
+        "partition"
+      ]
+    },
+    {
+      "id": "AR02",
+      "title": "Rectangles and missing dimensions",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "rect",
+        "inverse"
+      ]
+    },
+    {
+      "id": "AR03",
+      "title": "Area versus perimeter",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "perimeter"
+      ]
+    },
+    {
+      "id": "AR04",
+      "title": "Paths and composite rectangles",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "path",
+        "cross"
+      ]
+    },
+    {
+      "id": "AR05",
+      "title": "Triangle areas and heights",
+      "bank": 20,
+      "quiz": 4,
+      "test": 5,
+      "subtopicIds": [
+        "tri-form",
+        "external",
+        "alt-base"
+      ]
+    },
+    {
+      "id": "AR06",
+      "title": "Equal-area triangles",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "median"
+      ]
+    },
+    {
+      "id": "AR07",
+      "title": "Geometrical investigations",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "spiral",
+        "dissection",
+        "reflection"
+      ]
+    },
+    {
+      "id": "AR08",
+      "title": "Polygon decomposition",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "fan",
+        "survey"
+      ]
+    },
+    {
+      "id": "AR09",
+      "title": "Parallelogram",
+      "bank": 12,
+      "quiz": 3,
+      "test": 3,
+      "subtopicIds": [
+        "para-form",
+        "shear",
+        "para-base"
+      ]
+    },
+    {
+      "id": "AR10",
+      "title": "Rhombus",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "rhombus",
+        "rhombus-inverse"
+      ]
+    },
+    {
+      "id": "AR11",
+      "title": "Trapezium",
+      "bank": 12,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "trapezium",
+        "trap-inverse",
+        "hexagon"
+      ]
+    },
+    {
+      "id": "AR12",
+      "title": "Conversions and real-life applications",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "metric",
+        "imperial",
+        "measure"
+      ]
+    }
+  ],
+  "unmapped": {
+    "Bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}

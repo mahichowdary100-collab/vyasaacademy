@@ -480,7 +480,7 @@
 
   function class8Answer(query) {
     if (!class8 || !/\b(?:class|grade)\s*(?:8|viii)\b/i.test(query)) return null;
-    if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
+    if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|revision|laborator|mind map|area tycoon|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
     var normalize = function (value) {
       return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
     };
@@ -502,9 +502,28 @@
           return item.number === Number(number[1]);
         }
         var label = normalize(item.label);
+        if (item.slug === "area") return subject.slug === "mathematics" && /\barea\b/.test(query) && knownSubject !== "science";
         return label.length > 7 && normalized.includes(" " + label + " ");
       });
       if (chapter) {
+        if (chapter.slug === "area" && subject.slug === "mathematics") {
+          var areaLinks = [
+            [/\bsolutions?\b/, "solutions/", "textbook solutions"],
+            [/\bnotes\b/, "notes/", "chapter notes"],
+            [/\bquizz?e?s?\b/, "quiz/", "chapter quiz"],
+            [/\bquestion bank\b/, "question-bank/", "question bank"],
+            [/\bpractice papers?\b/, "practice-paper/", "practice papers"],
+            [/\bchapter tests?\b/, "test/", "chapter test"],
+            [/\bmind map\b/, "mind-map/", "mind map"],
+            [/\b(?:lab|labs|laboratory|laboratories|activities)\b/, "activities/", "interactive area laboratories"],
+            [/\b(?:area tycoon|game|games)\b/, "game/", "Area Tycoon game"],
+            [/\brevision\b/, "quick-revision/", "quick revision"]
+          ];
+          var areaLink = areaLinks.find(function (entry) { return entry[0].test(query); });
+          if (areaLink) {
+            return {text:"Open the Class 8 Area " + areaLink[2] + ". " + base + "mathematics/area/" + areaLink[1], topic:null, source:"knowledge"};
+          }
+        }
         var suffix = chapter.part ? " (Part " + chapter.part + ", textbook Chapter " + chapter.textbookChapter + ")" : "";
         return {text:"Open Class 8 " + subject.label + " Chapter " + chapter.number + ", " + chapter.label + suffix + ". The page shows current resource availability. " + base + subject.slug + "/" + chapter.slug + "/", topic:null, source:"knowledge"};
       }
