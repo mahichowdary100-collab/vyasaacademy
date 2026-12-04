@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quadrilaterals — Chapter Test B | Quadrilaterals | Class 8 Maths | Vyasa Academy</title>
+<meta name="description" content="A 90-minute assessment with 40 marks, worked solutions and marking criteria.">
+<link rel="canonical" href="https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/test/variant-b/">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/cbse-study-material/class-8/mathematics/a-square-and-a-cube/assets/square-cube.css">
+<link rel="stylesheet" href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/quad.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']]}, options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" defer></script>
+<script src="/cbse-study-material/class-8/mathematics/a-square-and-a-cube/assets/square-cube.js" defer></script>
+<style>
+  .ct-hero-note { max-width: 780px; }
+  .ct-intro { display: grid; gap: 14px; margin: 22px 0; }
+  .ct-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  .ct-stat { background: var(--white); border: 1px solid #e5e7eb; border-radius: var(--radius); padding: 14px 16px; }
+  .ct-stat .ct-stat-l { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; color: var(--gray); }
+  .ct-stat .ct-stat-v { font-weight: 800; color: var(--dark); font-size: 1.05rem; }
+  .ct-structure { background: #fff; border: 1px solid #e5e7eb; border-radius: var(--radius); overflow: hidden; }
+  .ct-structure table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  .ct-structure th { background: var(--primary); color: #fff; padding: 10px 14px; text-align: left; }
+  .ct-structure td { padding: 9px 14px; border-bottom: 1px solid #eef2ff; }
+  .ct-structure tr:last-child td { border-bottom: none; }
+  .ct-rules { background: #fff8e1; border-left: 4px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 14px 18px; margin: 18px 0; }
+  .ct-rules ol { margin: 6px 0 0 18px; padding: 0; }
+  .ct-rules li { margin: 4px 0; }
+  .ct-badge-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .ct-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; font-weight: 700; padding: 6px 12px; border-radius: 999px; border: 1px solid #e5e7eb; background: #fff; color: var(--dark); }
+  .ct-badge .dot { width: 10px; height: 10px; border-radius: 50%; }
+
+  .ct-start-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0; }
+  .ct-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 24px; border-radius: var(--radius); border: 2px solid var(--primary); background: var(--primary); color: #fff; font-family: inherit; font-weight: 700; font-size: 0.97rem; cursor: pointer; transition: var(--transition); }
+  .ct-btn:hover { opacity: 0.9; }
+  .ct-btn.secondary { background: #fff; color: var(--primary); }
+  .ct-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .ct-btn:focus-visible { outline: 3px solid #fbbf24; outline-offset: 2px; }
+
+  .ct-panel { display: none; }
+  .ct-panel.is-active { display: block; }
+
+  .ct-test-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 4px 0 16px; position: sticky; top: 0; z-index: 5; background: #f7f9fc; padding: 10px 12px; border-radius: var(--radius); border: 1px solid #e5e7eb; }
+  .ct-counter { font-weight: 800; color: var(--primary); }
+  .ct-progress-wrap { flex: 1 1 100%; }
+  .ct-progress-track { height: 10px; background: #e5e7eb; border-radius: 999px; overflow: hidden; }
+  .ct-progress-fill { height: 100%; width: 0%; background: var(--primary); border-radius: 999px; transition: width 0.25s ease; }
+  .ct-timer { display: inline-flex; align-items: center; gap: 8px; background: #eff6ff; border: 1px solid #bfdbfe; color: #1d4ed8; border-radius: 999px; padding: 6px 14px; font-weight: 700; }
+  .ct-timer.warn { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
+  .ct-timer.crit { animation: ct-pulse 1s ease-in-out infinite; }
+  @keyframes ct-pulse { 0%, 100% { background: #fef2f2; } 50% { background: #fee2e2; } }
+  .ct-section-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+  .ct-chip { min-width: 44px; padding: 8px 12px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; font-weight: 700; color: var(--dark); cursor: pointer; transition: var(--transition); font-family: inherit; font-size: 0.9rem; }
+  .ct-chip:hover, .ct-chip:focus-visible { border-color: var(--primary); color: var(--primary); outline: none; }
+
+  .ct-card { display: none; border: 1px solid #e5e7eb; border-radius: var(--radius); background: #fff; padding: 20px 24px; margin: 0 0 18px; }
+  .ct-card.is-active { display: block; }
+  .ct-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; align-items: center; }
+  .ct-tag { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; padding: 3px 10px; border-radius: 999px; }
+  .ct-tag.sec { background: #eef2ff; color: var(--primary); }
+  .ct-tag.marks { background: var(--primary); color: #fff; }
+  .ct-tag.diff { background: #f3f4f6; color: var(--gray); }
+  .ct-tag.srco { background: #eff6ff; color: #1d4ed8; }
+  .ct-tag.srcp { background: #fef3c7; color: #92400e; }
+  .ct-qtext { font-size: 1.05rem; font-weight: 600; color: var(--dark); margin: 4px 0 14px; line-height: 1.7; }
+  .ct-qtext .subpart { font-weight: 500; margin-top: 10px; }
+  .ct-qtext .casebox { background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: var(--radius); padding: 14px 16px; font-weight: 500; margin: 6px 0 10px; }
+
+  .ct-opts { display: grid; gap: 10px; margin: 0 0 8px; }
+  .ct-o { display: flex; align-items: flex-start; gap: 12px; border: 2px solid #e5e7eb; border-radius: 10px; padding: 12px 14px; cursor: pointer; transition: var(--transition); background: #fff; position: relative; }
+  .ct-o:hover { border-color: var(--primary); background: #eef2ff; }
+  .ct-o input { position: absolute; opacity: 0; pointer-events: none; }
+  .ct-o .ct-o-radio { flex-shrink: 0; width: 20px; height: 20px; margin-top: 2px; border: 2px solid #9ca3af; border-radius: 50%; position: relative; }
+  .ct-o input:focus-visible + .ct-o-radio { outline: 3px solid #fbbf24; outline-offset: 2px; }
+  .ct-o input:checked + .ct-o-radio { border-color: var(--primary); }
+  .ct-o input:checked + .ct-o-radio::after { content: ""; position: absolute; inset: 3px; background: var(--primary); border-radius: 50%; }
+  .ct-o .ct-o-key { flex-shrink: 0; font-weight: 800; color: var(--primary); min-width: 20px; }
+  .ct-o .ct-o-val { flex: 1; }
+
+  .ct-ta { width: 100%; min-height: 120px; padding: 12px 14px; border: 2px solid #e5e7eb; border-radius: 10px; font-family: inherit; font-size: 1rem; line-height: 1.6; color: var(--dark); background: #fff; resize: vertical; }
+  .ct-ta:focus { outline: 3px solid #fbbf24; outline-offset: 0; border-color: var(--primary); }
+  .ct-ta-label { display: block; font-weight: 700; color: var(--dark); margin: 4px 0 8px; font-size: 0.94rem; }
+
+  .ct-card-foot { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 18px; padding-top: 14px; border-top: 1px solid #eef2ff; }
+  .ct-card-foot button { min-height: 44px; padding: 10px 18px; border-radius: var(--radius); border: 2px solid var(--primary); background: var(--primary); color: #fff; font-family: inherit; font-weight: 700; cursor: pointer; font-size: 0.93rem; transition: var(--transition); }
+  .ct-card-foot button.secondary { background: #fff; color: var(--primary); }
+  .ct-card-foot button:disabled { opacity: 0.45; cursor: not-allowed; }
+  .ct-card-foot button:focus-visible { outline: 3px solid #fbbf24; outline-offset: 2px; }
+  .ct-card-foot .ct-markbtn { border-color: #d1d5db; background: #fff; color: var(--dark); }
+  .ct-card-foot .ct-markbtn.marked { background: #fef3c7; border-color: #d97706; color: #92400e; }
+
+  .ct-palette { border: 1px solid #e5e7eb; border-radius: var(--radius); background: #fff; padding: 16px 18px; margin: 10px 0 20px; }
+  .ct-palette h3 { margin: 0 0 6px; font-size: 1rem; color: var(--dark); }
+  .ct-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.82rem; color: var(--gray); margin: 8px 0 12px; }
+  .ct-legend .lg-sq { display: inline-block; width: 14px; height: 14px; border-radius: 4px; border: 1px solid #d1d5db; background: #fff; vertical-align: middle; margin-right: 5px; }
+  .ct-legend .lg-sq.ans { background: #dcfce7; border-color: #16a34a; }
+  .ct-legend .lg-sq.mark { background: #fef3c7; border-color: #d97706; }
+  .ct-legend .lg-sq.cur { background: #eef2ff; border-color: var(--primary); }
+  .ct-pal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 8px; }
+  .ct-pal-sec { grid-column: 1 / -1; font-weight: 800; color: var(--gray); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 10px; padding-bottom: 2px; border-bottom: 1px solid #eef2ff; }
+  .ct-pal-sec:first-child { margin-top: 0; }
+  .ct-pal-btn { min-height: 44px; border-radius: 10px; border: 1.5px solid #d1d5db; background: #fff; font-weight: 800; color: var(--dark); cursor: pointer; transition: var(--transition); font-family: inherit; font-size: 0.95rem; position: relative; }
+  .ct-pal-btn:hover { border-color: var(--primary); }
+  .ct-pal-btn.ans { background: #dcfce7; border-color: #16a34a; color: #166534; }
+  .ct-pal-btn.mark { background: #fefef; }
+  .ct-pal-btn .ct-pal-dot { display: none; }
+  .ct-pal-btn.mark .ct-pal-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #d97706; vertical-align: middle; position: absolute; top: 4px; right: 4px; }
+  .ct-pal-btn.cur { outline: 3px solid #fbbf24; outline-offset: 1px; border-color: var(--primary); background: #eef2ff; color: var(--primary); }
+  .ct-pal-btn:focus-visible { outline: 3px solid #fbbf24; outline-offset: 1px; }
+
+  dialog { border: none; border-radius: var(--radius); padding: 0; box-shadow: 0 20px 60px rgba(0,0,0,0.25); max-width: 460px; width: 92%; }
+  dialog::backdrop { background: rgba(0,0,0,0.45); }
+  .ct-modal-body { padding: 22px 24px; }
+  .ct-modal-body h3 { margin: 0 0 10px; font-size: 1.15rem; }
+  .ct-modal-actions { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+  .ct-modal-actions button { min-height: 44px; padding: 10px 18px; border-radius: var(--radius); border: 2px solid var(--primary); background: var(--primary); color: #fff; font-family: inherit; font-weight: 700; cursor: pointer; }
+  .ct-modal-actions button.secondary { background: #fff; color: var(--primary); }
+
+  .ct-review-summary { border: 1px solid #e5e7eb; border-radius: var(--radius); background: #fff; padding: 16px 20px; margin: 0 0 18px; }
+  .ct-review-summary .ct-rs-line { font-weight: 700; color: var(--dark); margin: 2px 0; }
+  .ct-rv { border: 1px solid #e5e7eb; border-radius: var(--radius); background: #fff; margin: 12px 0; padding: 18px 20px; }
+  .ct-rv-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; font-weight: 800; color: var(--dark); }
+  .ct-rv-status { font-size: 0.78rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; }
+  .ct-rv-status.ok { background: #dcfce7; color: #15803d; }
+  .ct-rv-status.no { background: #fee2e2; color: #b91c1c; }
+  .ct-rv-status.na { background: #f3f4f6; color: #4b5563; }
+  .ct-rv-status.sc { background: #e0e7ff; color: #3730a3; }
+  .ct-rv-q { font-weight: 600; color: var(--dark); margin: 6px 0 10px; line-height: 1.7; }
+  .ct-rv-row { margin: 5px 0; }
+  .ct-rv-row .ct-rv-label { font-weight: 800; color: var(--gray); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.4px; }
+  .ct-rv-ans { background: #f9fafb; border: 1px solid #eef2ff; border-radius: 8px; padding: 8px 12px; margin-top: 3px; }
+  .ct-rv-sol { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #e5e7eb; }
+  .ct-rv-sol .ct-rv-label { font-weight: 800; color: var(--primary); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.4px; }
+  .ct-rv-sol p { margin: 6px 0; }
+  .ct-selfsel { display: inline-flex; align-items: center; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+  .ct-selfsel select { min-height: 42px; padding: 6px 10px; border-radius: 8px; border: 2px solid #d1d5db; font-family: inherit; font-weight: 700; }
+  .ct-selfsel select:focus { outline: 3px solid #fbbf24; border-color: var(--primary); }
+  .ct-selfsel label { font-weight: 700; color: var(--dark); }
+
+  .ct-result-card { text-align: center; background: #fff; border: 1px solid #e5e7eb; border-radius: var(--radius); padding: 30px 24px; margin: 10px 0 20px; }
+  .ct-result-card .ct-score-big { font-size: 2.8rem; font-weight: 800; color: var(--primary); }
+  .ct-result-card .ct-pct-big { font-size: 1.4rem; font-weight: 800; color: var(--accent-dark); margin: 6px 0 14px; }
+  .ct-result-card .ct-msg { font-size: 1.05rem; color: var(--dark); max-width: 520px; margin: 0 auto; }
+  .ct-result-note { background: #eef2ff; border-radius: var(--radius); padding: 12px 16px; max-width: 580px; margin: 14px auto 0; font-size: 0.9rem; }
+  .ct-result-grid { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 20px 0; }
+  .ct-rchip { min-width: 126px; border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px; background: #fff; }
+  .ct-rchip .ct-rn { font-size: 1.5rem; font-weight: 800; color: var(--dark); }
+  .ct-rchip .ct-rl { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: var(--gray); }
+  .ct-rchip.good .ct-rn { color: #16a34a; }
+  .ct-rchip.warn .ct-rn { color: #b91c1c; }
+
+  .ct-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+  .ct-band { font-weight: 800; padding: 4px 14px; border-radius: 999px; display: inline-block; margin-top: 8px; font-size: 0.95rem; }
+  .ct-band.exc, .ct-band.vg { background: #dcfce7; color: #15803d; }
+  .ct-band.gd { background: #fef3c7; color: #92400e; }
+  .ct-band.ni, .ct-band.sp { background: #fee2e2; color: #b91c1c; }
+
+  .ct-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0; }
+  .ct-links a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: var(--radius); border: 2px solid #e5e7eb; font-weight: 600; font-size: 0.92rem; color: var(--dark); background: var(--white); transition: var(--transition); }
+  .ct-links a:hover, .ct-links a.is-active { border-color: var(--primary); background: var(--primary); color: var(--white); }
+
+  .resource-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0; }
+  .resource-nav a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: var(--radius); border: 2px solid #e5e7eb; font-weight: 600; font-size: 0.92rem; color: var(--dark); background: var(--white); transition: var(--transition); }
+  .resource-nav a:hover, .resource-nav a.is-active { border-color: var(--primary); background: var(--primary); color: var(--white); }
+
+  .sm-back { display: inline-flex; align-items: center; gap: 8px; margin-top: 30px; padding: 10px 0; color: var(--primary); font-weight: 600; }
+  .sm-back:hover { color: var(--accent-dark); }
+
+  .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+  .ct-noscript { background: #fff8e1; border-left: 4px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 14px 18px; margin: 18px 0; }
+
+  @media (max-width: 640px) {
+    .ct-card { padding: 16px 14px; }
+    .ct-qtext { font-size: 1rem; }
+    .ct-o { padding: 10px 12px; }
+    .ct-test-top { position: static; }
+    .ct-card-foot button { flex: 1 1 100%; }
+    .ct-pal-btn { min-height: 40px; font-size: 0.9rem; }
+    .ct-rv { padding: 14px 12px; }
+    .ct-result-card .ct-score-big { font-size: 2.2rem; }
+    .ct-structure table { font-size: 0.88rem; }
+  }
+  </style><style>@media print{.ct-panel{display:none!important}.square-paper{display:block!important}}</style><script src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/quad-test-2.js" defer></script><script src="/cbse-study-material/class-8/mathematics/a-square-and-a-cube/assets/chapter-test.js?v=quad-topic-marks-1" defer></script>
+</head>
+<body data-vyasa-text-icons>
+<header class="navbar" id="navbar">
+  <div class="container nav-container">
+    <a href="/" class="logo"><i class="fas fa-graduation-cap"></i> Vyasa Academy</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="/">Home</a>
+      <a href="/#courses">Courses</a>
+      <a href="/cbse-study-material/" class="active">Study Material</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main class="sm-page square-page" id="resource-top">
+<div class="container sm-container">
+<nav class="sm-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/cbse-study-material/">CBSE Study Material</a> / <a href="/cbse-study-material/class-8/">Class 8</a> / <a href="/cbse-study-material/class-8/mathematics/">Mathematics</a> / <a href="/cbse-study-material/class-8/mathematics/quadrilaterals/">Quadrilaterals</a> / <span aria-current="page">Quadrilaterals — Chapter Test B</span></nav>
+<header class="square-hero">
+<div><p class="square-eyebrow">Class 8 Mathematics &middot; Ganita Prakash Part I</p><h1>Quadrilaterals — Chapter Test B</h1><p>A 90-minute assessment with 40 marks, worked solutions and marking criteria.</p><a href="https://ncert.nic.in/textbook/pdf/hegp104.pdf">Official NCERT chapter PDF</a></div>
+<img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/hero.webp" srcset="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/hero-small.webp 960w, /cbse-study-material/class-8/mathematics/quadrilaterals/assets/hero.webp 1920w" sizes="(max-width: 700px) 100vw, 45vw" width="1920" height="1080" alt="Geometric frames displayed in a modern workshop" decoding="async">
+</header>
+<nav class="square-tabs" aria-label="Chapter resources"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/notes/">Notes</a>
+<a href="/cbse-study-material/class-8/mathematics/quadrilaterals/solutions/">NCERT Solutions</a>
+<a href="/cbse-study-material/class-8/mathematics/quadrilaterals/quiz/">Quiz</a>
+<a href="/cbse-study-material/class-8/mathematics/quadrilaterals/practice-paper/">Practice Papers</a>
+<a href="/cbse-study-material/class-8/mathematics/quadrilaterals/test/">Chapter Test</a>
+<a href="/cbse-study-material/class-8/mathematics/quadrilaterals/question-bank/">Question Bank</a>
+<a href="/cbse-study-material/class-8/mathematics/quadrilaterals/quick-revision/">Quick Revision</a>
+<a href="/cbse-study-material/class-8/mathematics/quadrilaterals/mind-map/">Mind Map</a>
+<a href="/cbse-study-material/class-8/mathematics/quadrilaterals/activities/">Activities</a>
+<a href="/cbse-study-material/class-8/mathematics/quadrilaterals/game/">Maths Games</a><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/">All chapter resources</a></nav>
+<nav class="square-tabs" aria-label="Choose an assessment version"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/test/">Variant A</a><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/test/variant-b/">Variant B</a><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/test/variant-c/">Variant C</a></nav><section class="ct-panel is-active" id="startView" aria-label="Test introduction">
+      <div class="ct-intro">
+        <div class="ct-stats" aria-label="Test summary">
+          <div class="ct-stat"><div class="ct-stat-l">Maximum Marks</div><div class="ct-stat-v">40</div></div>
+          <div class="ct-stat"><div class="ct-stat-l">Duration</div><div class="ct-stat-v">90 minutes</div></div>
+          <div class="ct-stat"><div class="ct-stat-l">Questions</div><div class="ct-stat-v">19</div></div>
+          <div class="ct-stat"><div class="ct-stat-l">Sections</div><div class="ct-stat-v">A to E</div></div>
+        </div>
+
+        <div class="ct-structure" aria-label="Test structure">
+          <table>
+            <thead><tr><th>Section</th><th>Questions</th><th>Marks</th></tr></thead>
+            <tbody><tr><th scope="row">A · Multiple choice</th><td>8</td><td>8</td></tr><tr><th scope="row">B · Short answer</th><td>4</td><td>8</td></tr><tr><th scope="row">C · Short answer and reasoning</th><td>4</td><td>12</td></tr><tr><th scope="row">D · Long answer</th><td>2</td><td>8</td></tr><tr><th scope="row">E · Case study</th><td>1</td><td>4</td></tr><tr><th scope="row">Total</th><td>19</td><td>40</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="ct-rules">
+          <strong>General Instructions</strong>
+          <ol>
+            <li>This is a <strong>timed test</strong>. You have <strong>90 minutes</strong> to attempt all 19 questions. When the time is up, the test submits automatically.</li>
+            <li>Section A is scored automatically. For Sections B to E, compare your written working with the model solutions and award yourself marks using the stepwise guidance.</li>
+            <li>Use the question palette to jump to any question and the flag button to mark questions for later review.</li>
+            <li>Answers and detailed solutions are shown only <strong>after</strong> you submit the test.</li>
+            <li>All questions are original and aligned to this chapter.</li>
+            <li>Open-ended questions require working and reasoning, not just the final answer.</li>
+          </ol>
+        </div>
+
+        <div class="ct-badge-row" aria-hidden="true">
+
+          <span class="ct-badge"><span class="dot" style="background:#bfdbfe;"></span> Original question</span>
+        </div>
+
+        <div class="ct-start-actions">
+          <button type="button" class="ct-btn" id="btnStart"><i class="fas fa-play"></i> Start Test</button>
+        </div>
+        <noscript>
+          <div class="ct-noscript" role="alert">This interactive chapter test requires JavaScript. You can use the chapter <a href="/cbse-study-material/class-8/mathematics/quadrilaterals/practice-paper/">practice paper</a> or the <a href="/cbse-study-material/class-8/mathematics/quadrilaterals/quiz/">quiz</a> instead.</div>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="ct-panel" id="testView" aria-label="Chapter test in progress">
+      <div class="ct-test-top">
+        <span class="ct-counter" id="ctCounter" aria-live="polite">Question 1 of 19</span>
+        <span class="ct-timer" id="ctTimer" aria-live="off"><i class="fas fa-stopwatch" aria-hidden="true"></i><span id="ctTimerText">Time Left: 90:00</span><span class="visually-hidden" id="ctTimerLive" aria-live="polite"></span></span>
+        <div class="ct-progress-wrap">
+          <div class="ct-progress-track" role="progressbar" aria-label="Test answered progress" aria-valuemin="0" aria-valuemax="19" aria-valuenow="0" id="ctProgTrack"><div class="ct-progress-fill" id="ctProgFill"></div></div>
+        </div>
+      </div>
+
+      <div class="ct-section-chips" aria-label="Section navigation">
+        <button type="button" class="ct-chip" data-sec="A">A</button>
+        <button type="button" class="ct-chip" data-sec="B">B</button>
+        <button type="button" class="ct-chip" data-sec="C">C</button>
+        <button type="button" class="ct-chip" data-sec="D">D</button>
+        <button type="button" class="ct-chip" data-sec="E">E</button>
+        <button type="button" class="ct-chip" data-sec="F">F</button>
+      </div>
+
+      <div id="ctCards"></div>
+
+      <div class="ct-palette" aria-label="Question palette">
+        <h3>Question Palette</h3>
+        <div class="ct-legend">
+          <span><span class="lg-sq ans"></span>Answered</span>
+          <span><span class="lg-sq mark"></span>Marked for review</span>
+          <span><span class="lg-sq cur"></span>Current</span>
+          <span><span class="lg-sq"></span>Not answered</span>
+        </div>
+        <div class="ct-pal-grid" id="ctPalGrid"></div>
+      </div>
+    </section>
+
+    <section class="ct-panel" id="reviewView" aria-label="Answer review and self-assessment">
+      <div class="ct-review-summary" id="ctReviewSummary"></div>
+      <div id="ctReviewList"></div>
+      <div class="ct-actions">
+        <button type="button" class="ct-btn" id="btnFinalise"><i class="fas fa-flag-checkered"></i> Finalise &amp; See Result</button>
+        <button type="button" class="ct-btn secondary" id="btnBackToTest"><i class="fas fa-arrow-left"></i> Back to Test</button>
+      </div>
+    </section>
+
+    <section class="ct-panel" id="resultView" aria-label="Test result">
+      <div class="ct-result-card">
+        <p class="sm-eyebrow">Test Completed</p>
+        <div class="ct-score-big" id="ctScore">&mdash; / 40</div>
+        <div class="ct-pct-big" id="ctPct">&mdash;%</div>
+        <div id="ctBand"></div>
+        <p class="ct-msg" id="ctMsg"></p>
+        <div class="ct-result-note" id="ctResultNote"></div>
+      </div>
+      <div class="ct-result-grid" id="ctResultGrid"></div><p id="testTopicResults" aria-live="polite"></p><p><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/question-bank/">Practise weak topics in the question bank</a></p>
+      <div class="ct-actions">
+        <button type="button" class="ct-btn" id="btnReviewAgain"><i class="fas fa-book-open"></i> Review Answers</button>
+        <button type="button" class="ct-btn secondary" id="btnRetry"><i class="fas fa-rotate-left"></i> Start Over</button>
+      </div>
+    </section>
+
+    <details class="square-note square-paper"><summary>Open printable test paper</summary><button type="button" data-print>Print test paper</button><h3>A · Multiple choice</h3><ol start="1"><li>In a simple ABCD named in boundary order, choose a diagonal starting at B followed by the side opposite AB. <strong>[1]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/general.webp" aria-label="Enlarge Simple quadrilateral ABCD with two diagonals"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/general.webp" alt="Simple quadrilateral ABCD with two diagonals" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure><ol type="A"><li>AB; DC</li><li>BD; CD</li><li>AD; CD</li><li>BD; BC</li></ol></li><li>Diagonals AC and BD of a rectangle meet at O. AC is 20 cm. What is AO + BO? <strong>[1]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/rectangle.webp" aria-label="Enlarge Rectangle ABCD with the diagonals intersecting at O"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/rectangle.webp" alt="Rectangle ABCD with the diagonals intersecting at O" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure><ol type="A"><li>40</li><li>15</li><li>20</li><li>10</li></ol></li><li>A carpenter hinges two strips of length 5 cm and two of length 8 cm in alternating order. Which step guarantees a rectangular frame? <strong>[1]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/brace.webp" aria-label="Enlarge Four bars in a parallelogram shape before a diagonal brace is attached"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/brace.webp" alt="Four bars in a parallelogram shape before a diagonal brace is attached" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure><ol type="A"><li>Hold one corner at 60°</li><li>Set and lock one corner at 90°</li><li>Measure two adjacent sides again</li><li>Use unequal opposite sides instead</li></ol></li><li>In a square with diagonal length 20 cm, what distance separates the crossing from each vertex? <strong>[1]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/square.webp" aria-label="Enlarge Square ABCD and its two perpendicular diagonals"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/square.webp" alt="Square ABCD and its two perpendicular diagonals" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure><ol type="A"><li>40</li><li>10</li><li>5</li><li>20</li></ol></li><li>A concave quadrilateral has ordinary interior angles 40°, 49° and 56°. Find the reflex angle. <strong>[1]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/concave.webp" aria-label="Enlarge Concave quadrilateral with an inward vertex at C"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/concave.webp" alt="Concave quadrilateral with an inward vertex at C" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure><ol type="A"><li>179</li><li>215</li><li>145</li><li>35</li></ol></li><li>AC and BD meet at O with AO = OC = 5 and BO = OD = 7. Which classification is guaranteed? <strong>[1]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/parallelogram.webp" aria-label="Enlarge Slanted parallelogram ABCD with diagonals crossing at a shared midpoint"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/parallelogram.webp" alt="Slanted parallelogram ABCD with diagonals crossing at a shared midpoint" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure><ol type="A"><li>Square</li><li>Rhombus</li><li>Parallelogram</li><li>Rectangle</li></ol></li><li>A rhombus has ∠A = 104°. What angle does diagonal BD make with BA at B? <strong>[1]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/rhombus.webp" aria-label="Enlarge Slanted rhombus ABCD with unequal perpendicular diagonals"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/rhombus.webp" alt="Slanted rhombus ABCD with unequal perpendicular diagonals" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure><ol type="A"><li>76</li><li>104</li><li>38</li><li>52</li></ol></li><li>Two equilateral triangles of side 5 cm share one full edge, with interiors on opposite sides. Identify their four-sided outer boundary. <strong>[1]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/triangles.webp" aria-label="Enlarge Two congruent triangles sharing a diagonal in a parallelogram"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/triangles.webp" alt="Two congruent triangles sharing a diagonal in a parallelogram" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure><ol type="A"><li>A rhombus</li><li>A non-square rectangle</li><li>A trapezium with only one parallel pair</li><li>A concave kite</li></ol></li></ol><h3>B · Very short answers</h3><ol start="9"><li>Rectangle ABCD has AB = 15 cm and AC = 20 cm. Find CD and BO, where O is the diagonal intersection. <strong>[2]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/rectangle.webp" aria-label="Enlarge Rectangle ABCD with the diagonals intersecting at O"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/rectangle.webp" alt="Rectangle ABCD with the diagonals intersecting at O" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li><li>On a geoboard plot A(1,1), B(6,1), C(6,6). Give D for a square and justify it. <strong>[2]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/geoboard.webp" aria-label="Enlarge A tilted square with vertices on an integer point grid"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/geoboard.webp" alt="A tilted square with vertices on an integer point grid" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li><li>In a kite AB = BC and AD = DC. The angle at B is 54° and AC = 20 cm. Give ∠ABD and the distance from A to the diagonal intersection. <strong>[2]</strong></li><li>AB ∥ CD in a trapezium with exactly one parallel pair and equal legs AD and BC. Angle A is 54°. Find B, C and D. <strong>[2]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/trapezium.webp" aria-label="Enlarge Trapezium ABCD with horizontal parallel bases AB and CD"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/trapezium.webp" alt="Trapezium ABCD with horizontal parallel bases AB and CD" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li></ol><h3>C · Short answers</h3><ol start="13"><li>Prove that opposite sides in a parallelogram have equal lengths. <strong>[3]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/triangles.webp" aria-label="Enlarge Two congruent triangles sharing a diagonal in a parallelogram"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/triangles.webp" alt="Two congruent triangles sharing a diagonal in a parallelogram" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li><li>A concave quadrilateral has angles 54°, 42°, 56° and x°. Explain the angle sum using a diagonal, find x and state whether it is reflex. <strong>[3]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/concave.webp" aria-label="Enlarge Concave quadrilateral with an inward vertex at C"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/concave.webp" alt="Concave quadrilateral with an inward vertex at C" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li><li>Construct a rhombus with diagonals 10 cm and 16 cm. Explain why the sides are equal. <strong>[3]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/rhombus.webp" aria-label="Enlarge Slanted rhombus ABCD with unequal perpendicular diagonals"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/rhombus.webp" alt="Slanted rhombus ABCD with unequal perpendicular diagonals" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li><li>Identify the common family of parallelograms and kites. Explain why a square belongs and give a diagonal test for it. <strong>[3]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/square.webp" aria-label="Enlarge Square ABCD and its two perpendicular diagonals"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/square.webp" alt="Square ABCD and its two perpendicular diagonals" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li></ol><h3>D · Long answers</h3><ol start="17"><li>Diagonals of ABCD cross at O with AO = CO = 5 cm and BO = DO = 8 cm. Show it is a parallelogram, find both diagonal lengths, and calculate ∠C and ∠D given ∠A = 54°. <strong>[4]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/parallelogram.webp" aria-label="Enlarge Slanted parallelogram ABCD with diagonals crossing at a shared midpoint"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/parallelogram.webp" alt="Slanted parallelogram ABCD with diagonals crossing at a shared midpoint" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li><li>(a) Describe how to position two uprights on a horizontal base to form a rectangle, and explain why a diagonal brace stabilizes the hinged frame. [2] (b) Construct a square with diagonal 20 cm, explain the diagonal conditions and find the angle between a diagonal and an incident side. [2] <strong>[4]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/square.webp" aria-label="Enlarge Square ABCD and its two perpendicular diagonals"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/square.webp" alt="Square ABCD and its two perpendicular diagonals" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li></ol><h3>E · Case study</h3><ol start="19"><li>A workshop checks a frame. Both diagonals measure 20 cm. The first is split into two equal parts at the crossing; the second is split into 5 cm and 15 cm. (a) Do the diagonals bisect each other? [1] (b) Explain why the data cannot certify a rectangle and name a non-rectangle with equal diagonals. [1] (c) Give two precise checks for a revised frame before fixing its corners. [2] <strong>[4]</strong><figure class="quad-figure"><a href="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/counter-equal.webp" aria-label="Enlarge Isosceles trapezium with equal diagonals that cross away from their midpoints"><img src="/cbse-study-material/class-8/mathematics/quadrilaterals/assets/diagrams/counter-equal.webp" alt="Isosceles trapezium with equal diagonals that cross away from their midpoints" width="1000" height="800" loading="lazy" decoding="async"></a><figcaption>Use the stated values. The reference diagram illustrates the shape or method.</figcaption></figure></li></ol></details>
+<nav class="square-tabs square-bottom" aria-label="Chapter navigation"><a href="/cbse-study-material/class-8/mathematics/a-story-of-numbers/" rel="prev">Previous chapter · A Story of Numbers</a><a href="/cbse-study-material/class-8/mathematics/number-play/" rel="next">Next chapter · Number Play</a></nav>
+</div>
+</main>
+<footer class="footer">
+  <div class="container footer-content">
+    <div class="footer-about">
+      <h3><i class="fas fa-graduation-cap"></i> Vyasa Academy</h3>
+      <p>Empowering students from Classes VI to XII with quality CBSE and ICSE tuition. Building foundations for a brighter tomorrow.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+
+        <li><a href="/#faculty">Faculty</a></li>
+        <li><a href="/#courses">Courses</a></li>
+        <li><a href="/cbse-study-material/">Study Material</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/#papers">Practice Papers</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Popular Searches</h4>
+      <ul>
+        <li><a href="/cbse-study-material/">CBSE Study Material</a></li>
+        <li><a href="/best-tuition-centre-hulimavu/">Best Tuition Centre in Hulimavu</a></li>
+        <li><a href="/cbse-tuition-hulimavu/">CBSE Tuition in Hulimavu</a></li>
+        <li><a href="/maths-tuition-hulimavu/">Maths Tuition in Hulimavu</a></li>
+        <li><a href="/science-tuition-hulimavu/">Science Tuition in Hulimavu</a></li>
+        <li><a href="/class-10-tuition-hulimavu/">Class 10 Tuition Hulimavu</a></li>
+        <li><a href="/class-12-tuition-hulimavu/">Class 12 Tuition Hulimavu</a></li>
+        <li><a href="/tuition-centre-bangalore/">Best Tuition Centre in Bangalore</a></li>
+      </ul>
+    </div>
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/chennupatimahendra/photos/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/vyasaacademy_/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/vyasa-academy/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://wa.me/919494901006" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Vyasa Academy. All rights reserved.</p>
+  </div>
+</footer>
+<script src="/cbse-study-material/sm.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/supabase-config.js"></script>
+<script src="/supabase-auth.js"></script>
+<script src="/supabase-nav.js" defer></script>
+<script src="/chatbot/chatbot-loader.js" defer></script>
+</body>
+</html>

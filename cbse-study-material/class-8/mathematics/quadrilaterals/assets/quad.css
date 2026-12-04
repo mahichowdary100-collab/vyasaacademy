@@ -1,0 +1,31 @@
+.square-page{--ink:#101e38;--blue:#2356ba}
+.square-page .square-hero{background:#f1f6ff}
+.quad-figure{width:min(100%,34rem);margin:1rem auto;text-align:left}
+.quad-figure img{display:block;width:100%;height:auto;border-radius:12px}
+.quad-figure figcaption{padding:.4rem .2rem;font-size:.9rem;color:#455570}
+.quiz-q .quad-figure{width:min(100%,22rem);margin:.5rem 0}
+.quad-tip{padding:.75rem 1rem;border-left:4px solid #b55b20;background:#fff4e7}
+.quad-example{margin:.65rem 0;border-radius:.65rem;border:1px solid #cfdbeb;background:#fbfdff;padding:.6rem .85rem}
+.quad-example[open]{border-inline-start:4px solid #148457}
+.quad-example p:last-child{margin-bottom:.45rem}
+.quad-scroll,.quad-measures{overflow:auto;max-width:100%;margin:1rem 0}
+.quad-scroll table,.quad-measures table{width:100%;border-collapse:collapse}
+.quad-scroll th,.quad-scroll td,.quad-measures th,.quad-measures td{padding:.55rem .75rem;text-align:left;border-bottom:1px solid #d4dfef;vertical-align:top}
+.quad-lab-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.25rem}
+.quad-lab-layout canvas{width:100%;height:auto;display:block;touch-action:none;border:1px solid #a8c4e4;border-radius:10px}
+.quad-lab-layout label,.quad-game-setup label{display:grid;gap:.35rem;margin:.35rem 0 .8rem}
+.quad-lab-layout .quad-check,.quad-game-setup .quad-check{display:flex;align-items:center}
+.quad-lab-layout input[type=checkbox],.quad-game-setup input[type=checkbox]{min-height:0;width:18px;height:18px}
+.quad-lab-layout input[type=range]{width:100%}
+.quad-coords,.quad-game-setup{display:flex;flex-wrap:wrap;align-items:end;gap:.65rem}
+.quad-coords fieldset{min-inline-size:0;border:1px solid #d2deef;border-radius:6px}
+.quad-coords label{display:inline-flex;align-items:center;gap:.2rem;margin:.1rem}
+.quad-coords input{width:4.8rem}
+.quad-special label{margin-top:.65rem}
+.quad-game [data-picture] img{width:min(100%,20rem)}
+.quad-city{display:block;width:100%;height:auto;border-radius:12px}
+.quad-game [data-badges]{columns:2}
+#question-bank-app [data-bank-list] article>img{width:min(100%,18rem);height:auto;display:block;margin:.45rem 0}
+@media(max-width:720px){.quad-lab-layout{grid-template-columns:1fr}.quad-game [data-badges]{columns:1}.square-toc{position:static;max-height:none}}
+@media print{.quad-figure{break-inside:avoid;width:min(100%,17rem)}.quad-figure figcaption{font-size:9pt}}
+@page{size:A4;margin:15mm}

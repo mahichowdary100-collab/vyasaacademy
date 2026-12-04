@@ -4,6 +4,39 @@
     <loc>https://www.vyasaacademy.in/</loc>
   </url>
   <url>
+    <loc>https://www.vyasaacademy.in/cbse-practice-papers/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-practice-papers/class-10/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-practice-papers/class-11/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-practice-papers/class-12/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-practice-papers/class-6/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-practice-papers/class-7/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-practice-papers/class-8/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-practice-papers/class-9/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-pyq-papers/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-pyq-papers/class-10/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-pyq-papers/class-12/</loc>
+  </url>
+  <url>
     <loc>https://www.vyasaacademy.in/cbse-study-material/</loc>
   </url>
   <url>
@@ -923,6 +956,51 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/activities/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/coverage/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/game/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/mind-map/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/notes/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/practice-paper/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/question-bank/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/quick-revision/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/quiz/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/quiz/variant-b/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/quiz/variant-c/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/solutions/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/test/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/test/variant-b/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/quadrilaterals/test/variant-c/</loc>
+  </url>
+  <url>
     <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/tales-by-dots-and-lines/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1476,6 +1554,9 @@
   </url>
   <url>
     <loc>https://www.vyasaacademy.in/maths-games/3d-snakes-and-ladders/</loc>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/maths-games/beat-the-bot/</loc>
   </url>
   <url>
     <loc>https://www.vyasaacademy.in/maths-games/coordinate-shooter/</loc>

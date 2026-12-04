@@ -1,0 +1,549 @@
+{
+  "topics": [
+    {
+      "id": "Q01",
+      "title": "Fundamentals",
+      "subtopics": [
+        {
+          "id": "Q01.1",
+          "title": "vertices and cyclic naming"
+        },
+        {
+          "id": "Q01.2",
+          "title": "adjacent and opposite parts"
+        },
+        {
+          "id": "Q01.3",
+          "title": "diagonals and valid boundaries"
+        }
+      ],
+      "notes": [
+        "intro"
+      ],
+      "examples": 3,
+      "bank": 8,
+      "quiz": [
+        1,
+        1,
+        1
+      ],
+      "test": [
+        1,
+        1,
+        1
+      ],
+      "solutionPages": [
+        82
+      ],
+      "lab": "build"
+    },
+    {
+      "id": "Q02",
+      "title": "Rectangles",
+      "subtopics": [
+        {
+          "id": "Q02.1",
+          "title": "defining right angles"
+        },
+        {
+          "id": "Q02.2",
+          "title": "equal parallel opposite sides"
+        },
+        {
+          "id": "Q02.3",
+          "title": "equal bisecting diagonals"
+        }
+      ],
+      "notes": [
+        "rectangles"
+      ],
+      "examples": 4,
+      "bank": 16,
+      "quiz": [
+        3,
+        3,
+        3
+      ],
+      "test": [
+        4,
+        4,
+        4
+      ],
+      "solutionPages": [
+        84,
+        85,
+        90,
+        94
+      ],
+      "lab": "rectangle"
+    },
+    {
+      "id": "Q03",
+      "title": "Carpenter and constructions",
+      "subtopics": [
+        {
+          "id": "Q03.1",
+          "title": "rigid frame and bracing"
+        },
+        {
+          "id": "Q03.2",
+          "title": "rectangle from sides"
+        },
+        {
+          "id": "Q03.3",
+          "title": "construction from a diagonal"
+        }
+      ],
+      "notes": [
+        "frame"
+      ],
+      "examples": 3,
+      "bank": 10,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        83,
+        86,
+        88,
+        94
+      ],
+      "lab": "carpenter"
+    },
+    {
+      "id": "Q04",
+      "title": "Geometric deductions",
+      "subtopics": [
+        {
+          "id": "Q04.1",
+          "title": "parallel-line angles"
+        },
+        {
+          "id": "Q04.2",
+          "title": "triangle congruence"
+        },
+        {
+          "id": "Q04.3",
+          "title": "deduction and counterexample"
+        }
+      ],
+      "notes": [
+        "proof"
+      ],
+      "examples": 3,
+      "bank": 12,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        87,
+        89,
+        94,
+        107,
+        108
+      ],
+      "lab": "proof"
+    },
+    {
+      "id": "Q05",
+      "title": "Squares",
+      "subtopics": [
+        {
+          "id": "Q05.1",
+          "title": "definition and construction"
+        },
+        {
+          "id": "Q05.2",
+          "title": "diagonal equality and bisection"
+        },
+        {
+          "id": "Q05.3",
+          "title": "perpendicularity and angle bisection"
+        }
+      ],
+      "notes": [
+        "squares"
+      ],
+      "examples": 3,
+      "bank": 12,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        91,
+        92,
+        93,
+        94,
+        108
+      ],
+      "lab": "square"
+    },
+    {
+      "id": "Q06",
+      "title": "Angle sum",
+      "subtopics": [
+        {
+          "id": "Q06.1",
+          "title": "decomposition into triangles"
+        },
+        {
+          "id": "Q06.2",
+          "title": "unknown angles and algebra"
+        },
+        {
+          "id": "Q06.3",
+          "title": "concave interior angles"
+        }
+      ],
+      "notes": [
+        "angles"
+      ],
+      "examples": 4,
+      "bank": 16,
+      "quiz": [
+        3,
+        3,
+        3
+      ],
+      "test": [
+        4,
+        4,
+        4
+      ],
+      "solutionPages": [
+        95,
+        108
+      ],
+      "lab": "angles"
+    },
+    {
+      "id": "Q07",
+      "title": "Parallelograms",
+      "subtopics": [
+        {
+          "id": "Q07.1",
+          "title": "opposite sides and angles"
+        },
+        {
+          "id": "Q07.2",
+          "title": "adjacent supplementary angles"
+        },
+        {
+          "id": "Q07.3",
+          "title": "bisecting diagonals and converse"
+        },
+        {
+          "id": "Q07.4",
+          "title": "sufficient side tests"
+        }
+      ],
+      "notes": [
+        "parallelograms"
+      ],
+      "examples": 4,
+      "bank": 20,
+      "quiz": [
+        4,
+        4,
+        4
+      ],
+      "test": [
+        5,
+        5,
+        5
+      ],
+      "solutionPages": [
+        96,
+        97,
+        98,
+        99,
+        102
+      ],
+      "lab": "parallelogram"
+    },
+    {
+      "id": "Q08",
+      "title": "Rhombus",
+      "subtopics": [
+        {
+          "id": "Q08.1",
+          "title": "equal sides and adjacent angles"
+        },
+        {
+          "id": "Q08.2",
+          "title": "perpendicular bisecting diagonals"
+        },
+        {
+          "id": "Q08.3",
+          "title": "angle bisectors and construction"
+        }
+      ],
+      "notes": [
+        "rhombuses"
+      ],
+      "examples": 3,
+      "bank": 16,
+      "quiz": [
+        3,
+        3,
+        3
+      ],
+      "test": [
+        4,
+        4,
+        4
+      ],
+      "solutionPages": [
+        100,
+        101,
+        102,
+        108
+      ],
+      "lab": "rhombus"
+    },
+    {
+      "id": "Q09",
+      "title": "Geoboard",
+      "subtopics": [
+        {
+          "id": "Q09.1",
+          "title": "integer-grid shape construction"
+        },
+        {
+          "id": "Q09.2",
+          "title": "square and rectangle recognition"
+        }
+      ],
+      "notes": [
+        "pegs"
+      ],
+      "examples": 2,
+      "bank": 6,
+      "quiz": [
+        1,
+        1,
+        1
+      ],
+      "test": [
+        2,
+        2,
+        2
+      ],
+      "solutionPages": [
+        103
+      ],
+      "lab": "geoboard"
+    },
+    {
+      "id": "Q10",
+      "title": "Joining triangles",
+      "subtopics": [
+        {
+          "id": "Q10.1",
+          "title": "shared-side choice"
+        },
+        {
+          "id": "Q10.2",
+          "title": "alignment and classification"
+        }
+      ],
+      "notes": [
+        "joining"
+      ],
+      "examples": 2,
+      "bank": 6,
+      "quiz": [
+        1,
+        1,
+        1
+      ],
+      "test": [
+        1,
+        1,
+        1
+      ],
+      "solutionPages": [
+        104,
+        105,
+        107
+      ],
+      "lab": "triangles"
+    },
+    {
+      "id": "Q11",
+      "title": "Kites",
+      "subtopics": [
+        {
+          "id": "Q11.1",
+          "title": "two adjacent equal pairs"
+        },
+        {
+          "id": "Q11.2",
+          "title": "symmetry diagonal and angle bisection"
+        },
+        {
+          "id": "Q11.3",
+          "title": "one-way perpendicular bisection"
+        }
+      ],
+      "notes": [
+        "kite"
+      ],
+      "examples": 3,
+      "bank": 8,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        2,
+        2,
+        2
+      ],
+      "solutionPages": [
+        105,
+        107
+      ],
+      "lab": "kite"
+    },
+    {
+      "id": "Q12",
+      "title": "Trapeziums",
+      "subtopics": [
+        {
+          "id": "Q12.1",
+          "title": "at least one parallel pair"
+        },
+        {
+          "id": "Q12.2",
+          "title": "supplementary angles on a leg"
+        },
+        {
+          "id": "Q12.3",
+          "title": "isosceles comparisons"
+        }
+      ],
+      "notes": [
+        "trapeziums"
+      ],
+      "examples": 3,
+      "bank": 8,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        2,
+        2,
+        2
+      ],
+      "solutionPages": [
+        106,
+        107
+      ],
+      "lab": "trapezium"
+    },
+    {
+      "id": "Q13",
+      "title": "Classification",
+      "subtopics": [
+        {
+          "id": "Q13.1",
+          "title": "inclusive families"
+        },
+        {
+          "id": "Q13.2",
+          "title": "diagonal sufficiency"
+        },
+        {
+          "id": "Q13.3",
+          "title": "Which Quad clues"
+        }
+      ],
+      "notes": [
+        "classify"
+      ],
+      "examples": 3,
+      "bank": 8,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [
+        107,
+        108,
+        111
+      ],
+      "lab": "detective"
+    },
+    {
+      "id": "Q14",
+      "title": "Applications",
+      "subtopics": [
+        {
+          "id": "Q14.1",
+          "title": "design constraints"
+        },
+        {
+          "id": "Q14.2",
+          "title": "counterexamples in context"
+        }
+      ],
+      "notes": [
+        "design"
+      ],
+      "examples": 2,
+      "bank": 4,
+      "quiz": [
+        2,
+        2,
+        2
+      ],
+      "test": [
+        3,
+        3,
+        3
+      ],
+      "solutionPages": [],
+      "lab": "diagonals"
+    }
+  ],
+  "unmapped": {
+    "bank": [],
+    "test1": [],
+    "test2": [],
+    "test3": [],
+    "quiz1": [],
+    "quiz2": [],
+    "quiz3": []
+  }
+}

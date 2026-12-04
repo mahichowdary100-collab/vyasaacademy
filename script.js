@@ -43,90 +43,95 @@ window.addEventListener('scroll', () => {
 
 // ===== TESTIMONIALS SLIDER =====
 const wrapper = document.getElementById('testimonialWrapper');
-const slides = wrapper.querySelectorAll('.testimonial');
- const prevBtn = document.getElementById('prevBtn');
-const nextBtn = document.getElementById('nextBtn');
-const dotsContainer = document.getElementById('sliderDots');
-let currentSlide = 0;
-const totalSlides = slides.length;
+if (wrapper) {
+  const slides = wrapper.querySelectorAll('.testimonial');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const dotsContainer = document.getElementById('sliderDots');
+  let currentSlide = 0;
+  const totalSlides = slides.length;
 
-// Create dots
-for (let i = 0; i < totalSlides; i++) {
-  const dot = document.createElement('div');
-  dot.classList.add('dot');
-  if (i === 0) dot.classList.add('active');
-  dot.dataset.index = i;
-  dot.addEventListener('click', () => goToSlide(i));
-  dotsContainer.appendChild(dot);
-}
+  // Create dots
+  for (let i = 0; i < totalSlides; i++) {
+    const dot = document.createElement('div');
+    dot.classList.add('dot');
+    if (i === 0) dot.classList.add('active');
+    dot.dataset.index = i;
+    dot.addEventListener('click', () => goToSlide(i));
+    dotsContainer.appendChild(dot);
+  }
 
-const dots = dotsContainer.querySelectorAll('.dot');
+  const dots = dotsContainer.querySelectorAll('.dot');
 
-function goToSlide(index) {
-  currentSlide = index;
-  wrapper.style.transform = `translateX(-${currentSlide * 100}%)`;
-  dots.forEach(d => d.classList.remove('active'));
-  dots[currentSlide].classList.add('active');
-}
+  function goToSlide(index) {
+    currentSlide = index;
+    wrapper.style.transform = `translateX(-${currentSlide * 100}%)`;
+    dots.forEach(d => d.classList.remove('active'));
+    dots[currentSlide].classList.add('active');
+  }
 
-nextBtn.addEventListener('click', () => {
-  currentSlide = (currentSlide + 1) % totalSlides;
-  goToSlide(currentSlide);
-});
+  nextBtn.addEventListener('click', () => {
+    currentSlide = (currentSlide + 1) % totalSlides;
+    goToSlide(currentSlide);
+  });
 
-prevBtn.addEventListener('click', () => {
-  currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
-  goToSlide(currentSlide);
-});
+  prevBtn.addEventListener('click', () => {
+    currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+    goToSlide(currentSlide);
+  });
 
-// Auto-play
-let autoplay = setInterval(() => {
-  currentSlide = (currentSlide + 1) % totalSlides;
-  goToSlide(currentSlide);
-}, 5000);
-
-document.querySelector('.testimonials-slider').addEventListener('mouseenter', () => clearInterval(autoplay));
-document.querySelector('.testimonials-slider').addEventListener('mouseleave', () => {
-  autoplay = setInterval(() => {
+  // Auto-play
+  let autoplay = setInterval(() => {
     currentSlide = (currentSlide + 1) % totalSlides;
     goToSlide(currentSlide);
   }, 5000);
-});
+
+  document.querySelector('.testimonials-slider').addEventListener('mouseenter', () => clearInterval(autoplay));
+  document.querySelector('.testimonials-slider').addEventListener('mouseleave', () => {
+    autoplay = setInterval(() => {
+      currentSlide = (currentSlide + 1) % totalSlides;
+      goToSlide(currentSlide);
+    }, 5000);
+  });
+}
+
 // ===== PRACTICE PAPERS =====
-fetch('/papers/papers.json')
-  .then(r => r.json())
-  .then(papers => {
-    const container = document.getElementById('papersList');
-    if (!papers || !papers.length) return;
-    const groups = {};
-    papers.forEach(p => {
-      const parts = p.folder.split(' / ');
-      const g = parts.slice(0, 2).join(' / ');
-      const subject = parts.slice(2).join(' / ') || 'Other';
-      if (!groups[g]) groups[g] = [];
-      groups[g].push({ ...p, subject });
-    });
-    let html = '';
-    Object.keys(groups).sort().forEach(group => {
-      html += `<div class="papers-group"><h3 class="papers-group-title"><i class="fas fa-folder-open"></i> ${group}</h3>`;
-      groups[group].forEach(p => {
-        html += `
-          <a href="papers/${p.path}" class="paper-item" download>
-            <i class="fas fa-file-pdf"></i>
-            <div class="paper-info">
-              <h4>${p.name.replace(/\.pdf$/i, '')}</h4>
-              <span class="paper-subject">${p.subject}</span>
-              <span>${p.size} &middot; ${p.date}</span>
-            </div>
-            <span class="paper-download"><i class="fas fa-download"></i> Download</span>
-          </a>
-        `;
+const papersList = document.getElementById('papersList');
+if (papersList) {
+  fetch('/papers/papers.json')
+    .then(r => r.json())
+    .then(papers => {
+      if (!papers || !papers.length) return;
+      const groups = {};
+      papers.forEach(p => {
+        const parts = p.folder.split(' / ');
+        const g = parts.slice(0, 2).join(' / ');
+        const subject = parts.slice(2).join(' / ') || 'Other';
+        if (!groups[g]) groups[g] = [];
+        groups[g].push({ ...p, subject });
       });
-      html += `</div>`;
-    });
-    container.innerHTML = html;
-  })
-  .catch(() => {});
+      let html = '';
+      Object.keys(groups).sort().forEach(group => {
+        html += `<div class="papers-group"><h3 class="papers-group-title"><i class="fas fa-folder-open"></i> ${group}</h3>`;
+        groups[group].forEach(p => {
+          html += `
+            <a href="papers/${p.path}" class="paper-item" download>
+              <i class="fas fa-file-pdf"></i>
+              <div class="paper-info">
+                <h4>${p.name.replace(/\.pdf$/i, '')}</h4>
+                <span class="paper-subject">${p.subject}</span>
+                <span>${p.size} &middot; ${p.date}</span>
+              </div>
+              <span class="paper-download"><i class="fas fa-download"></i> Download</span>
+            </a>
+          `;
+        });
+        html += `</div>`;
+      });
+      papersList.innerHTML = html;
+    })
+    .catch(() => {});
+}
 
 // ===== SCROLL REVEAL =====
 const revealElements = document.querySelectorAll('.section:not(.hero)');

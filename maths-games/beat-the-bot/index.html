@@ -1,0 +1,2614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beat the Bot | Adaptive Maths Battle Game | Vyasa Academy</title>
+  <meta name="description" content="Challenge an adaptive maths bot in a head-to-head battle. Four game modes, adaptive difficulty, fractions, algebra, geometry and more for CBSE and ICSE students at Vyasa Academy." />
+  <link rel="canonical" href="https://www.vyasaacademy.in/maths-games/beat-the-bot/" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Vyasa Academy" />
+  <meta property="og:title" content="Beat the Bot | Adaptive Maths Battle Game | Vyasa Academy" />
+  <meta property="og:description" content="Challenge an adaptive maths bot in a head-to-head battle. Four game modes, adaptive difficulty, fractions, algebra, geometry and more for CBSE and ICSE students at Vyasa Academy." />
+  <meta property="og:url" content="https://www.vyasaacademy.in/maths-games/beat-the-bot/" />
+  <meta property="og:image" content="https://www.vyasaacademy.in/images/classroom.png" />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Beat the Bot | Adaptive Maths Battle Game | Vyasa Academy" />
+  <meta name="twitter:description" content="Challenge an adaptive maths bot in a head-to-head battle. Four game modes, adaptive difficulty, fractions, algebra, geometry and more for CBSE and ICSE students at Vyasa Academy." />
+  <meta name="twitter:image" content="https://www.vyasaacademy.in/images/classroom.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vyasaacademy.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Vyasa Maths Games", "item": "https://www.vyasaacademy.in/maths-games/" },
+      { "@type": "ListItem", "position": 3, "name": "Beat the Bot", "item": "https://www.vyasaacademy.in/maths-games/beat-the-bot/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Beat the Bot | Adaptive Maths Battle Game",
+    "url": "https://www.vyasaacademy.in/maths-games/beat-the-bot/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+    "description": "Beat the Bot is a free adaptive maths battle game. Answer the same questions as an AI opponent across four modes: Warm-up Circuit, Adaptive Arena, Brain Bender and Genius Protocol. Covers fractions, decimals, percentages, ratios, algebra, geometry, statistics and more.",
+    "provider": { "@type": "Organization", "name": "Vyasa Academy", "url": "https://www.vyasaacademy.in/" }
+  }
+  </script>
+  <style>
+  :root{
+    --bt-navy: #0b1030;
+    --bt-navy2: #121a45;
+    --bt-navy3: #1a237e;
+    --bt-cyan: #22d3ee;
+    --bt-cyan-soft: #a5f3fc;
+    --bt-violet: #a78bfa;
+    --bt-violet-soft: #ddd6fe;
+    --bt-rose: #fb7185;
+    --bt-amber: #fcd34d;
+    --bt-emerald: #34d399;
+    --bt-slate: #cbd5e1;
+    --bt-dim: #8ca0ba;
+    --bt-line: rgba(255,255,255,0.12);
+    --bt-card: rgba(255,255,255,0.06);
+    --bt-card-strong: rgba(20,27,70,0.82);
+  }
+  .bfb-page{
+    background: radial-gradient(ellipse at top, #27328f 0%, #1a237e 45%, #0d1452 100%);
+    min-height: 100vh;
+    color: var(--bt-slate);
+    font-family: "Inter", system-ui, sans-serif;
+  }
+  .bfb-wrap{ max-width: 1080px; margin: 0 auto; padding: 28px 20px 60px; }
+  .bfb-hero{ text-align: center; padding: 26px 0 6px; }
+  .bfb-eyebrow{
+    display: inline-block; font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--bt-cyan-soft); background: rgba(34,211,238,0.12);
+    border: 1px solid rgba(34,211,238,0.35); padding: 5px 12px; border-radius: 999px; margin-bottom: 12px;
+  }
+  .bfb-hero h1{
+    font-family: "Playfair Display", serif; color: #fff; font-size: clamp(30px, 5vw, 48px);
+    margin: 0 0 10px; line-height: 1.15; text-shadow: 0 2px 18px rgba(167,139,250,0.35);
+  }
+  .bfb-hero h1 .bfb-bot-glow{ color: var(--bt-cyan); }
+  .bfb-hero p{ max-width: 640px; margin: 0 auto; font-size: 15.5px; line-height: 1.65; color: var(--bt-slate); }
+  .bfb-hr{ height: 2px; max-width: 420px; margin: 22px auto; border: 0; border-radius: 2px;
+    background: linear-gradient(90deg, transparent, rgba(34,211,238,0.55), rgba(167,139,250,0.55), transparent); }
+
+  .bfb-card{
+    background: var(--bt-card); border: 1px solid var(--bt-line);
+    border-radius: 18px; padding: 22px; box-shadow: 0 18px 50px rgba(2,6,23,0.45); backdrop-filter: blur(6px);
+  }
+  .bfb-lobby .bfb-card{ margin-bottom: 18px; }
+  .bfb-card h2{ color: #fff; font-size: 18px; margin: 0 0 14px; display: flex; align-items: center; gap: 10px; }
+  .bfb-card h2 i{ color: var(--bt-cyan); }
+
+  /* Setting groups */
+  .bfb-group{ margin-bottom: 20px; }
+  .bfb-group:last-child{ margin-bottom: 0; }
+  .bfb-group > label{ display: block; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--bt-dim); margin-bottom: 10px; font-weight: 600; }
+  .bfb-options{ display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .bfb-option{
+    position: relative; cursor: pointer; border: 1px solid var(--bt-line); border-radius: 14px;
+    padding: 14px 14px 13px; background: rgba(255,255,255,0.05); transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+    text-align: left; color: var(--bt-slate); font-family: inherit; font-size: 14px; line-height: 1.4;
+  }
+  .bfb-option:hover{ border-color: rgba(34,211,238,0.5); transform: translateY(-2px); }
+  .bfb-option:focus-visible{ outline: 2px solid var(--bt-cyan); outline-offset: 2px; }
+  .bfb-option .bfb-opt-title{ display: block; color: #fff; font-weight: 600; margin-bottom: 3px; }
+  .bfb-option .bfb-opt-sub{ display: block; font-size: 12.5px; color: var(--bt-dim); }
+  .bfb-option.selected{ border-color: var(--bt-cyan); background: rgba(34,211,238,0.12);
+    box-shadow: 0 0 0 1px rgba(34,211,238,0.5) inset; }
+  .bfb-option.selected .bfb-opt-title{ color: var(--bt-cyan-soft); }
+  .bfb-option .bfb-check{ position: absolute; top: 12px; right: 12px; color: var(--bt-cyan); opacity: 0; }
+  .bfb-option.selected .bfb-check{ opacity: 1; }
+
+  .bfb-start-row{ display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .bfb-btn{
+    cursor: pointer; font-family: inherit; border-radius: 12px; padding: 13px 22px; font-size: 15px; font-weight: 700;
+    border: 1px solid transparent; display: inline-flex; align-items: center; gap: 9px; transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .bfb-btn:focus-visible{ outline: 2px solid var(--bt-cyan); outline-offset: 2px; }
+  .bfb-btn:hover{ transform: translateY(-2px); }
+  .bfb-btn[disabled]{ opacity: .55; cursor: not-allowed; transform: none; }
+  .bfb-btn-primary{
+    background: linear-gradient(120deg, #0ea5e9, #6366f1); color: #fff;
+    box-shadow: 0 10px 26px rgba(14,165,233,0.35); font-size: 16px; padding: 14px 30px; border-radius: 14px;
+  }
+  .bfb-btn-primary:hover{ box-shadow: 0 14px 32px rgba(99,102,241,0.5); }
+  .bfb-btn-ghost{ background: rgba(255,255,255,0.06); border-color: var(--bt-line); color: var(--bt-slate); }
+  .bfb-btn-ghost:hover{ color: #fff; border-color: rgba(34,211,238,0.5); }
+  .bfb-btn-sm{ padding: 9px 14px; font-size: 13px; border-radius: 10px; }
+
+  /* How-to strip */
+  .bfb-how{ display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .bfb-how-step{ background: rgba(255,255,255,0.04); border: 1px solid var(--bt-line); border-radius: 14px; padding: 14px; }
+  .bfb-how-step .bfb-how-num{ color: var(--bt-cyan); font-size: 12px; font-weight: 800; letter-spacing: .08em; }
+  .bfb-how-step h3{ color: #fff; font-size: 14.5px; margin: 4px 0 6px; }
+  .bfb-how-step p{ font-size: 13px; margin: 0; line-height: 1.55; color: var(--bt-dim); }
+
+  /* Profile strip */
+  .bfb-pro{ display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: center; }
+  .bfb-pro-stat{ text-align: center; padding: 6px 16px; }
+  .bfb-pro-stat b{ display: block; color: #fff; font-size: 20px; }
+  .bfb-pro-stat span{ font-size: 12px; color: var(--bt-dim); text-transform: uppercase; letter-spacing: .06em; }
+  .bfb-ach-list{ display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin-top: 6px; }
+  .bfb-ach-pill{ display: flex; align-items: center; gap: 9px; background: rgba(52,211,153,0.1);
+    border: 1px solid rgba(52,211,153,0.35); color: #d1fae5; border-radius: 999px; padding: 7px 14px; font-size: 13px; }
+  .bfb-ach-pill.locked{ background: rgba(255,255,255,0.04); border-color: var(--bt-line); color: var(--bt-dim); }
+  .bfb-none{ color: var(--bt-dim); font-size: 13.5px; text-align: center; padding: 16px; border: 1px dashed var(--bt-line); border-radius: 12px; }
+
+  /* ==== Battle ==== */
+  .bfb-arena{ display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px; align-items: center; margin-bottom: 18px; }
+  .bfb-fighter{ background: var(--bt-card-strong); border: 1px solid var(--bt-line); border-radius: 16px; padding: 14px 16px;
+    display: flex; flex-direction: column; gap: 9px; }
+  .bfb-fighter.bot{ border-color: rgba(167,139,250,0.35); }
+  .bfb-fighter .bfb-fig-top{ display: flex; align-items: center; gap: 11px; }
+  .bfb-avatar{ width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 24px;
+    background: radial-gradient(circle at 30% 25%, #38bdf8, #4f46e5); box-shadow: 0 6px 16px rgba(56,189,248,0.4); }
+  .bfb-fighter.bot .bfb-avatar{ background: radial-gradient(circle at 30% 25%, #c084fc, #7c3aed); box-shadow: 0 6px 16px rgba(192,132,252,0.4); }
+  .bfb-fig-name{ color: #fff; font-weight: 700; font-size: 15px; line-height: 1.2; }
+  .bfb-fig-sub{ font-size: 12px; color: var(--bt-dim); }
+  .bfb-fig-nums{ display: flex; gap: 14px; }
+  .bfb-fig-nums b{ display: block; color: var(--bt-cyan-soft); font-size: 22px; line-height: 1.1; }
+  .bfb-fighter.bot .bfb-fig-nums b{ color: var(--bt-violet-soft); }
+  .bfb-fig-nums span{ font-size: 11.5px; color: var(--bt-dim); text-transform: uppercase; letter-spacing: .05em; }
+  .bfb-pbarwrap{ height: 10px; border-radius: 999px; background: rgba(255,255,255,0.1); overflow: hidden; }
+  .bfb-pbar{ height: 100%; border-radius: 999px; transition: width .5s ease; }
+  .bfb-fighter .bfb-pbar{ background: linear-gradient(90deg, #38bdf8, #22d3ee); }
+  .bfb-fighter.bot .bfb-pbar{ background: linear-gradient(90deg, #c084fc, #a78bfa); }
+  .bfb-vs{ color: #fff; font-weight: 800; font-size: 20px; letter-spacing: .06em; text-shadow: 0 2px 14px rgba(34,211,238,0.6); }
+  .bfb-vs small{ display: block; color: var(--bt-dim); font-size: 11px; font-weight: 500; letter-spacing: .1em; }
+
+  .bfb-hud{ display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 16px; }
+  .bfb-hud-tile{ background: var(--bt-card); border: 1px solid var(--bt-line); border-radius: 12px; padding: 8px 16px; text-align: center; min-width: 92px; }
+  .bfb-hud-tile b{ display: block; color: #fff; font-size: 17px; }
+  .bfb-hud-tile span{ font-size: 11px; color: var(--bt-dim); text-transform: uppercase; letter-spacing: .05em; }
+  .bfb-hud-tile.warn b{ color: var(--bt-amber); }
+
+  .bfb-roundbar{ display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .bfb-roundbar .bfb-tag{ flex-shrink: 0; }
+  .bfb-tag{ display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700;
+    letter-spacing: .04em; border-radius: 999px; padding: 5px 12px; }
+  .bfb-tag-cyan{ color: var(--bt-cyan-soft); background: rgba(34,211,238,0.12); border: 1px solid rgba(34,211,238,0.4); }
+  .bfb-tag-violet{ color: var(--bt-violet-soft); background: rgba(167,139,250,0.12); border: 1px solid rgba(167,139,250,0.4); }
+  .bfb-tag-amber{ color: var(--bt-amber); background: rgba(252,211,77,0.1); border: 1px solid rgba(252,211,77,0.35); }
+  .bfb-tag-white{ color: #fff; background: rgba(255,255,255,0.08); border: 1px solid var(--bt-line); }
+
+  .bfb-timer{ flex: 1; }
+  .bfb-timer-top{ display: flex; justify-content: space-between; font-size: 12.5px; color: var(--bt-dim); margin-bottom: 5px; }
+  .bfb-timer-top b{ color: #fff; }
+  .bfb-timer-track{ height: 8px; border-radius: 999px; background: rgba(255,255,255,0.1); overflow: hidden; }
+  .bfb-timer-fill{ height: 100%; border-radius: 999px; background: linear-gradient(90deg, #22d3ee, #6366f1);
+    transition: width .3s linear; }
+  .bfb-timer.low .bfb-timer-fill{ background: linear-gradient(90deg, #fb7185, #f59e0b); }
+  .bfb-timer.low .bfb-timer-top b{ color: var(--bt-rose); }
+
+  .bfb-question{ background: var(--bt-card-strong); border: 1px solid var(--bt-line); border-radius: 18px; padding: 24px 22px 20px; position: relative; }
+  .bfb-qhead{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .bfb-qtext{ color: #fff; font-size: clamp(18px, 3vw, 24px); font-weight: 600; line-height: 1.45; margin: 0 0 20px; min-height: 30px; }
+  .bfb-options{ display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .bfb-ans{
+    display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; font-family: inherit;
+    background: rgba(255,255,255,0.05); border: 1px solid var(--bt-line); border-radius: 14px; padding: 14px 16px;
+    color: #fff; font-size: 16px; font-weight: 600; transition: transform .12s ease, border-color .12s ease, background .12s ease;
+  }
+  .bfb-ans:hover{ border-color: rgba(34,211,238,0.55); transform: translateY(-2px); }
+  .bfb-ans:focus-visible{ outline: 2px solid var(--bt-cyan); outline-offset: 2px; }
+  .bfb-ans .bfb-letter{ flex-shrink: 0; width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center;
+    background: rgba(34,211,238,0.16); border: 1px solid rgba(34,211,238,0.35); color: var(--bt-cyan-soft); font-size: 13px; }
+  .bfb-ans[disabled]{ cursor: default; }
+  .bfb-ans.correct{ background: rgba(52,211,153,0.16); border-color: var(--bt-emerald); }
+  .bfb-ans.correct .bfb-letter{ background: var(--bt-emerald); border-color: var(--bt-emerald); color: #04251a; }
+  .bfb-ans.wrong{ background: rgba(251,113,133,0.14); border-color: var(--bt-rose); }
+  .bfb-ans.wrong .bfb-letter{ background: var(--bt-rose); border-color: var(--bt-rose); color: #2a0a12; }
+  .bfb-ans.reveal{ animation: bfbPop .35s ease; }
+  @keyframes bfbPop{ 0%{ transform: scale(1); } 40%{ transform: scale(0.97); } 100%{ transform: scale(1); } }
+
+  .bfb-hintzone{ margin-top: 16px; min-height: 40px; }
+  .bfb-hintline{ font-size: 13.5px; color: var(--bt-amber); background: rgba(252,211,77,0.1);
+    border: 1px dashed rgba(252,211,77,0.4); border-radius: 10px; padding: 9px 12px; margin-top: 8px; }
+
+  .bfb-feedback{ font-size: 15.5px; color: #fff; margin-top: 16px; min-height: 22px; font-weight: 600; }
+  .bfb-feedback .bfb-good{ color: var(--bt-emerald); }
+  .bfb-feedback .bfb-bad{ color: var(--bt-rose); }
+  .bfb-explain{ font-size: 14px; color: var(--bt-slate); background: rgba(255,255,255,0.05);
+    border-radius: 12px; padding: 12px 14px; margin-top: 10px; line-height: 1.6; }
+  .bfb-botmsg{ margin-top: 12px; font-size: 14px; color: var(--bt-violet-soft); min-height: 22px; }
+  .bfb-botmsg .bfb-bot-badge{ color: var(--bt-violet); font-weight: 700; }
+  .bfb-reason{ margin-top: 12px; font-size: 12.5px; color: var(--bt-dim); border-top: 1px dashed var(--bt-line);
+    padding-top: 10px; display: flex; gap: 8px; align-items: baseline; }
+  .bfb-reason i{ color: var(--bt-cyan); }
+
+  .bfb-controls{ display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; justify-content: space-between; align-items: center; }
+  .bfb-keys{ font-size: 12px; color: var(--bt-dim); }
+  .bfb-keys code{ background: rgba(255,255,255,0.1); border: 1px solid var(--bt-line); border-radius: 5px; padding: 1px 6px; color: var(--bt-slate); }
+  .bfb-right{ display: flex; gap: 10px; }
+
+  /* Pause overlay */
+  .bfb-overlay{ position: fixed; inset: 0; background: rgba(7,10,30,0.82); backdrop-filter: blur(5px);
+    display: none; align-items: center; justify-content: center; z-index: 40; padding: 20px; }
+  .bfb-overlay.open{ display: flex; }
+  .bfb-panel{ background: #101742; border: 1px solid var(--bt-line); border-radius: 18px; padding: 26px; max-width: 420px; width: 100%; text-align: center; }
+  .bfb-panel h3{ color: #fff; font-size: 22px; margin: 0 0 8px; }
+  .bfb-panel p{ color: var(--bt-dim); font-size: 14px; margin: 0 0 20px; }
+  .bfb-panel-actions{ display: grid; gap: 10px; }
+
+  /* End screen */
+  .bfb-result-hero{ text-align: center; padding: 12px 0 4px; }
+  .bfb-result-icon{ font-size: 54px; }
+  .bfb-result-hero h2{ color: #fff; font-size: clamp(24px, 4vw, 34px); margin: 6px 0 4px; font-family: "Playfair Display", serif; }
+  .bfb-result-hero p{ color: var(--bt-slate); margin: 0 0 14px; font-size: 15px; }
+  .bfb-tally{ display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; margin: 20px 0; }
+  .bfb-tally .bfb-pro-stat{ background: var(--bt-card); border: 1px solid var(--bt-line); border-radius: 14px; }
+  .bfb-sect-title{ color: #fff; font-size: 15px; font-weight: 700; margin: 22px 0 10px; display: flex; gap: 8px; align-items: center; }
+  .bfb-sect-title i{ color: var(--bt-cyan); }
+  .bfb-roundlist{ display: grid; grid-template-columns: repeat(auto-fill, minmax(66px, 1fr)); gap: 8px; }
+  .bfb-round-cell{ text-align: center; background: rgba(255,255,255,0.05); border: 1px solid var(--bt-line);
+    border-radius: 10px; padding: 8px 4px; font-size: 12px; }
+  .bfb-round-cell b{ display: block; font-size: 15px; }
+  .bfb-round-cell.win b{ color: var(--bt-emerald); }
+  .bfb-round-cell.lose b{ color: var(--bt-rose); }
+  .bfb-round-cell.tie b{ color: var(--bt-amber); }
+  .bfb-round-cell span{ color: var(--bt-dim); font-size: 10.5px; text-transform: uppercase; letter-spacing: .04em; }
+  .bfb-topiclist{ display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 9px; }
+  .bfb-topic-cell{ background: rgba(255,255,255,0.05); border: 1px solid var(--bt-line); border-radius: 10px; padding: 9px 12px; font-size: 12.5px; }
+  .bfb-topic-cell b{ display: block; color: #fff; font-weight: 600; margin-bottom: 2px; }
+  .bfb-mastery{ height: 6px; border-radius: 999px; background: rgba(255,255,255,0.1); overflow: hidden; margin-top: 5px; }
+  .bfb-mastery i{ display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #22d3ee, #a78bfa); }
+  .bfb-newbest{ color: var(--bt-amber); font-size: 13.5px; text-align: center; margin: 14px 0 0; }
+
+  /* SEO section */
+  .bfb-seo{ margin-top: 34px; }
+  .bfb-seo h2{ font-family: "Playfair Display", serif; color: #fff; font-size: 24px; margin: 0 0 12px; }
+  .bfb-seo h3{ color: #fff; font-size: 17px; margin: 20px 0 8px; }
+  .bfb-seo p, .bfb-seo li{ font-size: 14.5px; line-height: 1.7; color: var(--bt-slate); }
+  .bfb-seo ul{ padding-left: 20px; }
+  .bfb-game-cards{ display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 8px; }
+  .bfb-game-link{ display: flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.05);
+    border: 1px solid var(--bt-line); border-radius: 12px; padding: 12px 14px; color: var(--bt-slate);
+    font-size: 13.5px; font-weight: 600; text-decoration: none; transition: transform .15s ease, border-color .15s ease; }
+  .bfb-game-link:hover{ color: #fff; border-color: rgba(34,211,238,0.5); transform: translateY(-2px); }
+  .bfb-game-link span{ font-size: 18px; }
+
+  .bfb-screen[hidden]{ display: none !important; }
+  @media (prefers-reduced-motion: reduce){
+    .bfb-ans.reveal{ animation: none; }
+    .bfb-option, .bfb-btn, .bfb-ans, .bfb-game-link{ transition: none; }
+    .bfb-pbar, .bfb-timer-fill{ transition: none; }
+  }
+  </style>
+</head>
+<body>
+  <div class="bfb-page">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="/" class="nav-logo">Vyasa Academy</a>
+        <button class="hamburger" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/#courses">Courses</a></li>
+          <li><a href="/cbse-study-material/">Study Material</a></li>
+          <li><a href="/maths-games/" class="active">Maths Games</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="bfb-wrap">
+
+      <!-- ============ LOBBY ============ -->
+      <section class="bfb-screen" id="btStart" aria-label="Beat the Bot setup">
+        <div class="bfb-hero">
+          <div class="bfb-eyebrow">Adaptive maths battle game</div>
+          <h1>Beat <span class="bfb-bot-glow">the Bot</span></h1>
+          <p>Face an adaptive AI maths rival for the same questions, and out-answer it. The engine studies your strengths, questions your weak spots, and raises or lowers the stakes — one honest battle at a time.</p>
+          <div class="bfb-hr" aria-hidden="true"></div>
+        </div>
+
+        <div class="bfb-pro" aria-label="Your profile">
+          <div class="bfb-pro-stat" role="img" aria-label="Player avatar">
+            <span style="font-size:30px;">🧑‍🎓</span>
+          </div>
+          <div class="bfb-pro-stat"><b id="btPLevel">Level 1</b><span>Adventurer</span></div>
+          <div class="bfb-pro-stat"><b id="btPXp">0 XP</b><span>Experience</span></div>
+          <div class="bfb-pro-stat"><b id="btPGames">0</b><span>Battles</span></div>
+          <div class="bfb-pro-stat"><b id="btPWins">0</b><span>Wins</span></div>
+          <div class="bfb-pro-stat"><b id="btPStreak">0</b><span>Best streak</span></div>
+        </div>
+
+        <div class="bfb-lobby">
+          <div class="bfb-card">
+            <h2><i class="fas fa-gamepad" aria-hidden="true"></i> Choose your mode</h2>
+            <div class="bfb-group">
+              <div class="bfb-options" id="btMode" role="radiogroup" aria-label="Game mode">
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="warmup">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">🏃 Warm-up Circuit</span>
+                  <span class="bfb-opt-sub">6 gentle rounds to find your rhythm.</span>
+                </button>
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="arena">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">⚔️ Adaptive Arena</span>
+                  <span class="bfb-opt-sub">8 rounds across every topic. The bot adapts with you.</span>
+                </button>
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="bender">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">🧠 Brain Bender</span>
+                  <span class="bfb-opt-sub">8 multi-step algebra, fraction and logic battles.</span>
+                </button>
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="genius">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">👑 Genius Protocol</span>
+                  <span class="bfb-opt-sub">10 unforgiving rounds. Prove you can.</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="bfb-card">
+            <h2><i class="fas fa-sliders-h" aria-hidden="true"></i> Battle settings</h2>
+            <div class="bfb-group">
+              <label id="btLevelLabel" for="btLevel">Difficulty band</label>
+              <div class="bfb-options" id="btLevel" role="radiogroup" aria-labelledby="btLevelLabel">
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="beginner">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">🏅 Beginner</span><span class="bfb-opt-sub">Foundation questions (Primary, CBSE Class 6–7).</span>
+                </button>
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="intermediate">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">💪 Intermediate</span><span class="bfb-opt-sub">Foundation and challenger (Classes 7–9).</span>
+                </button>
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="advanced">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">🚀 Advanced</span><span class="bfb-opt-sub">Challenger and elite (Classes 9–12).</span>
+                </button>
+              </div>
+            </div>
+            <div class="bfb-group">
+              <label id="btBotLabel" for="btBot">Opponent</label>
+              <div class="bfb-options" id="btBot" role="radiogroup" aria-labelledby="btBotLabel">
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="oracle">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">🤖 The Oracle</span><span class="bfb-opt-sub">Calm and precise. Rarely slips.</span>
+                </button>
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="blitzer">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">⚡ Turbo Blitzer</span><span class="bfb-opt-sub">Blindingly fast, occasionally reckless.</span>
+                </button>
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="wildcard">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">🎭 The Wildcard</span><span class="bfb-opt-sub">Brilliant one round, baffled the next.</span>
+                </button>
+              </div>
+            </div>
+            <div class="bfb-group">
+              <label id="btTimingLabel" for="btTiming">Round timer</label>
+              <div class="bfb-options" id="btTiming" role="radiogroup" aria-labelledby="btTimingLabel">
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="steady">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">⏱️ Steady</span><span class="bfb-opt-sub">25 seconds. Read carefully.</span>
+                </button>
+                <button type="button" class="bfb-option" role="radio" aria-checked="false" data-value="fast">
+                  <span class="bfb-check" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+                  <span class="bfb-opt-title">⚡ Fast</span><span class="bfb-opt-sub">15 seconds. Think on your feet.</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="bfb-card">
+            <div id="btHowChip" class="bfb-tag bfb-tag-cyan" role="status" aria-live="polite"></div>
+            <h2 style="margin-top:12px;"><i class="fas fa-bolt" aria-hidden="true"></i> Into battle</h2>
+            <p style="font-size:14px;color:var(--bt-dim);margin:0 0 14px;">Both of you answer the same question. Score by accuracy and speed; lose points for wrong guesses. Reach the most points to win.</p>
+            <div class="bfb-start-row">
+              <button type="button" class="bfb-btn bfb-btn-primary" id="btStartBtn"><i class="fas fa-fist-raised" aria-hidden="true"></i> Start Battle</button>
+              <a class="bfb-btn bfb-btn-ghost" href="/maths-games/"><i class="fas fa-arrow-left" aria-hidden="true"></i> All games</a>
+            </div>
+          </div>
+
+          <div class="bfb-card">
+            <h2><i class="fas fa-trophy" aria-hidden="true"></i> Your achievements</h2>
+            <div id="btAchNone" class="bfb-none">No achievements yet. Finish a battle to earn your first badge.</div>
+            <div id="btAchList" class="bfb-ach-list"></div>
+          </div>
+
+          <div class="bfb-card">
+            <h2><i class="fas fa-compass" aria-hidden="true"></i> How to play</h2>
+            <div class="bfb-how">
+              <div class="bfb-how-step"><div class="bfb-how-num">STEP 1</div><h3>Set the stage</h3><p>Pick a mode, difficulty band, opponent and timer. The Adaptive Arena tunes every question to your level.</p></div>
+              <div class="bfb-how-step"><div class="bfb-how-num">STEP 2</div><h3>Answer faster than the bot</h3><p>Each round both of you take the same question. Tap A–D (or keys 1–4). Every correct answer scores points for you <em>and</em> your rival.</p></div>
+              <div class="bfb-how-step"><div class="bfb-how-num">STEP 3</div><h3>Watch it adapt</h3><p>Nail a topic and the engine raises the challenge. Miss and it eases back — every change is explained after each round.</p></div>
+              <div class="bfb-how-step"><div class="bfb-how-num">STEP 4</div><h3>Compete fairly</h3><p>Wrong guesses cost points and hints cut your reward. Accuracy beats speed, so think twice before locking in.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ BATTLE ============ -->
+      <section class="bfb-screen" id="btBattle" aria-label="Battle in progress" hidden>
+        <div class="bfb-hero">
+          <div class="bfb-eyebrow" id="btBattleMode">Adaptive Arena</div>
+          <h1><span class="bfb-bot-glow" id="btRoundTitle">Round 1</span></h1>
+        </div>
+
+        <div class="bfb-arena">
+          <div class="bfb-fighter" id="btpSide">
+            <div class="bfb-fig-top">
+              <div class="bfb-avatar" role="img" aria-label="You">🧑‍🎓</div>
+              <div>
+                <div class="bfb-fig-name">You</div>
+                <div class="bfb-fig-sub" id="btpName">Student</div>
+              </div>
+            </div>
+            <div class="bfb-fig-nums" id="btpScorebox">
+              <div><span>Score</span><b id="btpScore">0</b></div>
+              <div><span>Streak</span><b id="btpStreak">0</b></div>
+              <div><span>Acc</span><b id="btpAcc">—</b></div>
+            </div>
+            <div class="bfb-pbarwrap" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Your battle power"><div class="bfb-pbar" id="btpPower"></div></div>
+          </div>
+          <div class="bfb-vs">VS<small>same question</small></div>
+          <div class="bfb-fighter bot" id="btbSide">
+            <div class="bfb-fig-top">
+              <div class="bfb-avatar" role="img" aria-label="Opponent">🤖</div>
+              <div>
+                <div class="bfb-fig-name" id="btbName">The Oracle</div>
+                <div class="bfb-fig-sub" id="btbSub">skill 62%</div>
+              </div>
+            </div>
+            <div class="bfb-fig-nums" id="btbScorebox">
+              <div><span>Score</span><b id="btbScore">0</b></div>
+              <div><span>Streak</span><b id="btbStreak">0</b></div>
+              <div><span>Acc</span><b id="btbAcc">—</b></div>
+            </div>
+            <div class="bfb-pbarwrap" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Opponent battle power"><div class="bfb-pbar" id="btbPower"></div></div>
+          </div>
+        </div>
+
+        <div class="bfb-hud">
+          <div class="bfb-hud-tile"><span>Round</span><b id="btRoundVal">1 / 8</b></div>
+          <div class="bfb-hud-tile"><span>Battle power</span><b id="btPowerVal">50%</b></div>
+          <div class="bfb-hud-tile"><span>Your XP</span><b id="btXpVal">0</b></div>
+          <div class="bfb-hud-tile"><span>Level</span><b id="btLevelVal">1</b></div>
+        </div>
+
+        <div class="bfb-roundbar">
+          <span class="bfb-tag bfb-tag-cyan" id="btQTopic">Topic</span>
+          <span class="bfb-tag bfb-tag-violet" id="btQDk">Difficulty</span>
+          <span class="bfb-tag bfb-tag-white" id="btRoundMsPill">25s</span>
+          <div class="bfb-timer" id="btTimer">
+            <div class="bfb-timer-top"><span>Time left</span><b id="btTimerVal">25s</b></div>
+            <div class="bfb-timer-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" aria-label="Round time remaining"><div class="bfb-timer-fill" id="btTimerFill"></div></div>
+          </div>
+        </div>
+
+        <div class="bfb-question">
+          <div class="bfb-qhead">
+            <span class="bfb-tag bfb-tag-cyan"><i class="fas fa-question" aria-hidden="true"></i> Question</span>
+            <span class="bfb-tag bfb-tag-amber" id="btBoostChip">0 XP on the line</span>
+          </div>
+          <p class="bfb-qtext" id="btQText">Loading…</p>
+          <div class="bfb-options" id="btOptions"></div>
+          <div class="bfb-hintzone">
+            <button type="button" class="bfb-btn bfb-btn-sm bfb-btn-ghost" id="btHintBtn" title="See a method hint (reduces the round reward)">
+              <i class="fas fa-lightbulb" aria-hidden="true"></i> Hint (2 left)
+            </button>
+            <div class="bfb-hintline" id="btHintMsg" hidden></div>
+          </div>
+          <div class="bfb-feedback" id="btFeedback" role="status" aria-live="polite"></div>
+          <div class="bfb-explain" id="btExplain" hidden></div>
+          <div class="bfb-botmsg" id="btBotMsg" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="bfb-controls">
+          <div class="bfb-keys">Keys: <code>1</code>–<code>4</code> answer · <code>H</code> hint · <code>P</code> pause</div>
+          <div class="bfb-right">
+            <button type="button" class="bfb-btn bfb-btn-sm bfb-btn-ghost" id="btPauseBtn"><i class="fas fa-pause" aria-hidden="true"></i> Pause</button>
+            <button type="button" class="bfb-btn bfb-btn-sm bfb-btn-ghost" id="btRestartBtn"><i class="fas fa-redo" aria-hidden="true"></i> Restart</button>
+            <button type="button" class="bfb-btn bfb-btn-sm bfb-btn-ghost" id="btExitBtn"><i class="fas fa-times" aria-hidden="true"></i> Abandon</button>
+            <button type="button" class="bfb-btn bfb-btn-primary" id="btNextBtn" hidden><i class="fas fa-arrow-right" aria-hidden="true"></i> Next round</button>
+          </div>
+        </div>
+
+        <div class="bfb-reason" id="btReasonWrap">
+          <i class="fas fa-route" aria-hidden="true"></i>
+          <span id="btReason" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <!-- ============ RESULTS ============ -->
+      <section class="bfb-screen" id="btEnd" aria-label="Battle results" hidden>
+        <div class="bfb-result-hero">
+          <div class="bfb-result-icon" id="btResIcon">🏆</div>
+          <h2 id="btResHead">Victory!</h2>
+          <p id="btFbMsg">You out-answered the bot across 8 rounds.</p>
+        </div>
+
+        <div class="bfb-card">
+          <div class="bfb-tally">
+            <div class="bfb-pro-stat"><span>Your score</span><b id="btResScore">0</b></div>
+            <div class="bfb-pro-stat"><span>Bot score</span><b id="btResBotScore">0</b></div>
+            <div class="bfb-pro-stat"><span>Accuracy</span><b id="btResAcc">0%</b></div>
+            <div class="bfb-pro-stat"><span>Rounds won</span><b id="btResRoundsW">0</b></div>
+            <div class="bfb-pro-stat"><span>Best streak</span><b id="btResStreak">0</b></div>
+            <div class="bfb-pro-stat"><span>Avg answer</span><b id="btResAvgT">—</b></div>
+            <div class="bfb-pro-stat"><span>XP earned</span><b id="btResXp">+0</b></div>
+            <div class="bfb-pro-stat"><span>Level</span><b id="btResLevel">1</b></div>
+          </div>
+          <div id="btNewBest" class="bfb-newbest" hidden><i class="fas fa-crown" aria-hidden="true"></i> New personal best score!</div>
+
+          <h3 class="bfb-sect-title"><i class="fas fa-list-ol" aria-hidden="true"></i> Round recap</h3>
+          <div class="bfb-roundlist" id="btRoundList"></div>
+
+          <h3 class="bfb-sect-title"><i class="fas fa-chart-line" aria-hidden="true"></i> Topics of the battle</h3>
+          <div class="bfb-topiclist" id="btTopicList"></div>
+
+          <h3 class="bfb-sect-title"><i class="fas fa-medal" aria-hidden="true"></i> Achievement progress</h3>
+          <div class="bfb-ach-list" id="btEndAchList"></div>
+
+          <div class="bfb-controls" style="margin-top:26px;justify-content:center;">
+            <button type="button" class="bfb-btn bfb-btn-primary" id="btRematch"><i class="fas fa-redo" aria-hidden="true"></i> Rematch</button>
+            <button type="button" class="bfb-btn bfb-btn-ghost" id="btChangeMode"><i class="fas fa-cog" aria-hidden="true"></i> Change mode</button>
+            <a class="bfb-btn bfb-btn-ghost" href="/maths-games/"><i class="fas fa-arrow-left" aria-hidden="true"></i> All games</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SEO / education ============ -->
+      <section class="bfb-seo" aria-label="Learning about Beat the Bot">
+        <h2>Beat the Bot: a maths duel that reads you</h2>
+        <p>Most maths games serve the same questions to every learner. <strong>Beat the Bot</strong> is different: an adaptive engine studies how you perform in each topic — fractions, algebra, geometry and more — then chooses the next question to target your weakest area while raising the challenge as you improve. Meanwhile the bot faces <strong>exactly the same question</strong> you do, so the scoreboard stays honest. No fabricated answers, no guessing rewarded, no mystery difficulty.</p>
+        <h3>What the adaptive engine watches</h3>
+        <ul>
+          <li><strong>Topic mastery.</strong> Every attempt, correct or not, updates a per-topic mastery score with recent performance weighted most.</li>
+          <li><strong>Confidence.</strong> A topic needs several real attempts before the engine treats its level as reliable — one lucky answer never decides anything.</li>
+          <li><strong>Fast guessing.</strong> Answering in under two and a half seconds and getting it wrong plants a "guess" flag: it barely moves your mastery and your confidence stays low.</li>
+          <li><strong>Repeated errors.</strong> Picking the same wrong answer on the same topic twice marks a misconception and steers the next question straight back to the same skill.</li>
+          <li><strong>Reasons, not riddles.</strong> Every difficulty change is announced — "You aced the last three, moving up a level" — so learners always know why the game just got harder or gentler.</li>
+        </ul>
+        <h3>Why accuracy always beats speed</h3>
+        <p>Scoring is transparent. A correct answer earns base points scaled by difficulty (Foundation 1×, Challenger 1.6×, Elite 2.4×). Speed adds a bonus capped at 40% of the base — so rushing can never outrank understanding. Streaks add a small bonus, hints cut 25% off the round reward, and each wrong answer costs points. Tie-breaks fall back to accuracy, then average response time.</p>
+        <h3>Four battle modes</h3>
+        <ul>
+          <li><strong>Warm-up Circuit</strong> — six Foundation rounds to find your rhythm, always difficulty 1.</li>
+          <li><strong>Adaptive Arena</strong> — the full roster of topics with fully adaptive difficulty.</li>
+          <li><strong>Brain Bender</strong> — multi-step algebra, fractions, percentages, ratios and reasoning.</li>
+          <li><strong>Genius Protocol</strong> — the longest and hardest gauntlet for ambitious learners.</li>
+        </ul>
+        <h3>Your progress travels with you</h3>
+        <p>Your XP, level, achievements, personal bests and per-topic mastery are saved in your browser — no account needed. Achievements cover first wins, perfect rounds, 8-answer streaks, no-hint victories, comebacks, speed stars and mastery badges. If storage is unavailable, the game simply continues without saving; nothing breaks.</p>
+
+        <h2 style="margin-top:32px;">More maths games at Vyasa Academy</h2>
+        <div class="bfb-game-cards">
+          <a class="bfb-game-link" href="/maths-games/coordinate-shooter/"><span>🎯</span> Coordinate Shooter</a>
+          <a class="bfb-game-link" href="/maths-games/data-detective/"><span>🕵️</span> Data Detective</a>
+          <a class="bfb-game-link" href="/maths-games/equation-hunter/"><span>🔎</span> Equation Hunter</a>
+          <a class="bfb-game-link" href="/maths-games/factor-detective/"><span>🧮</span> Factor Detective</a>
+          <a class="bfb-game-link" href="/maths-games/geometry-builder/"><span>📐</span> Geometry Builder</a>
+          <a class="bfb-game-link" href="/maths-games/number-ninja/"><span>🥷</span> Number Ninja</a>
+          <a class="bfb-game-link" href="/maths-games/probability-challenge/"><span>🎲</span> Probability Challenge</a>
+          <a class="bfb-game-link" href="/maths-games/speed-challenge/"><span>⚡</span> Speed Challenge</a>
+          <a class="bfb-game-link" href="/maths-games/square-root-ninja/"><span>🔢</span> Square &amp; Root Ninja</a>
+          <a class="bfb-game-link" href="/maths-games/"><span>🎮</span> All maths games</a>
+        </div>
+
+        <p style="margin-top:22px;">Looking for structured help? Explore free <a href="/cbse-study-material/" style="color:var(--bt-cyan);">CBSE study material</a>, or open <a href="/cbse-study-material/class-10/mathematics/" style="color:var(--bt-cyan);">Class 10 Mathematics notes and practice papers</a> to pair quizzes with revision.</p>
+      </section>
+    </main>
+
+    <div class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>Vyasa Academy</h3>
+          <p>Free, focused study material and interactive maths games for CBSE and ICSE students.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Study Material</h3>
+          <ul>
+            <li><a href="/cbse-study-material/">CBSE Study Material</a></li>
+            <li><a href="/cbse-study-material/class-10/mathematics/">Class 10 Mathematics</a></li>
+            <li><a href="/maths-games/">Maths Games</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Navigate</h3>
+          <ul>
+            <li><a href="/#courses">Courses</a></li>
+            <li><a href="/#about">About</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom container">
+        <p>© <span id="year">2026</span> Vyasa Academy. All rights reserved.</p>
+        <p>Made for curious students.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ PAUSE OVERLAY ============ -->
+  <div class="bfb-overlay" id="btPausedOverlay" role="dialog" aria-modal="true" aria-labelledby="btPauseTitle">
+    <div class="bfb-panel">
+      <h3 id="btPauseTitle">Battle paused</h3>
+      <p>The timer is on hold. Take a breath, then jump back in.</p>
+      <div class="bfb-panel-actions">
+        <button type="button" class="bfb-btn bfb-btn-primary" id="btPauseResume"><i class="fas fa-play" aria-hidden="true"></i> Resume</button>
+        <button type="button" class="bfb-btn bfb-btn-ghost" id="btPauseRestart"><i class="fas fa-redo" aria-hidden="true"></i> Restart match</button>
+        <button type="button" class="bfb-btn bfb-btn-ghost" id="btPauseExit"><i class="fas fa-times" aria-hidden="true"></i> Abandon</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+(function () {
+  "use strict";
+
+  /* =====================================================================
+   * BEAT THE BOT - adaptive maths battle game
+   * Modules: rng, generators, adaptive engine, bot, scoring, persistence,
+   *          match machine, UI. Exported for tests as window.__BT__ when
+   *          window.__BT_TEST__ is set.
+   * ===================================================================== */
+
+  var LS_KEY = "vyasa_beat_the_bot_stats";
+  var PLAYER_NAME = "Student";
+  var BG_IMAGES = ["https://www.vyasaacademy.in/images/classroom.png"];
+
+  /* ---------------- small utils ---------------- */
+  function ri(a, b, rng) { return a + Math.floor(rng() * (b - a + 1)); }
+  function pick(arr, rng) { return arr[Math.floor(rng() * arr.length)]; }
+  function shuffle(arr, rng) {
+    for (var i = arr.length - 1; i > 0; i--) {
+      var j = Math.floor(rng() * (i + 1));
+      var t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+    }
+    return arr;
+  }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function gcd(a, b) {
+    a = Math.abs(a); b = Math.abs(b);
+    while (b) { var t = b; b = a % b; a = t; }
+    return a || 1;
+  }
+  function reduceFrac(n, d) {
+    if (d <= 0) return "1/1";
+    var g = gcd(n, d);
+    return (n / g) + "/" + (d / g);
+  }
+  function isPrime(n) {
+    if (n < 2) return false;
+    if (n < 4) return true;
+    if (n % 2 === 0) return false;
+    for (var i = 3; i * i <= n; i += 2) if (n % i === 0) return false;
+    return true;
+  }
+  function numStr(v) {
+    if (typeof v !== "number" || !isFinite(v)) return String(v);
+    var s = String(Math.round(v * 1000) / 1000);
+    if (s.indexOf(".") >= 0) { s = s.replace(/0+$/, "").replace(/\.$/, ""); }
+    return s;
+  }
+  function dec2(n) {
+    var s = String(n);
+    while (s.length < 2) s = "0" + s;
+    return s;
+  }
+  function divsOf(N) {
+    var out = [];
+    for (var i = 1; i <= N; i++) if (N % i === 0) out.push(i);
+    return out;
+  }
+
+  /* ---------------- seeded RNG ---------------- */
+  function mulberry(seed) {
+    var a = seed >>> 0;
+    return function () {
+      a |= 0;
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  /* ---------------- config ---------------- */
+  var TOPICS = [
+    { id: "addsub", label: "Addition & Subtraction", icon: "➕" },
+    { id: "muldiv", label: "Multiplication & Division", icon: "✖️" },
+    { id: "fractions", label: "Fractions", icon: "🍰" },
+    { id: "decimals", label: "Decimals", icon: "🔟" },
+    { id: "percent", label: "Percentages", icon: "％" },
+    { id: "ratio", label: "Ratios", icon: "⚖️" },
+    { id: "integers", label: "Integers & Negatives", icon: "🧭" },
+    { id: "factors", label: "Factors, Multiples & Primes", icon: "🧮" },
+    { id: "algebra", label: "Algebra", icon: "𝓍" },
+    { id: "sequences", label: "Sequences & Patterns", icon: "🔢" },
+    { id: "powers", label: "Powers & Order of Operations", icon: "⬆️" },
+    { id: "geometry", label: "Geometry, Perimeter & Area", icon: "📐" },
+    { id: "coordinate", label: "Coordinate Geometry", icon: "🗺️" },
+    { id: "stats", label: "Probability & Statistics", icon: "📊" }
+  ];
+  var TOPIC_MAP = {};
+  for (var ti = 0; ti < TOPICS.length; ti++) TOPIC_MAP[TOPICS[ti].id] = TOPICS[ti];
+  var ALL_TOPICS = TOPICS.map(function (t) { return t.id; });
+
+  var DIFF_WEIGHT = { 1: 1, 2: 1.6, 3: 2.4 };
+  var DIFF_NAME = { 1: "Foundation", 2: "Challenger", 3: "Elite" };
+
+  var MODES = {
+    warmup: { label: "Warm-up Circuit", icon: "🏃", rounds: 6, roundMs: 25000, minDiff: 1, maxDiff: 1, adaptive: false, topics: ["addsub", "muldiv", "integers", "powers"], how: "6 gentle rounds. Questions stay at Foundation level." },
+    arena: { label: "Adaptive Arena", icon: "⚔️", rounds: 8, roundMs: 20000, minDiff: 1, maxDiff: 3, adaptive: true, topics: ALL_TOPICS, how: "8 rounds across every topic. The engine adapts each question to you." },
+    bender: { label: "Brain Bender", icon: "🧠", rounds: 8, roundMs: 30000, minDiff: 2, maxDiff: 3, adaptive: true, topics: ["fractions", "decimals", "percent", "ratio", "algebra", "sequences", "powers", "geometry", "stats"], how: "8 multi-step algebra, fraction and logic battles." },
+    genius: { label: "Genius Protocol", icon: "👑", rounds: 10, roundMs: 25000, minDiff: 2, maxDiff: 3, adaptive: true, topics: ALL_TOPICS, how: "10 unforgiving rounds. Prove you can." }
+  };
+
+  var LEVELS = {
+    beginner: { label: "Beginner", min: 1, max: 1 },
+    intermediate: { label: "Intermediate", min: 1, max: 2 },
+    advanced: { label: "Advanced", min: 2, max: 3 }
+  };
+
+  var PRESETS = {
+    oracle: { name: "The Oracle", icon: "🤖", skill: 0.62, tempo: "thinker", tagline: "Calm, precise, rarely slips." },
+    blitzer: { name: "Turbo Blitzer", icon: "⚡", skill: 0.55, tempo: "blitz", tagline: "Blindingly fast, occasionally reckless." },
+    wildcard: { name: "The Wildcard", icon: "🎭", skill: 0.5, tempo: "wild", tagline: "Brilliant one round, baffled the next." }
+  };
+
+  var DIFF_ADJ = { 1: 0.06, 2: 0, 3: -0.08 };
+
+  var ACHIEVEMENTS = [
+    { id: "firstmatch", icon: "🎮", label: "First Blood", desc: "Complete your first battle" },
+    { id: "firstwin", icon: "🥇", label: "Rising Star", desc: "Win your first battle" },
+    { id: "streak8", icon: "🔥", label: "On Fire", desc: "Answer 8 in a row in one battle" },
+    { id: "perfect", icon: "💯", label: "Perfect Form", desc: "Finish a battle with 100% accuracy" },
+    { id: "cleanmind", icon: "🧘", label: "Clear Mind", desc: "Win a battle using no hints" },
+    { id: "comeback", icon: "🚀", label: "The Comeback", desc: "Win after trailing at some point" },
+    { id: "scholar", icon: "🎓", label: "Scholar", desc: "Reach mastery 0.8 on any topic" },
+    { id: "speedstar", icon: "💨", label: "Speed Star", desc: "Average under 8 seconds over 6+ rounds" }
+  ];
+  var ACH_MAP = {};
+  for (var ai = 0; ai < ACHIEVEMENTS.length; ai++) ACH_MAP[ACHIEVEMENTS[ai].id] = ACHIEVEMENTS[ai];
+
+  function bandFor(modeId, levelId) {
+    var mode = MODES[modeId] || MODES.arena;
+    var lvl = LEVELS[levelId] || LEVELS.intermediate;
+    var lo = Math.max(mode.minDiff, lvl.min);
+    var hi = Math.min(mode.maxDiff, lvl.max);
+    if (hi < lo) { lo = mode.minDiff; hi = mode.maxDiff; }
+    return { min: lo, max: hi, adaptive: !!mode.adaptive };
+  }
+
+  var CURRENT_YEAR = new Date().getFullYear();
+  function startSeed() {
+    return (Math.floor(Math.random() * 1000000)) >>> 0;
+  }
+
+  /* ---------------- options scaffolding ---------------- */
+  function fracCandidates(s) {
+    var p = s.split("/");
+    if (p.length < 2) return [];
+    var n = parseInt(p[0], 10), d = parseInt(p[1], 10);
+    if (!isFinite(n) || !isFinite(d) || d <= 0 || n <= 0) return [];
+    var cands = [];
+    if (n > 1) cands.push((n - 1) + "/" + d);
+    cands.push((n + 1) + "/" + d);
+    if (d > 1) cands.push(n + "/" + (d - 1));
+    cands.push(n + "/" + (d + 1));
+    cands.push((n + d) + "/" + d);
+    cands.push((n * 2) + "/" + d);
+    cands.push((n * 2 + 1) + "/" + (d * 2 + 1));
+    return cands;
+  }
+  function fracEqual(a, b) {
+    if (a === b) return true;
+    var pa = a.split("/"), pb = b.split("/");
+    if (pa.length < 2 || pb.length < 2) return false;
+    var n1 = parseInt(pa[0], 10), d1 = parseInt(pa[1], 10);
+    var n2 = parseInt(pb[0], 10), d2 = parseInt(pb[1], 10);
+    return n1 * d2 === n2 * d1;
+  }
+  function coordCands(s) {
+    var m = s.match(/-?\d+/g) || [];
+    if (m.length < 2) return [];
+    var x = parseInt(m[0], 10), y = parseInt(m[1], 10);
+    return [
+      "(" + (x + 1) + ", " + y + ")",
+      "(" + (x - 1) + ", " + y + ")",
+      "(" + x + ", " + (y + 1) + ")",
+      "(" + x + ", " + (y - 1) + ")",
+      "(" + (x + 1) + ", " + (y + 1) + ")",
+      "(" + (x - 1) + ", " + (y + 1) + ")",
+      "(" + y + ", " + x + ")"
+    ];
+  }
+  function ratioCands(s) {
+    var m = s.match(/-?\d+/g) || [];
+    if (m.length < 2) return [];
+    var a = parseInt(m[0], 10), b = parseInt(m[1], 10);
+    var out = [];
+    if (a > 1) out.push((a - 1) + " : " + b);
+    out.push((a + 1) + " : " + b);
+    if (b > 1) out.push(a + " : " + (b - 1));
+    out.push(a + " : " + (b + 1));
+    out.push((a + b) + " : " + b);
+    out.push(a + " : " + (a + b));
+    out.push(b + " : " + a);
+    return out;
+  }
+  function nearNumeric(ans, cfg) {
+    cfg = cfg || {};
+    var mag = Math.abs(ans);
+    var unit = Math.pow(10, Math.floor(Math.log10(Math.max(mag, 0.5))));
+    if (!isFinite(unit) || unit <= 0) unit = 1;
+    var cors = [];
+    var ks = [1, 2, 3];
+    for (var i = 0; i < ks.length; i++) {
+      cors.push(ans + ks[i] * unit);
+      cors.push(ans - ks[i] * unit);
+    }
+    cors.push(ans + unit * 5);
+    cors.push(ans - unit * 5);
+    if (ans !== 0) { cors.push(ans * 2); cors.push(ans * 3); }
+    if (ans !== 0 && Math.abs(ans % 2) < 1e-9) cors.push(ans / 2);
+    if (mag >= 10) { cors.push(ans + 10); cors.push(ans - 10); cors.push(ans + 100); cors.push(ans - 100); }
+    var pool = [];
+    var seen = {};
+    for (var j = 0; j < cors.length; j++) {
+      var c = cors[j];
+      if (typeof c !== "number" || !isFinite(c)) continue;
+      var cN = Math.round(c * 1000) / 1000;
+      if (!cfg.allowNeg && cN < (cfg.min || 0)) continue;
+      if (cN < (cfg.minAbs || -Infinity)) continue;
+      if (cN === ans) continue;
+      var key = String(cN);
+      if (!seen[key]) { seen[key] = 1; pool.push(cN); }
+    }
+    return pool;
+  }
+
+  function makeOptions(ans, rng, cfg) {
+    cfg = cfg || {};
+    var pool = [];
+    if (cfg.fullPool) {
+      pool = cfg.fullPool.slice();
+    } else if (typeof ans === "number") {
+      pool = nearNumeric(ans, cfg);
+      if (cfg.extraPool) pool = pool.concat(cfg.extraPool);
+    } else if (typeof ans === "string") {
+      if (cfg.extraPool) pool = pool.concat(cfg.extraPool);
+      if (ans.indexOf("/") >= 0) pool = pool.concat(fracCandidates(ans));
+      else if (ans.indexOf(")") >= 0) pool = pool.concat(coordCands(ans));
+      else if (ans.indexOf(":") >= 0) pool = pool.concat(ratioCands(ans));
+    }
+    var seen = {}, out = [];
+    for (var i = 0; i < pool.length; i++) {
+      var v = pool[i];
+      if (v === undefined || v === null || v === "") continue;
+      if (String(v) === String(ans)) continue;
+      if (typeof ans === "string" && ans.indexOf("/") >= 0) {
+        var vs = String(v);
+        if (vs.indexOf("/") < 0 || fracEqual(vs, ans)) continue;
+      }
+      var key = String(v);
+      if (!seen[key]) { seen[key] = 1; out.push(v); }
+    }
+    shuffle(out, rng);
+    var picks = out.slice(0, 3);
+    picks.push(ans);
+    shuffle(picks, rng);
+    var opts = [];
+    var ai = -1;
+    for (var j = 0; j < picks.length; j++) {
+      var raw = picks[j];
+      var lab = (typeof raw === "number") ? numStr(raw) : String(raw);
+      if (typeof raw === "number" && cfg.unit) lab = lab + cfg.unit;
+      if ((typeof raw === "number" ? raw === ans : String(raw) === String(ans))) ai = j;
+      opts.push({ k: j, label: lab, ans: raw });
+    }
+    if (ai < 0) ai = 0;
+    return { options: opts, answerIndex: ai };
+  }
+
+  var SEQ = 0;
+  function buildQuestion(gen, rng) {
+    var mo = makeOptions(gen.ans, rng, gen.opt || {});
+    SEQ = (SEQ + 1) % 1000000;
+    return {
+      id: String(SEQ),
+      topic: gen.topic,
+      topicLabel: TOPIC_MAP[gen.topic].label,
+      topicIcon: TOPIC_MAP[gen.topic].icon,
+      diff: gen.diff,
+      q: gen.q,
+      options: mo.options,
+      answer: mo.answerIndex,
+      value: mo.options[mo.answerIndex].label,
+      unit: (gen.opt && gen.opt.unit) ? gen.opt.unit : "",
+      explanation: gen.explanation
+    };
+  }
+
+  /* ---------------- helpers used by generators ---------------- */
+  function fullPoolFor(answers) {
+    var out = [];
+    for (var i = 0; i < answers.length; i++) if (answers.indexOf(answers[i]) === i) out.push(answers[i]);
+    return out;
+  }
+
+  function plusMinusQs(prefix, v) { return prefix + v; }
+
+  /* =====================================================================
+   * QUESTION GENERATORS  (14 topics)
+   * Each returns { topic, q, ans, opt, explanation }
+   * ===================================================================== */
+
+  function g_addsub(diff, rng) {
+    var a, b, c, ans, op, q, ex;
+    if (diff === 1) {
+      if (rng() < 0.5) {
+        a = ri(11, 49, rng); b = ri(11, 49, rng); ans = a + b;
+        q = "What is " + a + " + " + b + "?";
+        ex = a + " + " + b + " = " + ans + ". Add the tens and the ones columns separately.";
+      } else {
+        a = ri(35, 88, rng); b = ri(11, a - 6, rng); ans = a - b;
+        q = "What is " + a + " − " + b + "?";
+        ex = a + " − " + b + " = " + ans + ". Subtract place by place.";
+      }
+    } else if (diff === 2) {
+      if (rng() < 0.5) {
+        a = ri(40, 80, rng); b = ri(20, 50, rng); c = ri(10, Math.max(10, a + b - 40), rng); ans = a + b - c;
+        q = "What is " + a + " + " + b + " − " + c + "?";
+        ex = "Work left to right: " + a + " + " + b + " = " + (a + b) + ", then " + (a + b) + " − " + c + " = " + ans + ".";
+      } else {
+        a = ri(102, 240, rng); b = ri(45, a - 60, rng); ans = a - b;
+        q = "What is " + a + " − " + b + "?";
+        ex = a + " − " + b + " = " + ans + ".";
+      }
+    } else {
+      var mode = rng();
+      if (mode < 0.33) {
+        a = ri(210, 580, rng); b = ri(180, Math.max(180, a - 60), rng); ans = a - b;
+        q = "What is " + a + " − " + b + "?";
+        ex = a + " − " + b + " = " + ans + ".";
+      } else if (mode < 0.66) {
+        a = ri(212, 489, rng); b = ri(301, 499, rng); ans = a + b;
+        q = "What is " + a + " + " + b + "?";
+        ex = a + " + " + b + " = " + ans + ".";
+      } else {
+        a = ri(80, 160, rng); b = ri(40, 90, rng); c = ri(15, Math.max(15, a + b - 130), rng); ans = a + b - c;
+        q = "What is " + a + " + " + b + " − " + c + "?";
+        ex = a + " + " + b + " = " + (a + b) + ", then " + (a + b) + " − " + c + " = " + ans + ".";
+      }
+    }
+    return { topic: "addsub", q: q, ans: ans, explanation: ex };
+  }
+
+  function g_muldiv(diff, rng) {
+    var a, b, prod, ans, q, ex;
+    if (diff === 1) {
+      if (rng() < 0.5) {
+        a = ri(2, 9, rng); b = ri(2, 9, rng); ans = a * b;
+        q = "What is " + a + " × " + b + "?";
+        ex = "Recall your tables: " + a + " × " + b + " = " + ans + ".";
+      } else {
+        a = ri(3, 9, rng); b = ri(2, 9, rng); prod = a * b; ans = b;
+        q = "What is " + prod + " ÷ " + a + "?";
+        ex = "Because " + a + " × " + b + " = " + prod + ", dividing gives " + prod + " ÷ " + a + " = " + b + ".";
+      }
+    } else if (diff === 2) {
+      if (rng() < 0.5) {
+        a = ri(12, 19, rng); b = ri(3, 9, rng); ans = a * b;
+        q = "What is " + a + " × " + b + "?";
+        ex = a + " × " + b + " = " + ans + ". Break it into " + ("10 × " + b) + " plus " + ((a - 10) + " × " + b) + ".";
+      } else {
+        a = ri(12, 19, rng); b = ri(3, 9, rng); prod = a * b; ans = a;
+        q = "What is " + prod + " ÷ " + b + "?";
+        ex = "Because " + a + " × " + b + " = " + prod + ", dividing gives " + prod + " ÷ " + b + " = " + a + ".";
+      }
+    } else {
+      if (rng() < 0.5) {
+        a = ri(13, 24, rng); b = ri(12, 19, rng); ans = a * b;
+        q = "What is " + a + " × " + b + "?";
+        ex = a + " × " + b + " = " + ans + ".";
+      } else {
+        a = ri(3, 7, rng); b = ri(11, 19, rng); c = ri(2, 6, rng); ans = a * b * c;
+        q = "What is " + a + " × " + b + " × " + c + "?";
+        ex = a + " × " + b + " = " + (a * b) + ", then " + (a * b) + " × " + c + " = " + ans + ".";
+      }
+    }
+    return { topic: "muldiv", q: q, ans: ans, explanation: ex };
+  }
+
+  function g_fractions(diff, rng) {
+    var a, b, c, d, ansStr, q, ex;
+    function isFrac(v) { return typeof v === "string" && v.indexOf("/") >= 0; }
+    if (diff === 1) {
+      if (rng() < 0.5) {
+        var total = ri(4, 6, rng), p = ri(1, total - 1, rng);
+        ansStr = reduceFrac(p, total);
+        q = "A shape is divided into " + total + " equal parts and " + p + " of them are shaded. What fraction of the shape is shaded?";
+        ex = p + " of " + total + " equal parts is " + p + "/" + total + ", which simplifies to " + ansStr + ".";
+      } else {
+        var bases = [[1, 2], [1, 3], [2, 3], [3, 4], [1, 4], [1, 5]];
+        var base = pick(bases, rng);
+        var k = pick([2, 3], rng);
+        ansStr = (base[0] * k) + "/" + (base[1] * k);
+        q = "Which fraction has the same value as " + base[0] + "/" + base[1] + "?";
+        ex = base[0] + "/" + base[1] + " = (" + base[0] + " × " + k + ") / (" + base[1] + " × " + k + ") = " + ansStr + ". Multiplying top and bottom by the same number keeps the value equal.";
+      }
+    } else if (diff === 2) {
+      var mode = rng();
+      if (mode < 0.4) {
+        c = ri(5, 9, rng); a = ri(1, c - 2, rng); b = ri(1, c - 1 - a, rng);
+        ansStr = reduceFrac(a + b, c);
+        q = "What is " + a + "/" + c + " + " + b + "/" + c + "?";
+        ex = "Denominators match, so add the numerators: (" + a + " + " + b + ")/" + c + " = " + ansStr + ".";
+      } else if (mode < 0.75) {
+        a = ri(2, 4, rng); b = ri(3, 6, rng); c = ri(2, 5, rng); d = ri(3, 6, rng);
+        ansStr = reduceFrac(a * c, b * d);
+        q = "What is " + a + "/" + b + " × " + c + "/" + d + "?";
+        ex = "Multiply the tops and the bottoms: (" + a + " × " + c + ") / (" + b + " × " + d + ") = " + ansStr + ".";
+      } else {
+        var kk = ri(2, 4, rng), n = ri(2, 5, rng), dd = ri(3, 7, rng);
+        ansStr = reduceFrac(n, dd);
+        var sn = n * kk, sd = dd * kk;
+        q = "Simplify " + sn + "/" + sd + ".";
+        ex = "Divide top and bottom by their HCF " + kk + ": " + sn + " ÷ " + kk + " = " + n + " and " + sd + " ÷ " + kk + " = " + dd + ", giving " + ansStr + ".";
+      }
+    } else {
+      var mode3 = rng();
+      if (mode3 < 0.55) {
+        var pairs = [[2, 3], [2, 5], [3, 4], [3, 5], [3, 7], [4, 5], [2, 7], [3, 8]];
+        var pr = pick(pairs, rng);
+        a = pr[0]; b = pr[1];
+        ansStr = reduceFrac(a + b, a * b);
+        q = "What is 1/" + a + " + 1/" + b + "?";
+        ex = "Make the denominators alike: 1/" + a + " + 1/" + b + " = " + b + "/" + (a * b) + " + " + a + "/" + (a * b) + " = " + ansStr + ".";
+      } else {
+        var w = ri(2, 4, rng), nu = ri(1, 3, rng), de = ri(2, 4, rng);
+        ansStr = (w * de + nu) + "/" + de;
+        q = "What is " + w + " " + nu + "/" + de + " as an improper fraction?";
+        ex = w + " " + nu + "/" + de + " = (" + w + " × " + de + " + " + nu + ")/" + de + " = " + ansStr + ".";
+      }
+    }
+    return { topic: "fractions", q: q, ans: ansStr, explanation: ex };
+  }
+
+  function g_decimals(diff, rng) {
+    var a, b, d, n, ans, q, ex;
+    if (diff === 1) {
+      if (rng() < 0.6) {
+        a = ri(1, 7, rng); b = ri(1, 9 - a, rng); ans = (a + b) / 10;
+        q = "What is 0." + a + " + 0." + b + "?";
+        ex = a + " tenths + " + b + " tenths = " + (a + b) + " tenths = 0." + (a + b) + ".";
+      } else {
+        n = pick([30, 45, 60, 75, 80], rng); ans = n / 100;
+        q = "What is " + n + "/100 as a decimal?";
+        ex = n + " hundredths = 0." + dec2(n) + ". The decimal point moves two places left.";
+      }
+    } else if (diff === 2) {
+      if (rng() < 0.5) {
+        a = ri(11, 49, rng); b = ri(11, 99 - a - 10, rng); ans = (a + b) / 100;
+        q = "What is 0." + a + " + 0." + b + "?";
+        ex = "Line up the decimal points: 0." + a + " + 0." + b + " = 0." + (a + b) + ".";
+      } else {
+        a = ri(2, 9, rng); b = ri(2, 9, rng); ans = (a * b) / 10;
+        q = "What is 0." + a + " × " + b + "?";
+        ex = a + " tenths × " + b + " = " + (a * b) + " tenths = " + numStr(ans) + ". Multiply first, then move the decimal one place left.";
+      }
+    } else {
+      if (rng() < 0.6) {
+        a = ri(2, 8, rng); b = ri(2, 8, rng); ans = (a * b) / 100;
+        q = "What is 0." + a + " × 0." + b + "?";
+        ex = "0." + a + " × 0." + b + " = " + (a * b) + "/100 = " + numStr(ans) + ".";
+      } else {
+        var x = ri(1, 9, rng), y = ri(1, 9, rng);
+        while (y === x) y = ri(1, 9, rng);
+        var big = Math.max(x, y) / 10, small = Math.min(x, y) / 10;
+        ans = big;
+        q = "Which is larger: 0." + x + " or 0." + y + "?";
+        ex = "Compare the tenths digits first: " + Math.max(x, y) + " > " + Math.min(x, y) + ", so 0." + Math.max(x, y) + " is larger.";
+        return { topic: "decimals", q: q, ans: ans, opt: { min: 0, extraPool: [small] }, explanation: ex };
+      }
+    }
+    return { topic: "decimals", q: q, ans: ans, explanation: ex };
+  }
+
+  var PCT_D1 = [[25, 80, 20], [10, 250, 25], [50, 78, 39], [20, 45, 9], [5, 60, 3], [10, 140, 14], [25, 120, 30], [50, 96, 48]];
+  var PCT_D2 = [[15, 60, 9], [30, 40, 12], [40, 75, 30], [60, 25, 15], [75, 80, 60], [12, 50, 6], [45, 80, 36], [18, 50, 9]];
+  var PCT_WHAT = [[30, 120, 25], [15, 60, 25], [9, 25, 36], [12, 40, 30], [21, 35, 60], [6, 50, 12]];
+  function g_percent(diff, rng) {
+    var row, x, n, ans, q, ex;
+    if (diff === 1) {
+      if (rng() < 0.6) {
+        row = pick(PCT_D1, rng); x = row[0]; n = row[1]; ans = row[2];
+        q = "What is " + x + "% of " + n + "?";
+        ex = x + "% of " + n + " = (" + x + " × " + n + ") ÷ 100 = " + ans + ".";
+      } else {
+        var fb = pick([[3, 4], [1, 2], [1, 5], [2, 5], [1, 4], [3, 5]], rng);
+        ans = (fb[0] * 100) / fb[1];
+        q = "What is " + fb[0] + "/" + fb[1] + " as a percentage?";
+        ex = fb[0] + "/" + fb[1] + " = (" + fb[0] + " × 100) ÷ " + fb[1] + " = " + ans + "%.";
+      }
+    } else if (diff === 2) {
+      row = pick(PCT_D2, rng); x = row[0]; n = row[1]; ans = row[2];
+      q = "What is " + x + "% of " + n + "?";
+      ex = x + "% of " + n + " = (" + x + " × " + n + ") ÷ 100 = " + ans + ". Percent means 'out of 100'.";
+    } else {
+      var mode = rng();
+      if (mode < 0.4) {
+        var pairs = [[25, 160], [20, 75], [10, 220], [50, 30], [25, 88], [20, 140]];
+        row = pick(pairs, rng); x = row[0]; n = row[1]; ans = n + Math.round(n * x / 100);
+        q = "A number " + n + " is increased by " + x + "%. What is the new value?";
+        ex = "Increase of " + x + "% = " + x + "% of " + n + " = " + Math.round(n * x / 100) + ", so the new value is " + n + " + " + Math.round(n * x / 100) + " = " + ans + ".";
+      } else if (mode < 0.7) {
+        var disc = [[20, 80], [15, 60], [25, 120], [10, 250], [30, 40]];
+        row = pick(disc, rng); x = row[0]; n = row[1]; ans = n - Math.round(n * x / 100);
+        q = "A quantity " + n + " is reduced by " + x + "%. What is the new value?";
+        ex = "Reduction = " + x + "% of " + n + " = " + Math.round(n * x / 100) + ", so the new value is " + n + " − " + Math.round(n * x / 100) + " = " + ans + ".";
+      } else {
+        row = pick(PCT_WHAT, rng);
+        q = row[0] + " is what percent of " + row[1] + "?";
+        ans = row[2];
+        ex = "(part ÷ whole) × 100 = (" + row[0] + " ÷ " + row[1] + ") × 100 = " + row[2] + "%.";
+      }
+    }
+    return { topic: "percent", q: q, ans: ans, opt: { unit: "%" }, explanation: ex };
+  }
+
+  function g_ratio(diff, rng) {
+    var a, b, c, k, T, ans, ansS, q, ex;
+    if (diff === 1) {
+      if (rng() < 0.5) {
+        a = ri(2, 5, rng); c = ri(2, 5, rng); k = ri(2, 4, rng);
+        ansS = a + " : " + c;
+        q = "Simplify " + (a * k) + " : " + (c * k) + ".";
+        ex = "Divide both sides by their HCF " + k + ": " + (a * k) + " ÷ " + k + " = " + a + ", " + (c * k) + " ÷ " + k + " = " + c + ", so " + ansS + ".";
+      } else {
+        a = ri(2, 5, rng); c = ri(2, 5, rng); k = ri(2, 4, rng);
+        ansS = a + " : " + c;
+        q = "A bag has " + (a * k) + " red and " + (c * k) + " blue marbles. What is the ratio of red to blue in simplest form?";
+        ex = "Both numbers divide by " + k + ", leaving the simplest ratio " + ansS + ".";
+      }
+    } else if (diff === 2) {
+      a = ri(2, 4, rng); c = ri(2, 4, rng); k = ri(3, 9, rng);
+      T = (a + c) * k;
+      ans = Math.max(a, c) * k;
+      q = "Divide " + T + " in the ratio " + a + " : " + c + ". What is the larger share?";
+      ex = "Total parts = " + a + " + " + c + " = " + (a + c) + ". One part = " + T + " ÷ " + (a + c) + " = " + k + ". The larger share is " + Math.max(a, c) + " × " + k + " = " + ans + ".";
+    } else {
+      if (rng() < 0.5) {
+        a = ri(1, 3, rng); c = ri(1, 4, rng); b = ri(1, 5, rng); k = ri(2, 6, rng);
+        T = (a + c + b) * k;
+        ans = Math.max(a, Math.max(c, b)) * k;
+        q = "Divide " + T + " in the ratio " + a + " : " + c + " : " + b + ". What is the largest share?";
+        ex = "Total parts = " + (a + c + b) + ". One part = " + k + ". The largest share is " + Math.max(a, Math.max(c, b)) + " × " + k + " = " + ans + ".";
+      } else {
+        var r1 = ri(2, 5, rng), r2 = ri(2, 6, rng), kk = ri(2, 5, rng);
+        var first = r1 * kk, second = r2 * kk;
+        q = "Two numbers are in the ratio " + r1 + " : " + r2 + ". The first number is " + first + ". What is the second number?";
+        ans = second;
+        ex = "One part = " + first + " ÷ " + r1 + " = " + kk + ", so the second number = " + r2 + " × " + kk + " = " + second + ".";
+      }
+    }
+    var opt = ansS ? {} : { min: 0 };
+    return { topic: "ratio", q: q, ans: ansS !== undefined ? ansS : ans, opt: opt, explanation: ex };
+  }
+
+  function g_integers(diff, rng) {
+    var a, b, c, prod, ans, q, ex;
+    var opt = { allowNeg: true };
+    if (diff === 1) {
+      if (rng() < 0.5) {
+        var t = ri(-7, 3, rng), rise = ri(2, 9, rng);
+        ans = t + rise;
+        q = "The temperature is " + t + "°C and rises by " + rise + "°C. What is the new temperature?";
+        ex = t + " + " + rise + " = " + ans + ". So the new temperature is " + ans + "°C.";
+        opt = { unit: "°C", allowNeg: true };
+      } else {
+        a = ri(2, 9, rng); b = ri(1, 9, rng); ans = -(a + b);
+        q = "What is −" + a + " + (−" + b + ")?";
+        ex = "Adding two negatives: −" + a + " − " + b + " = −(" + a + " + " + b + ") = " + ans + ".";
+      }
+    } else if (diff === 2) {
+      var m = rng();
+      if (m < 0.3) {
+        a = ri(2, 9, rng); b = ri(2, 9, rng);
+        ans = -a - b;
+        q = "What is −" + a + " − " + b + "?";
+        ex = "Both terms are negative: −(" + a + " + " + b + ") = " + ans + ".";
+      } else if (m < 0.6) {
+        a = ri(2, 9, rng); b = ri(2, 9, rng);
+        ans = a + b;
+        q = "What is " + a + " − (−" + b + ")?";
+        ex = "Subtracting a negative is the same as adding it: " + a + " − (−" + b + ") = " + a + " + " + b + " = " + ans + ".";
+      } else {
+        a = ri(2, 9, rng); b = ri(2, 9, rng); ans = -(a * b);
+        q = "What is −" + a + " × " + b + "?";
+        ex = "A negative times a positive is negative: −(" + a + " × " + b + ") = " + ans + ".";
+      }
+    } else {
+      var m3 = rng();
+      if (m3 < 0.33) {
+        a = ri(2, 9, rng); b = ri(2, 9, rng); ans = a * b;
+        q = "What is −" + a + " × (−" + b + ")?";
+        ex = "A negative times a negative is positive: " + a + " × " + b + " = " + ans + ".";
+      } else if (m3 < 0.66) {
+        a = ri(2, 9, rng); b = ri(2, 9, rng); c = ri(1, 7, rng); ans = b - a - c;
+        q = "What is −" + a + " + " + b + " − " + c + "?";
+        ex = "Compute left to right: −" + a + " + " + b + " = " + (b - a) + ", then " + (b - a) + " − " + c + " = " + ans + ".";
+      } else {
+        a = ri(2, 9, rng); b = ri(2, 9, rng); prod = a * b; ans = b;
+        q = "What is (−" + prod + ") ÷ (−" + a + ")?";
+        ex = "Dividing two negatives gives a positive number: " + prod + " ÷ " + a + " = " + b + ".";
+      }
+    }
+    return { topic: "integers", q: q, ans: ans, opt: opt, explanation: ex };
+  }
+
+  function pickComposite(lo, hi, avoidSet, rng) {
+    for (var guard = 0; guard < 60; guard++) {
+      var v = ri(lo, hi, rng);
+      if (!isPrime(v) && !avoidSet[v]) return v;
+    }
+    return 4;
+  }
+  function g_factors(diff, rng) {
+    var n, k, m, correct, others, N, d, a, b, q, ex, optF;
+    if (diff === 1) {
+      if (rng() < 0.6) {
+        n = ri(3, 9, rng); k = ri(4, 9, rng); correct = n * k;
+        others = [];
+        var guard = 0;
+        while (others.length < 3 && guard < 80) {
+          guard++;
+          m = n * ri(3, 12, rng) + ri(1, n - 1, rng);
+          if (m % n !== 0 && m !== correct && others.indexOf(m) < 0) others.push(m);
+        }
+        q = "Which number is a multiple of " + n + "?";
+        ex = "A multiple of " + n + " is " + n + " times a whole number: " + n + " × " + k + " = " + correct + ".";
+        optF = { fullPool: fullPoolFor([correct].concat(others)) };
+      } else {
+        var primes = [13, 17, 19, 23, 29, 31];
+        correct = pick(primes, rng);
+        others = [];
+        var g2 = 0;
+        var avoid = {}; avoid[correct] = 1;
+        while (others.length < 3 && g2 < 60) {
+          g2++;
+          var v = pickComposite(20, 46, avoid, rng);
+          if (others.indexOf(v) < 0) { others.push(v); avoid[v] = 1; }
+        }
+        q = "Which number is prime?";
+        ex = correct + " is prime: its only factors are 1 and itself.";
+        optF = { fullPool: fullPoolFor([correct].concat(others)) };
+      }
+      return { topic: "factors", q: q, ans: correct, opt: optF, explanation: ex };
+    }
+    if (diff === 2) {
+      var m2 = rng();
+      if (m2 < 0.5) {
+        N = pick([36, 48, 60, 72], rng);
+        var dv = divsOf(N);
+        dv.shift(); dv.pop();
+        correct = pick(dv, rng);
+        others = [];
+        var g3 = 0;
+        while (others.length < 3 && g3 < 80) {
+          g3++;
+          var v2 = ri(2, N - 1, rng);
+          if (N % v2 !== 0 && v2 !== correct && others.indexOf(v2) < 0) others.push(v2);
+        }
+        q = "Which number is a factor of " + N + "?";
+        ex = N + " ÷ " + correct + " = " + (N / correct) + " with no remainder, so " + correct + " is a factor of " + N + ".";
+        optF = { fullPool: fullPoolFor([correct].concat(others)) };
+      } else if (m2 < 0.75) {
+        var hf = pick([[12, 18], [16, 24], [15, 25], [14, 21], [18, 27], [24, 36], [20, 30]], rng);
+        a = hf[0]; b = hf[1]; correct = gcd(a, b);
+        q = "What is the HCF of " + a + " and " + b + "?";
+        ex = "The highest common factor is " + correct + " (the largest number that divides both " + a + " and " + b + ").";
+      } else {
+        var lcpair = pick([[4, 6], [6, 8], [3, 5], [4, 5], [6, 10], [5, 7], [6, 9]], rng);
+        a = lcpair[0]; b = lcpair[1]; correct = (a * b) / gcd(a, b);
+        q = "What is the LCM of " + a + " and " + b + "?";
+        ex = "The lowest common multiple is " + correct + ": the smallest number both " + a + " and " + b + " divide into.";
+      }
+      return { topic: "factors", q: q, ans: correct, explanation: ex };
+    }
+    var m3 = rng();
+    if (m3 < 0.45) {
+      N = pick([24, 36, 48, 60, 72], rng);
+      correct = divsOf(N).length;
+      q = "How many factors does " + N + " have?";
+      ex = "The factors of " + N + " are " + divsOf(N).join(", ") + ". That is " + correct + " factors.";
+    } else if (m3 < 0.7) {
+      var cp = pick([[11, 13], [7, 13], [8, 9], [5, 8], [9, 11], [7, 11], [4, 13]], rng);
+      a = cp[0]; b = cp[1]; correct = a * b;
+      q = "What is the LCM of " + a + " and " + b + "?";
+      ex = a + " and " + b + " share no common factors (HCF 1), so the LCM is " + a + " × " + b + " = " + correct + ".";
+    } else {
+      n = 9;
+      correct = 9 * ri(2, 8, rng);
+      others = [];
+      var g4 = 0;
+      while (others.length < 3 && g4 < 80) {
+        g4++;
+        m = 9 * ri(1, 9, rng) + ri(1, 8, rng);
+        if (m % 9 !== 0 && m !== correct && others.indexOf(m) < 0) others.push(m);
+      }
+      q = "Which number is divisible by 9?";
+      ex = correct + " ÷ 9 = " + (correct / 9) + ", a whole number with no remainder.";
+      optF = { fullPool: fullPoolFor([correct].concat(others)) };
+    }
+    return { topic: "factors", q: q, ans: optF ? correct : correct, opt: optF, explanation: ex };
+  }
+
+  function g_algebra(diff, rng) {
+    var a, b, c, k, x, ans, q, ex, optF, m;
+    if (diff === 1) {
+      if (rng() < 0.5) {
+        a = ri(2, 9, rng); c = ri(2, 12, rng); ans = 3 * a + 2;
+        q = "What is the value of 3a + 2 when a = " + a + "?";
+        ex = "Substitute a = " + a + ": 3 × " + a + " + 2 = " + (3 * a) + " + 2 = " + ans + ".";
+      } else {
+        a = ri(2, 9, rng); c = ri(2, 12, rng); ans = 4 * a - 1;
+        q = "What is the value of 4b − 1 when b = " + a + "?";
+        ex = "Substitute b = " + a + ": 4 × " + a + " − 1 = " + (4 * a) + " − 1 = " + ans + ".";
+      }
+    } else if (diff === 2) {
+      m = rng();
+      if (m < 0.5) {
+        k = ri(2, 6, rng); c = ri(2, 9, rng); x = ri(2, 9, rng);
+        var rhs = k * x + c;
+        q = "If " + k + "x + " + c + " = " + rhs + ", what is the value of x?";
+        ans = x;
+        ex = "Subtract " + c + ": " + k + "x = " + (rhs - c) + ". Then divide by " + k + ": x = " + (rhs - c) + " ÷ " + k + " = " + x + ".";
+      } else {
+        a = ri(2, 6, rng); b = ri(2, 6, rng); c = ri(1, 4, rng);
+        var coef = a + b - c;
+        if (coef <= 0) coef = a + b;
+        q = "Simplify " + a + "x + " + b + "x − " + c + "x.";
+        ans = coef + "x";
+        var poolVals = [coef, coef + 2, coef - 2, coef + 4].filter(function (v) { return v > 0; });
+        var labels = [];
+        var seenL = {};
+        for (var i = 0; i < poolVals.length; i++) {
+          var key = poolVals[i] + "x";
+          if (!seenL[key]) { seenL[key] = 1; labels.push(key); }
+        }
+        if (labels.length < 4) labels.push((coef + 1) + "x", (coef + 3) + "x");
+        while (labels.length < 4) labels.push((coef + 5) + "x");
+        optF = { fullPool: labels.slice(0, 4) };
+        ex = "Add the x-coefficients: " + a + " + " + b + " − " + c + " = " + coef + ", so the answer is " + ans + ".";
+      }
+    } else {
+      m = rng();
+      if (m < 0.35) {
+        k1 = ri(4, 7, rng); k2 = ri(1, 3, rng); x = ri(2, 8, rng);
+        var c1 = ri(1, (k1 - k2) * x - 1, rng), c2 = (k1 - k2) * x - c1;
+        if (c2 <= 0 || c2 > 30) { c2 = ri(1, 30, rng); c1 = (k1 - k2) * x - c2; }
+        if (c1 <= 0) { c1 = 1; c2 = (k1 - k2) * x - 1; }
+        var rhsB = k2 * x + c2;
+        q = "If " + k1 + "x − " + c1 + " = " + k2 + "x + " + c2 + ", what is the value of x?";
+        ans = x;
+        ex = "Bring the x terms together: (" + k1 + " − " + k2 + ")x = " + c1 + " + " + c2 + ", so " + (k1 - k2) + "x = " + ((k1 - k2) * x) + " and x = " + x + ".";
+      } else if (m < 0.7) {
+        a = ri(2, 7, rng); b = ri(2, 7, rng); ans = 3 * a + 4 * b;
+        q = "What is the value of 3a + 4b when a = " + a + " and b = " + b + "?";
+        ex = "3 × " + a + " + 4 × " + b + " = " + (3 * a) + " + " + (4 * b) + " = " + ans + ".";
+      } else {
+        var nn = ri(3, 12, rng), cc = ri(2, 14, rng);
+        var tot = 2 * nn + cc;
+        q = "Twice a number plus " + cc + " equals " + tot + ". What is the number?";
+        ans = nn;
+        ex = tot + " − " + cc + " = " + (tot - cc) + ", and " + (tot - cc) + " ÷ 2 = " + nn + ".";
+      }
+    }
+    return { topic: "algebra", q: q, ans: ans, opt: optF, explanation: ex };
+  }
+
+  function g_sequences(diff, rng) {
+    var s, d, t1, t2, t3, t4, ans, q, ex;
+    if (diff === 1) {
+      s = ri(2, 9, rng); d = ri(2, 9, rng); ans = s + 3 * d;
+      q = "Continue the pattern: " + s + ", " + (s + d) + ", " + (s + 2 * d) + ", ?";
+      ex = "Each term adds " + d + ": " + (s + 2 * d) + " + " + d + " = " + ans + ".";
+    } else if (diff === 2) {
+      if (rng() < 0.6) {
+        s = ri(12, 40, rng); d = ri(3, 8, rng); ans = s + 4 * d;
+        q = "Continue the pattern: " + s + ", " + (s + d) + ", " + (s + 2 * d) + ", " + (s + 3 * d) + ", ?";
+        ex = "The gap is constant (" + d + "), so the next term is " + (s + 3 * d) + " + " + d + " = " + ans + ".";
+      } else {
+        var g = ri(3, 6, rng), k = ri(2, 3, rng);
+        ans = g * k * k * k;
+        q = "Continue the pattern: " + g + ", " + (g * k) + ", " + (g * k * k) + ", ?";
+        ex = "Each term multiplies by " + k + ": " + (g * k * k) + " × " + k + " = " + ans + ".";
+      }
+    } else {
+      var m = rng();
+      if (m < 0.35) {
+        var b = ri(1, 4, rng);
+        function sq(x) { return x * x; }
+        t1 = sq(b); t2 = sq(b + 1); t3 = sq(b + 2); t4 = sq(b + 3); ans = sq(b + 4);
+        q = "Continue the pattern: " + t1 + ", " + t2 + ", " + t3 + ", " + t4 + ", ?";
+        ex = "These are square numbers: " + b + "², " + (b + 1) + "², " + (b + 2) + "², " + (b + 3) + "², so the next is " + (b + 4) + "² = " + ans + ".";
+      } else if (m < 0.7) {
+        var st = ri(2, 3, rng);
+        function tri(x) { return x * (x + 1) / 2; }
+        t1 = tri(st); t2 = tri(st + 1); t3 = tri(st + 2); t4 = tri(st + 3); ans = tri(st + 4);
+        q = "Continue the pattern: " + t1 + ", " + t2 + ", " + t3 + ", " + t4 + ", ?";
+        ex = "These are triangular numbers; the next is " + (st + 4) + " × " + (st + 5) + " ÷ 2 = " + ans + ".";
+      } else {
+        s = ri(2, 5, rng); d = ri(2, 4, rng);
+        t1 = s; t2 = s + d; t3 = t2 + d + 1; t4 = t3 + d + 2; ans = t4 + d + 3;
+        q = "Continue the pattern: " + t1 + ", " + t2 + ", " + t3 + ", " + t4 + ", ?";
+        ex = "The gaps grow by 1 each time (" + d + ", " + (d + 1) + ", " + (d + 2) + ", " + (d + 3) + "), so the next term is " + t4 + " + " + (d + 3) + " = " + ans + ".";
+      }
+    }
+    return { topic: "sequences", q: q, ans: ans, explanation: ex };
+  }
+
+  function g_powers(diff, rng) {
+    var n, k, m, a, b, ans, q, ex;
+    if (diff === 1) {
+      var m1 = rng();
+      if (m1 < 0.5) {
+        n = ri(2, 10, rng); ans = n * n;
+        q = "What is " + n + "²?";
+        ex = n + "² = " + n + " × " + n + " = " + ans + ".";
+      } else if (m1 < 0.8) {
+        k = ri(2, 11, rng); ans = k;
+        q = "What is √" + (k * k) + "?";
+        ex = k + " × " + k + " = " + (k * k) + ", so √" + (k * k) + " = " + k + ".";
+      } else {
+        n = ri(2, 4, rng); ans = n * n * n;
+        q = "What is " + n + "³?";
+        ex = n + "³ = " + n + " × " + n + " × " + n + " = " + ans + ".";
+      }
+    } else if (diff === 2) {
+      var m2 = rng();
+      if (m2 < 0.3) {
+        var pw = pick([[2, 4, 16], [2, 5, 32], [3, 3, 27], [3, 4, 81]], rng);
+        n = pw[2]; ans = n;
+        q = "What is " + pw[0] + " to the power " + pw[1] + "?";
+        var reps = [];
+        for (var rx = 0; rx < pw[1]; rx++) reps.push(pw[0]);
+        ex = reps.join(" × ") + " = " + n + ".";
+      } else if (m2 < 0.5) {
+        k = pick([8, 9, 10, 11, 12], rng); ans = k;
+        q = "What is √" + (k * k) + "?";
+        ex = k + " × " + k + " = " + (k * k) + ", so √" + (k * k) + " = " + k + ".";
+      } else if (m2 < 0.75) {
+        b = ri(2, 6, rng); a = ri(2, 9, rng); ans = a + b;
+        q = "What is " + a + " + " + (b * 2) + " ÷ 2?";
+        ex = "Division comes first: " + (b * 2) + " ÷ 2 = " + b + ", then " + a + " + " + b + " = " + ans + ".";
+      } else {
+        b = ri(2, 6, rng); a = ri(2, 9, rng); ans = a + b * 3;
+        q = "What is " + a + " + " + b + " × 3?";
+        ex = "Multiplication comes first: " + b + " × 3 = " + (b * 3) + ", then " + a + " + " + (b * 3) + " = " + ans + ".";
+      }
+    } else {
+      var m3 = rng();
+      if (m3 < 0.3) {
+        n = ri(3, 8, rng); k = ri(2, 6, rng); ans = n * n * k;
+        q = "What is " + n + "² × " + k + "?";
+        ex = n + "² = " + (n * n) + ", then " + (n * n) + " × " + k + " = " + ans + ".";
+      } else if (m3 < 0.55) {
+        a = ri(2, 4, rng); b = ri(2, 4, rng); ans = a * a * a + b * b;
+        q = "What is " + a + "³ + " + b + "²?";
+        ex = a + "³ = " + (a * a * a) + " and " + b + "² = " + (b * b) + ", so " + (a * a * a) + " + " + (b * b) + " = " + ans + ".";
+      } else if (m3 < 0.75) {
+        a = ri(2, 9, rng); b = ri(2, 9, rng); k = ri(2, 7, rng); ans = (a + b) * k;
+        q = "What is (" + a + " + " + b + ") × " + k + "?";
+        ex = "Work inside the bracket first: " + a + " + " + b + " = " + (a + b) + ", then " + (a + b) + " × " + k + " = " + ans + ".";
+      } else {
+        k = ri(2, 6, rng); ans = k * 8;
+        q = "What is " + k + " × 2³?";
+        ex = "Exponents first: 2³ = 8, then " + k + " × 8 = " + ans + ".";
+      }
+    }
+    return { topic: "powers", q: q, ans: ans, explanation: ex };
+  }
+
+  function g_geometry(diff, rng) {
+    var a, b, c, ans, q, ex, optU;
+    if (diff === 1) {
+      var m1 = rng();
+      if (m1 < 0.37) {
+        a = ri(5, 14, rng); b = ri(3, 9, rng); ans = 2 * (a + b);
+        q = "What is the perimeter of a rectangle with length " + a + " cm and breadth " + b + " cm?";
+        ex = "Perimeter = 2 × (length + breadth) = 2 × (" + a + " + " + b + ") = " + ans + " cm.";
+        optU = { unit: " cm" };
+      } else if (m1 < 0.7) {
+        a = ri(4, 12, rng); ans = 4 * a;
+        q = "What is the perimeter of a square with side " + a + " cm?";
+        ex = "A square has 4 equal sides: 4 × " + a + " = " + ans + " cm.";
+        optU = { unit: " cm" };
+      } else {
+        a = ri(4, 14, rng); b = ri(3, 10, rng); ans = a * b;
+        q = "What is the area of a rectangle measuring " + a + " cm by " + b + " cm?";
+        ex = "Area = length × breadth = " + a + " × " + b + " = " + ans + " cm².";
+        optU = { unit: " cm²" };
+      }
+    } else if (diff === 2) {
+      var m2 = rng();
+      if (m2 < 0.4) {
+        a = 2 * ri(2, 6, rng); b = ri(3, 11, rng); ans = (a * b) / 2;
+        q = "What is the area of a right-angled triangle with base " + a + " cm and height " + b + " cm?";
+        ex = "Area = ½ × base × height = ½ × " + a + " × " + b + " = " + ans + " cm².";
+        optU = { unit: " cm²" };
+      } else if (m2 < 0.7) {
+        a = ri(25, 75, rng); b = ri(25, 100 - a - 20, rng); ans = 180 - a - b;
+        q = "Two angles of a triangle are " + a + "° and " + b + "°. What is the third angle?";
+        ex = "Angles of a triangle sum to 180°: 180 − (" + a + " + " + b + ") = " + ans + "°.";
+        optU = { unit: "°" };
+      } else {
+        a = ri(15, 75, rng); ans = 90 - a;
+        q = "What is the complement of an angle of " + a + "°?";
+        ex = "Complementary angles sum to 90°: 90 − " + a + " = " + ans + "°.";
+        optU = { unit: "°" };
+      }
+    } else {
+      var m3 = rng();
+      if (m3 < 0.3) {
+        a = ri(20, 120, rng); ans = 180 - a;
+        q = "What is the supplement of an angle of " + a + "°?";
+        ex = "Supplementary angles sum to 180°: 180 − " + a + " = " + ans + "°.";
+        optU = { unit: "°" };
+      } else if (m3 < 0.65) {
+        a = ri(8, 15, rng); b = ri(9, 18, rng); c = ri(10, 21, rng); ans = a + b + c;
+        q = "What is the perimeter of a triangle with sides " + a + " cm, " + b + " cm and " + c + " cm?";
+        ex = "Perimeter = sum of all sides = " + a + " + " + b + " + " + c + " = " + ans + " cm.";
+        optU = { unit: " cm" };
+      } else {
+        a = 2 * ri(3, 8, rng); b = ri(3, 10, rng); ans = a * b;
+        q = "What is the area of a parallelogram with base " + a + " cm and height " + b + " cm?";
+        ex = "Area = base × height = " + a + " × " + b + " = " + ans + " cm².";
+        optU = { unit: " cm²" };
+      }
+    }
+    return { topic: "geometry", q: q, ans: ans, opt: optU, explanation: ex };
+  }
+
+  function g_coordinate(diff, rng) {
+    var x, y, a, b, ans, q, ex, optF;
+    if (diff === 1) {
+      var sx = pick([-1, 1], rng), sy = pick([-1, 1], rng);
+      x = sx * ri(1, 6, rng); y = sy * ri(1, 6, rng);
+      var quad = x > 0 ? (y > 0 ? "I" : "IV") : (y > 0 ? "II" : "III");
+      ans = "Quadrant " + quad;
+      q = "In which quadrant is the point (" + x + ", " + y + ")?";
+      ex = "Quadrant " + quad + ": x " + (x > 0 ? "positive" : "negative") + ", y " + (y > 0 ? "positive" : "negative") + ".";
+      optF = { fullPool: ["Quadrant I", "Quadrant II", "Quadrant III", "Quadrant IV"] };
+    } else if (diff === 2) {
+      if (rng() < 0.5) {
+        x = ri(1, 6, rng); y = ri(1, 6, rng); a = ri(1, 5, rng); b = ri(1, 5, rng);
+        ans = "(" + (x + a) + ", " + (y + b) + ")";
+        q = "The point (" + x + ", " + y + ") is shifted " + a + " units right and " + b + " units up. What are its new coordinates?";
+        ex = "Add " + a + " to the x-coordinate and " + b + " to the y-coordinate: (" + x + " + " + a + ", " + y + " + " + b + ") = " + ans + ".";
+      } else {
+        x = ri(1, 7, rng); y = ri(2, 8, rng);
+        ans = "(" + (-x) + ", " + y + ")";
+        q = "The point (" + x + ", " + y + ") is reflected across the y-axis. What are its new coordinates?";
+        ex = "Reflection across the y-axis flips the sign of the x-coordinate: " + ans + ".";
+      }
+    } else {
+      var x1 = 2 * ri(2, 4, rng), y1 = 2 * ri(2, 4, rng);
+      var x2 = 2 * ri(2, 5, rng), y2 = 2 * ri(2, 5, rng);
+      var mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+      ans = "(" + mx + ", " + my + ")";
+      q = "What is the midpoint of the points (" + x1 + ", " + y1 + ") and (" + x2 + ", " + y2 + ")?";
+      ex = "Average the x-coordinates and the y-coordinates: ((" + x1 + " + " + x2 + ") ÷ 2, (" + y1 + " + " + y2 + ") ÷ 2) = " + ans + ".";
+    }
+    return { topic: "coordinate", q: q, ans: ans, opt: optF, explanation: ex };
+  }
+
+  function g_stats(diff, rng) {
+    var a, b, c, vals, ans, ansS, q, ex;
+    if (diff === 1) {
+      var m1 = rng();
+      if (m1 < 0.6) {
+        var mean = ri(4, 9, rng), cnt = pick([3, 4, 5], rng);
+        var arr = [];
+        for (var i = 0; i < cnt; i++) arr.push(mean + (i - Math.floor(cnt / 2)));
+        arr = shuffle(arr, rng);
+        ans = mean;
+        q = "Find the mean of the numbers: " + arr.join(", ") + ".";
+        ex = "Sum = " + (mean * cnt) + " over " + cnt + " numbers, so mean = " + (mean * cnt) + " ÷ " + cnt + " = " + ans + ".";
+      } else {
+        a = ri(2, 9, rng); b = ri(2, 9, rng); c = ri(2, 9, rng);
+        while (b === a) b = ri(2, 9, rng);
+        while (c === a || c === b) c = ri(2, 9, rng);
+        var list = shuffle([a, b, a, c], rng);
+        ans = a;
+        q = "Find the mode of: " + list.join(", ") + ".";
+        ex = "The mode is the value appearing most often: " + a + " appears twice, the others once.";
+      }
+    } else if (diff === 2) {
+      var m2 = rng();
+      if (m2 < 0.5) {
+        var med = ri(5, 12, rng);
+        vals = shuffle([med - 2, med - 1, med, med + 1, med + 2], rng);
+        ans = med;
+        q = "Find the median of: " + vals.join(", ") + ".";
+        ex = "Ordered, the values are " + [med - 2, med - 1, med, med + 1, med + 2].join(", ") + ". With 5 numbers, the median is the middle one: " + med + ".";
+      } else if (m2 < 0.75) {
+        var freq = pick([50, 75, 40, 80], rng);
+        ans = pick([10, 25, 20, 40], rng);
+        q = "What is the mean of " + freq + "% of 100, " + ans + " and " + ans + "?";
+        ex = "One number is " + Math.round(freq * 100 / 100) + ", so the mean is (" + Math.round(freq * 100 / 100) + " + " + ans + " + " + ans + ") ÷ 3 = " + Math.round((Math.round(freq * 100 / 100) + ans + ans) / 3) + ".";
+        ans = Math.round((Math.round(freq * 100 / 100) + ans + ans) / 3);
+      } else {
+        var cases = [["even", 6], ["prime", 6], ["a multiple of 3", 6], ["less than 4", 6], ["at least 5", 6]];
+        var cs = pick(cases, rng);
+        ansS = reduceFrac(countFav(cs[0]), cs[1]);
+        q = "A fair die is rolled once. What is the probability of rolling " + cs[0] + "?";
+        ex = numFav(cs[0]) + " favourable out of " + cs[1] + " faces = " + ansS + ".";
+      }
+    } else {
+      var m3 = rng();
+      if (m3 < 0.3) {
+        var rr = pick([2, 3], rng), bb = pick([3, 4, 5], rng), gg = pick([1, 2], rng);
+        var total = rr + bb + gg;
+        ansS = reduceFrac(bb + gg, total);
+        q = "A bag has " + rr + " red, " + bb + " blue and " + gg + " green marbles. One marble is drawn at random. What is the probability it is not red?";
+        ex = "Not red = blue + green = " + (bb + gg) + " out of " + total + " marbles = " + ansS + ".";
+      } else if (m3 < 0.65) {
+        var a2, b2, mn2, miss;
+        for (var g2 = 0; g2 < 80; g2++) {
+          a2 = ri(2, 6, rng); b2 = ri(2, 6, rng);
+          var t2 = ri(4, 8, rng);
+          miss = 3 * t2 - a2 - b2;
+          if (miss >= 2 && miss <= 15) { mn2 = t2; break; }
+        }
+        ans = miss;
+        q = "The mean of " + a2 + ", " + b2 + " and one more number is " + mn2 + ". What is the missing number?";
+        ex = "Total = mean × count = " + mn2 + " × 3 = " + (3 * mn2) + ". So the missing number = " + (3 * mn2) + " − " + a2 + " − " + b2 + " = " + miss + ".";
+      } else {
+        var mm = ri(8, 14, rng);
+        var nums6 = [mm - 3, mm - 2, mm - 1, mm + 1, mm + 2, mm + 3];
+        nums6 = shuffle(nums6, rng);
+        q = "Find the median of: " + nums6.join(", ") + ".";
+        ans = mm;
+        ex = "For 6 numbers, average the middle two: (" + (mm - 1) + " + " + (mm + 1) + ") ÷ 2 = " + mm + ".";
+      }
+    }
+    if (ansS !== undefined) return { topic: "stats", q: q, ans: ansS, explanation: ex };
+    return { topic: "stats", q: q, ans: ans, explanation: ex };
+  }
+  function countFav(k) {
+    if (k === "even") return 3;
+    if (k === "prime") return 3;
+    if (k === "a multiple of 3") return 2;
+    if (k === "less than 4") return 3;
+    return 2;
+  }
+  function numFav(k) {
+    if (k === "even") return "3 faces (2, 4, 6)";
+    if (k === "prime") return "3 faces (2, 3, 5)";
+    if (k === "a multiple of 3") return "2 faces (3, 6)";
+    if (k === "less than 4") return "3 faces (1, 2, 3)";
+    return "2 faces (5, 6)";
+  }
+
+  var GENS = {
+    addsub: g_addsub,
+    muldiv: g_muldiv,
+    fractions: g_fractions,
+    decimals: g_decimals,
+    percent: g_percent,
+    ratio: g_ratio,
+    integers: g_integers,
+    factors: g_factors,
+    algebra: g_algebra,
+    sequences: g_sequences,
+    powers: g_powers,
+    geometry: g_geometry,
+    coordinate: g_coordinate,
+    stats: g_stats
+  };
+
+  function generateQuestion(topic, diff, rng) {
+    var fn = GENS[topic];
+    if (!fn) throw new Error("no generator for " + topic);
+    diff = clamp(diff, 1, 3);
+    var gen = fn(diff, rng);
+    gen.topic = topic;
+    gen.diff = diff;
+    return buildQuestion(gen, rng);
+  }
+
+  /* =====================================================================
+   * ADAPTIVE ENGINE (pure module)
+   * Per-topic mastery + confidence. Mastery grows on success (weighted by
+   * confidence), drops on failure (weights recent errors). Fast guesses are
+   * discounted so guessing is not rewarded. Repeated wrong answers on the
+   * same key mark a misconception. Difficulty may move at most one level per
+   * step; reasons written for learners.
+   * ===================================================================== */
+  function Adaptive(band, rng) {
+    this.band = band || { min: 1, max: 3, adaptive: true };
+    this.rng = rng;
+    this.topics = {};
+  }
+  Adaptive.prototype.get = function (topic) {
+    if (!this.topics[topic]) {
+      this.topics[topic] = { n: 0, c: 0, mastery: 0.35, confidence: 0.05, streak: 0, wrongStreak: 0, recent: [], lastDiff: null, lastWrong: null, misconception: false };
+    }
+    return this.topics[topic];
+  };
+  Adaptive.prototype.record = function (topic, ok, diff, responseMs, usedHint, wrongKey) {
+    var t = this.get(topic);
+    t.n++;
+    if (ok) t.c++;
+    var guess = !ok && responseMs < 2600;
+    if (ok) {
+      var k = 0.3 * (0.6 + 0.4 * t.confidence);
+      if (usedHint) k = k * 0.55;
+      t.mastery = t.mastery + k * (1 - t.mastery);
+      t.mastery = clamp(t.mastery, 0, 1);
+    } else {
+      var drop = guess ? 0.93 : 0.7;
+      if (!guess && t.wrongStreak >= 1) drop = 0.58;
+      t.mastery = t.mastery * drop;
+      if (t.mastery < 0.12) t.mastery = 0.12;
+    }
+    if (ok && !guess) t.confidence = clamp(t.confidence + 0.16, 0, 1);
+    else if (!ok && !guess) t.confidence = clamp(t.confidence + 0.1, 0, 1);
+    else t.confidence = t.confidence * 0.8;
+    if (guess) t.mastery = Math.max(0.12, t.mastery);
+    if (ok) { t.streak++; t.wrongStreak = 0; }
+    else { t.streak = 0; t.wrongStreak++; }
+    t.lastDiff = diff;
+    t.recent.push(ok ? 1 : 0);
+    if (t.recent.length > 5) t.recent.shift();
+    if (!ok && wrongKey !== null && wrongKey !== undefined && !guess) {
+      if (t.lastWrong === wrongKey) t.misconception = true;
+      t.lastWrong = wrongKey;
+    }
+  };
+  Adaptive.prototype.chooseDiff = function (topic, prevDiff) {
+    var band = this.band;
+    var t = this.get(topic);
+    var cur = prevDiff || band.min;
+    if (t.n === 0) return { diff: clamp(band.min, 1, 3), reason: "A fresh topic — welcome with a " + DIFF_NAME[clamp(band.min, 1, 3)] + " question." };
+    if (!band.adaptive) return { diff: clamp(band.min, 1, 3), reason: "Warm-up stays at Foundation level." };
+    if (t.streak >= 2 && cur < band.max) {
+      return { diff: cur + 1, reason: "You nailed the last " + t.streak + " — moving up to " + DIFF_NAME[cur + 1] + ". Keep it sharp." };
+    }
+    if (t.wrongStreak >= 2 && cur > band.min) {
+      return { diff: cur - 1, reason: "A tricky stretch here — rebuilding with a " + DIFF_NAME[cur - 1] + " question." };
+    }
+    if (cur < band.min) return { diff: band.min, reason: "Dialling back to " + DIFF_NAME[band.min] + " for steadier practice." };
+    if (cur > band.max) return { diff: band.max, reason: "Holding at " + DIFF_NAME[band.max] + " — this is your current ceiling." };
+    return { diff: cur, reason: "Performing to expectation — staying at " + DIFF_NAME[cur] + "." };
+  };
+  Adaptive.prototype.chooseTopic = function (allowed, lastTopic) {
+    var fresh = [];
+    for (var i = 0; i < allowed.length; i++) {
+      var t = this.topics[allowed[i]];
+      if (!t || t.n === 0) fresh.push(allowed[i]);
+    }
+    if (fresh.length) return { topic: pick(fresh, this.rng), reason: "New territory — trying " + TOPIC_MAP[fresh[0]].label + "." };
+    var candidates = [];
+    for (var j = 0; j < allowed.length; j++) {
+      var g = this.get(allowed[j]);
+      if (g.confidence >= 0.35 && g.n >= 1) candidates.push(allowed[j]);
+    }
+    if (!candidates.length) candidates = allowed.slice();
+    candidates.sort(function (a, b) { return this.get(a).mastery - this.get(b).mastery; }.bind(this));
+    if (!this.band.adaptive) {
+      var mm = pick(candidates.slice(0, Math.min(3, candidates.length)), this.rng);
+      return { topic: mm, reason: "Practice round — here is " + TOPIC_MAP[mm].label + "." };
+    }
+    var weak = candidates.slice(0, Math.min(3, candidates.length));
+    if (weak.indexOf(lastTopic) >= 0 && candidates.length > 1) {
+      weak = candidates.slice(1, Math.min(4, candidates.length));
+    }
+    if (weak.length && this.get(weak[0]).misconception) {
+      return { topic: weak[0], reason: "I spotted a repeated error there — let us fix " + TOPIC_MAP[weak[0]].label + " together." };
+    }
+    var chosen = pick(weak, this.rng);
+    var g2 = this.get(chosen);
+    var reason = g2.confidence >= 0.5 && g2.mastery < 0.5
+      ? "Shoring up your weakest spot: " + TOPIC_MAP[chosen].label + "."
+      : "Keeping the mix balanced — next up, " + TOPIC_MAP[chosen].label + ".";
+    return { topic: chosen, reason: reason };
+  };
+  Adaptive.prototype.choose = function (allowed, lastTopic, prevDiff) {
+    var tc = this.chooseTopic(allowed, lastTopic);
+    var dc = this.chooseDiff(tc.topic, prevDiff);
+    return { topic: tc.topic, diff: dc.diff, reason: dc.reason };
+  };
+
+  /* =====================================================================
+   * BOT SKILL MODEL (separate module)
+   * The bot answers the SAME question object the player received. Skill is
+   * a per-preset probability tuned by difficulty; tempo shapes its fluff
+   * response time. Correct/incorrect comes from the seeded RNG so a battle
+   * with the same seed is reproducible.
+   * ===================================================================== */
+  function Bot(presetId, seed) {
+    this.presetId = presetId;
+    this.preset = PRESETS[presetId] || PRESETS.wildcard;
+    this.rng = mulberry((seed ^ 0x5A17) >>> 0);
+    this.streak = 0;
+  }
+  Bot.prototype.skillFor = function (diff) {
+    return clamp(this.preset.skill + (DIFF_ADJ[diff] || 0), 0.12, 0.95);
+  };
+  Bot.prototype.thinkMs = function () {
+    var t = this.preset.tempo;
+    if (t === "thinker") return Math.round(3200 + this.rng() * 2600);
+    if (t === "blitz") return Math.round(900 + this.rng() * 2100);
+    return Math.round(600 + this.rng() * 5200);
+  };
+  Bot.prototype.answerRound = function (q, roundMs) {
+    var correct = this.rng() < this.skillFor(q.diff);
+    var ms = Math.min(this.thinkMs(), roundMs);
+    if (correct) this.streak++; else this.streak = 0;
+    var sc = Score.points(correct, q.diff, ms, roundMs, this.streak, false, true);
+    return { correct: correct, ms: ms, points: sc.points };
+  };
+
+  /* =====================================================================
+   * SCORING (pure, transparent)
+   * base x weight(diff); speed bonus capped at 40% of base; streak bonus
+   * capped at 30% of base; hint penalty 25% of base; wrong answer −15.
+   * Accuracy never loses to raw speed: speed can never exceed the base.
+   * ===================================================================== */
+  var Score = {
+    points: function (correct, diff, elapsedMs, roundMs, streak, usedHint, answered) {
+      var base = Math.round(100 * DIFF_WEIGHT[diff]);
+      if (!correct) {
+        if (!answered) return { points: 0, base: base, speed: 0, streak: 0, hint: 0, wrong: 0 };
+        return { points: -15, base: base, speed: 0, streak: 0, hint: 0, wrong: -15 };
+      }
+      var remain = Math.max(0, roundMs - elapsedMs);
+      var speed = Math.round(base * 0.4 * (remain / roundMs));
+      var sb = 0;
+      if (streak >= 2) sb = Math.min(Math.round(base * 0.05 * streak), Math.round(base * 0.3));
+      var hn = usedHint ? Math.round(base * 0.25) : 0;
+      return { points: base + speed + sb - hn, base: base, speed: speed, streak: sb, hint: -hn, wrong: 0 };
+    },
+    matchXp: function (m) {
+      var xp = 0;
+      for (var i = 0; i < m.rounds.length; i++) {
+        var r = m.rounds[i];
+        if (r.playerPts > 0) xp += Math.round(r.playerPts / 10);
+      }
+      return xp;
+    },
+    finalXp: function (m, outcome) {
+      var xp = Score.matchXp(m);
+      if (outcome === "win") xp += 150;
+      else if (outcome === "tie") xp += 80;
+      else xp += 40;
+      return xp;
+    },
+    levelFor: function (xp) { return Math.floor(xp / 300) + 1; }
+  };
+
+  /* =====================================================================
+   * PERSISTENCE (non-fatal: any storage failure continues the game)
+   * ===================================================================== */
+  function defaultStats() {
+    return { xp: 0, wins: 0, losses: 0, ties: 0, games: 0, bestScore: 0, bestAcc: 0, bestStreak: 0, achievements: [], mastery: {} };
+  }
+  function normalizeStats(o) {
+    var d = defaultStats();
+    if (!o || typeof o !== "object") return d;
+    return {
+      xp: isFinite(o.xp) ? o.xp : 0,
+      wins: isFinite(o.wins) ? o.wins : 0,
+      losses: isFinite(o.losses) ? o.losses : 0,
+      ties: isFinite(o.ties) ? o.ties : 0,
+      games: isFinite(o.games) ? o.games : 0,
+      bestScore: isFinite(o.bestScore) ? o.bestScore : 0,
+      bestAcc: isFinite(o.bestAcc) ? o.bestAcc : 0,
+      bestStreak: isFinite(o.bestStreak) ? o.bestStreak : 0,
+      achievements: Array.isArray(o.achievements) ? o.achievements.filter(function (a) { return ACH_MAP[a]; }) : [],
+      mastery: o.mastery && typeof o.mastery === "object" ? o.mastery : {}
+    };
+  }
+  function loadStats() {
+    try {
+      var raw = window.localStorage.getItem(LS_KEY);
+      if (!raw) return defaultStats();
+      return normalizeStats(JSON.parse(raw));
+    } catch (e) { return defaultStats(); }
+  }
+  function saveStats(s) {
+    try { window.localStorage.setItem(LS_KEY, JSON.stringify(s)); return true; }
+    catch (e) { return false; }
+  }
+
+  /* =====================================================================
+   * MATCH MACHINE (pure core; UI lives below)
+   * ===================================================================== */
+  function Match(cfg) {
+    this.cfg = cfg || {};
+    this.mode = MODES[cfg.mode || "arena"] || MODES.arena;
+    this.band = bandFor(cfg.mode || "arena", cfg.level || "intermediate");
+    this.seed = startSeed();
+    this.rng = mulberry(this.seed);
+    this.adaptive = new Adaptive(this.band, this.rng);
+    this.bot = new Bot(cfg.bot || "wildcard", this.seed);
+    this.roundMs = (cfg.timing === "fast" ? 15000 : 25000);
+    if (this.mode.roundMs) this.roundMs = this.mode.roundMs;
+    if (cfg.timing === "fast") this.roundMs = 15000;
+    this.roundIdx = 0;
+    this.maxRounds = this.mode.rounds;
+    this.player = { score: 0, correct: 0, wrong: 0, answered: 0, streak: 0, best: 0, hints: 0, times: [] };
+    this.botScore = 0;
+    this.rounds = [];
+    this.wasTrailing = false;
+    this.finished = false;
+    this.current = null;
+    this.lastResult = null;
+    this.reason = "";
+  }
+  Match.prototype.beginRound = function () {
+    var last = this.rounds.length ? this.rounds[this.rounds.length - 1] : null;
+    var ch = this.adaptive.choose(this.mode.topics, last ? last.topic : null, last ? last.diff : null);
+    var q = generateQuestion(ch.topic, ch.diff, this.rng);
+    this.reason = ch.reason;
+    this.current = { q: q, msLeft: this.roundMs, usedHint: false, hintMsg: null, evaluating: false, botDone: false };
+  };
+  Match.prototype.roundBase = function () {
+    return Math.round(100 * DIFF_WEIGHT[this.current.q.diff]);
+  };
+
+  /* =====================================================================
+   * UI layer
+   * ===================================================================== */
+  function el(id) { return document.getElementById(id); }
+  function setText(id, txt) { var n = el(id); if (n) n.textContent = txt; }
+  function setHidden(id, on) { var n = el(id); if (n) n.hidden = !!on; }
+
+  var S = {
+    prefs: { mode: "arena", level: "intermediate", bot: "wildcard", timing: "steady" },
+    screen: "start",
+    m: null,
+    stats: null,
+    overlayOpen: false,
+    timerId: null,
+    botTimerId: null,
+    tickLeft: 0
+  };
+
+  function settingsButton(group, val) {
+    var box = el("bt" + group.charAt(0).toUpperCase() + group.slice(1));
+    if (!box) return null;
+    var btns = box.querySelectorAll(".bfb-option");
+    for (var i = 0; i < btns.length; i++) {
+      if (btns[i].getAttribute("data-value") === val) return btns[i];
+    }
+    return null;
+  }
+  function applyPrefGroup(group) {
+    var box = el("bt" + group.charAt(0).toUpperCase() + group.slice(1));
+    if (!box) return;
+    var btns = box.querySelectorAll(".bfb-option");
+    for (var i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute("data-value") === S.prefs[group];
+      btns[i].classList.toggle("selected", on);
+      btns[i].setAttribute("aria-checked", on ? "true" : "false");
+    }
+  }
+  function selectSetting(group, val) {
+    S.prefs[group] = val;
+    applyPrefGroup(group);
+    updateHowChip();
+    renderLobbyProfile();
+  }
+  function updateHowChip() {
+    var mode = MODES[S.prefs.mode];
+    var lvl = LEVELS[S.prefs.level];
+    var preset = PRESETS[S.prefs.bot];
+    var sec = S.prefs.timing === "fast" ? "15s" : "25s";
+    setText("btHowChip", mode.icon + " " + mode.label + " · " + mode.rounds + " rounds · " + lvl.label + " band · vs " + preset.name + " · " + sec + " per round");
+  }
+
+  function startTimer() {
+    S.stopTimer();
+    S.tickLeft = S.m.current.msLeft;
+    S.timerId = window.setInterval(function () {
+      S.tickLeft -= 1000;
+      var m = S.m;
+      if (m && m.current && !m.current.evaluating) {
+        m.current.msLeft = Math.max(0, S.tickLeft);
+        renderTimer();
+        if (m.current.msLeft <= 0) { S.submit(-1); }
+      }
+    }, 1000);
+  }
+  S.stopTimer = function () {
+    if (S.timerId !== null) { window.clearInterval(S.timerId); S.timerId = null; }
+    if (S.botTimerId !== null) { window.clearTimeout(S.botTimerId); S.botTimerId = null; }
+  };
+
+  function showScreen(name) {
+    S.screen = name;
+    setHidden("btStart", name !== "start");
+    setHidden("btBattle", name !== "battle");
+    setHidden("btEnd", name !== "end");
+  }
+  function showOverlay(on) {
+    S.overlayOpen = on;
+    var o = el("btPausedOverlay");
+    if (o) o.classList.toggle("open", on);
+  }
+
+  function setButton(sel, text, hidden) {
+    var b = document.querySelector(sel);
+    if (!b) return;
+    b.textContent = text;
+    b.hidden = !!hidden;
+  }
+
+  function renderLobbyProfile() {
+    if (!S.stats) return;
+    var lvl = Score.levelFor(S.stats.xp);
+    setText("btPLevel", "Level " + lvl);
+    setText("btPXp", S.stats.xp + " XP");
+    setText("btPGames", S.stats.games);
+    setText("btPWins", S.stats.wins);
+    setText("btPStreak", S.stats.bestStreak);
+    renderLobbyAchievements();
+  }
+  function renderLobbyAchievements() {
+    var own = {};
+    if (S.stats) for (var i = 0; i < S.stats.achievements.length; i++) own[S.stats.achievements[i]] = 1;
+    if (S.stats && S.stats.achievements.length) {
+      setHidden("btAchNone", true);
+      var html = "";
+      for (var j = 0; j < ACHIEVEMENTS.length; j++) {
+        var a = ACHIEVEMENTS[j];
+        var got = !!own[a.id];
+        html += '<div class="bfb-ach-pill' + (got ? "" : " locked") + '"><span>' + (got ? a.icon : "🔒") + "</span>" + a.label + "</div>";
+      }
+      el("btAchList").innerHTML = html;
+    } else {
+      setHidden("btAchNone", false);
+      el("btAchList").innerHTML = "";
+    }
+  }
+
+  function pctW(v) { return Math.round(v * 100) + "%"; }
+  function renderBattleHead() {
+    var m = S.m;
+    if (!m) return;
+    setText("btBattleMode", m.mode.icon + " " + m.mode.label);
+    setText("btRoundTitle", "Round " + (m.roundIdx + 1));
+    setText("btRoundVal", (m.roundIdx + 1) + " / " + m.maxRounds);
+    setText("btRoundMsPill", (m.roundMs / 1000) + "s");
+    setText("btbName", m.bot.preset.icon + " " + m.bot.preset.name);
+    setText("btbSub", "skill " + Math.round(m.bot.preset.skill * 100) + "% · " + m.bot.preset.tagline);
+    renderScores();
+  }
+  function renderScores() {
+    var m = S.m;
+    if (!m) return;
+    setText("btpScore", m.player.score);
+    setText("btpStreak", m.player.streak);
+    var acc = m.player.answered ? Math.round((m.player.correct / m.player.answered) * 100) : null;
+    setText("btpAcc", acc === null ? "—" : acc + "%");
+    setText("btbScore", m.botScore);
+    setText("btbStreak", m.bot.streak);
+    var bRounds = m.rounds.length;
+    var bAcc = bRounds ? Math.round((m.rounds.filter(function (r) { return r.botCorrect; }).length / bRounds) * 100) : null;
+    setText("btbAcc", bAcc === null ? "—" : bAcc + "%");
+    var total = m.player.score + m.botScore;
+    var share = total > 0 ? m.player.score / total : 0.5;
+    share = clamp(share, 0.06, 0.94);
+    setText("btPowerVal", Math.round(share * 100) + "%");
+    var pp = el("btpPower"), bp = el("btbPower");
+    if (pp) pp.style.width = pctW(share);
+    if (bp) bp.style.width = pctW(1 - share);
+    pp = el("btpPower").parentElement;
+    bp = el("btbPower").parentElement;
+    if (pp) pp.setAttribute("aria-valuenow", String(m.player.score));
+    if (bp) bp.setAttribute("aria-valuenow", String(m.botScore));
+    var liveXp = S.stats.xp + Score.matchXp(m);
+    setText("btXpVal", liveXp);
+    setText("btLevelVal", Score.levelFor(liveXp));
+  }
+  function renderTimer() {
+    var m = S.m;
+    if (!m || !m.current) return;
+    var rem = m.current.msLeft;
+    var total = m.roundMs;
+    var frac = total > 0 ? clamp(rem / total, 0, 1) : 0;
+    setText("btTimerVal", Math.max(0, Math.ceil(rem / 1000)) + "s");
+    var tr = el("btTimer");
+    if (tr) tr.classList.toggle("low", frac < 0.25);
+    var fill = el("btTimerFill"), track = el("btTimer").querySelector(".bfb-timer-track");
+    if (fill) fill.style.width = pctW(frac);
+    if (track) track.setAttribute("aria-valuenow", String(Math.round(frac * 100)));
+  }
+  function renderRound() {
+    var m = S.m;
+    if (!m || !m.current) return;
+    var q = m.current.q;
+    renderBattleHead();
+    setText("btQTopic", q.topicIcon + " " + q.topicLabel);
+    setText("btQDk", "Level " + q.diff + " · " + DIFF_NAME[q.diff]);
+    setText("btQText", q.q);
+    setText("btReason", m.reason);
+    setText("btBoostChip", "Worth up to " + Math.round(m.roundBase() * 1.4) + " pts");
+    renderOptions();
+    setHidden("btHintMsg", true);
+    setText("btFeedback", "");
+    setHidden("btExplain", true);
+    setText("btBotMsg", "");
+    setText("btHintBtn", "💡 Hint (" + (2 - m.player.hints) + " left)");
+    el("btHintBtn").disabled = m.player.hints >= 2;
+    document.getElementById("btNextBtn").hidden = true;
+    renderTimer();
+  }
+  var LETTERS = ["A", "B", "C", "D"];
+  function renderOptions() {
+    var m = S.m;
+    var q = m.current.q;
+    var box = el("btOptions");
+    box.innerHTML = "";
+    for (var i = 0; i < q.options.length; i++) {
+      var o = q.options[i];
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "bfb-ans";
+      b.setAttribute("data-opt", String(i));
+      var letter = document.createElement("span");
+      letter.className = "bfb-letter";
+      letter.textContent = LETTERS[i] || String(i + 1);
+      var label = document.createElement("span");
+      label.textContent = o.label;
+      b.appendChild(letter);
+      b.appendChild(label);
+      b.addEventListener("click", function (idx) { return function () { S.submit(idx); }; }(i));
+      box.appendChild(b);
+    }
+  }
+  function renderEvaluation() {
+    var m = S.m;
+    var res = m.lastResult;
+    if (!res) return;
+    var btns = el("btOptions").querySelectorAll(".bfb-ans");
+    for (var i = 0; i < btns.length; i++) {
+      var idx = parseInt(btns[i].getAttribute("data-opt"), 10);
+      btns[i].disabled = true;
+      var cls = "";
+      if (i === m.current.q.answer) cls = "correct reveal";
+      else if (idx === res.idx && res.idx >= 0) cls = "wrong reveal";
+      btns[i].className = "bfb-ans " + cls;
+      btns[i].setAttribute("aria-label", btns[i].textContent.replace(/^\s+[A-D]/i, "") + ", " + ((idx === m.current.q.answer) ? "the correct answer" : "wrong"));
+    }
+    if (res.idx === -1) {
+      setText("btFeedback", "Time is up! No points this round.");
+    } else if (res.ok) {
+      setText("btFeedback", "✅ Correct! +" + res.pts.points + " pts");
+    } else {
+      setText("btFeedback", "❌ Not quite. −15 pts");
+    }
+    setHidden("btExplain", false);
+    setText("btExplain", m.current.q.explanation);
+    if (res.usedHint) {
+      setHidden("btHintMsg", false);
+      setText("btHintMsg", "You opened a hint, so this round earned 25% less.");
+    }
+  }
+
+  function renderBotResult() {
+    var m = S.m;
+    if (!m.lastResult || !m.rounds.length) return;
+    var r = m.rounds[m.rounds.length - 1];
+    var preset = m.bot.preset;
+    var secs = (r.botMs / 1000).toFixed(1);
+    var msg;
+    if (r.botCorrect) {
+      msg = preset.icon + " " + preset.name + " tackles the same question and answers in " + secs + "s — <b class='bfb-bot-badge'>correct! +" + r.botPts + "</b>";
+    } else {
+      msg = preset.icon + " " + preset.name + " answers the same question in " + secs + "s — and slips this time. The correct value was " + m.current.q.options[m.current.q.answer].label + ".";
+    }
+    el("btBotMsg").innerHTML = msg;
+    if (m.roundIdx + 1 >= m.maxRounds) {
+      document.getElementById("btNextBtn").textContent = "🏁 See results";
+    } else {
+      document.getElementById("btNextBtn").textContent = "→ Next round";
+    }
+    document.getElementById("btNextBtn").hidden = false;
+  }
+
+  S.useHint = function () {
+    var m = S.m;
+    if (!m || !m.current || m.current.evaluating || m.current.botDone) return false;
+    if (m.player.hints >= 2) return false;
+    if (m.current.usedHint) return false;
+    m.player.hints++;
+    m.current.usedHint = true;
+    var hints = {
+      fractions: "Bring fractions to a common denominator before adding.",
+      decimals: "Keep the decimal points lined up.",
+      percent: "Percent means out of 100 — translate it to a fraction of the whole.",
+      ratio: "A ratio is a comparison — simplify it by dividing both parts.",
+      coordinate: "Plot the point in your head — or count the shift direction by direction.",
+      geometry: "Write down the formula, then substitute the numbers.",
+      stats: "Count the favourable outcomes out of the total outcomes.",
+      factors: "Test each option with division.",
+      algebra: "Follow the reverse of the operation signs to isolate the unknown.",
+      powers: "Do powers and brackets before the other operations.",
+      sequences: "Look at the difference between consecutive terms.",
+      addsub: "Add or subtract one column at a time, starting on the right.",
+      muldiv: "Estimate first — the answer should be close to a round number.",
+      integers: "Draw a mini number line when signs confuse you."
+    };
+    setHidden("btHintMsg", false);
+    setText("btHintMsg", "Hint: " + (hints[m.current.q.topic] || "Simplify the problem step by step."));
+    setText("btHintBtn", "💡 Hint (" + (2 - m.player.hints) + " left)");
+    el("btHintBtn").disabled = m.player.hints >= 2;
+    setText("btBoostChip", "Worth up to " + Math.round(m.roundBase() * 1.4) + " pts · hint active (−25%)");
+    return true;
+  };
+
+  S.submit = function (idx) {
+    var m = S.m;
+    if (!m || m.finished) return;
+    if (m.current.evaluating || m.current.botDone) return;
+    S.stopTimer();
+    m.current.evaluating = true;
+    var q = m.current.q;
+    var ok = idx >= 0 && idx === q.answer;
+    var elapsed = m.roundMs - m.current.msLeft;
+    var usedHint = m.current.usedHint;
+    var res = Score.points(ok, q.diff, elapsed, m.roundMs, m.player.streak, usedHint, idx >= 0);
+    m.lastResult = { idx: idx, ok: ok, pts: res, elapsed: elapsed, usedHint: usedHint };
+    if (ok) { m.player.correct++; m.player.streak++; if (m.player.streak > m.player.best) m.player.best = m.player.streak; }
+    else { m.player.wrong++; m.player.streak = 0; }
+    if (idx >= 0) m.player.answered++;
+    m.player.score = Math.max(0, m.player.score + res.points);
+    m.player.times.push(elapsed);
+    m.adaptive.record(q.topic, ok, q.diff, elapsed, usedHint, idx >= 0 ? String(idx) : null);
+    renderScores();
+    renderEvaluation();
+    S.botTimerId = window.setTimeout(function () { S.revealBot(); }, 950);
+  };
+
+  S.revealBot = function () {
+    var m = S.m;
+    if (!m || m.finished) return;
+    if (!m.current.botDone) {
+      m.current.botDone = true;
+      var q = m.current.q;
+      var bres = m.bot.answerRound(q, m.roundMs);
+      m.botScore = Math.max(0, m.botScore + bres.points);
+      if (m.botScore > m.player.score) m.wasTrailing = true;
+      var lr = m.lastResult;
+      m.rounds.push({ topic: q.topic, diff: q.diff, playerCorrect: lr.ok, playerPts: lr.pts.points, botCorrect: bres.correct, botPts: bres.points, playerMs: lr.elapsed, botMs: bres.ms, usedHint: lr.usedHint });
+      renderScores();
+      renderBotResult();
+    }
+  };
+
+  S.next = function () {
+    var m = S.m;
+    if (!m || m.finished) return;
+    if (!m.current.botDone) return;
+    S.stopTimer();
+    if (m.roundIdx + 1 < m.maxRounds) {
+      m.roundIdx++;
+      m.beginRound();
+      renderRound();
+      startTimer();
+    } else {
+      S.finishMatch();
+    }
+  };
+
+  /* ---------------- result helpers ---------------- */
+  function avgPlayerMs(m) {
+    if (!m.player.times.length) return null;
+    var sum = 0;
+    for (var i = 0; i < m.player.times.length; i++) sum += m.player.times[i];
+    return sum / m.player.times.length;
+  }
+  function outcomeFor(m) {
+    if (m.player.score > m.botScore) return "win";
+    if (m.player.score < m.botScore) return "lose";
+    var pa = m.player.answered ? m.player.correct / m.player.answered : 0;
+    var ba = m.rounds.length ? m.rounds.filter(function (r) { return r.botCorrect; }).length / m.rounds.length : 0;
+    if (pa > ba) return "win";
+    if (pa < ba) return "lose";
+    var pt = avgPlayerMs(m);
+    var bt = m.rounds.length ? m.rounds.reduce(function (s, r) { return s + r.botMs; }, 0) / m.rounds.length : 0;
+    if (pt !== null && pt < bt) return "win";
+    if (pt !== null && pt > bt) return "lose";
+    return "tie";
+  }
+  function checkAchievements(m, res) {
+    var stats = S.stats;
+    var earned = [];
+    function has(id) { return stats.achievements.indexOf(id) >= 0; }
+    if (!has("firstmatch")) earned.push("firstmatch");
+    if (res === "win" && !has("firstwin")) earned.push("firstwin");
+    if (m.player.best >= 8 && !has("streak8")) earned.push("streak8");
+    if (m.player.correct === m.maxRounds && m.maxRounds > 0 && !has("perfect")) earned.push("perfect");
+    if (res === "win" && m.player.hints === 0 && !has("cleanmind")) earned.push("cleanmind");
+    if (res === "win" && m.wasTrailing && !has("comeback")) earned.push("comeback");
+    for (var t in m.adaptive.topics) {
+      if (m.adaptive.topics[t].mastery >= 0.8 && !has("scholar")) { earned.push("scholar"); break; }
+    }
+    var at = avgPlayerMs(m);
+    if (m.maxRounds >= 6 && m.player.times.length >= 6 && at !== null && at < 8000 && !has("speedstar")) earned.push("speedstar");
+    return earned;
+  }
+
+  S.finishMatch = function () {
+    var m = S.m;
+    if (!m || m.finished) return;
+    S.stopTimer();
+    m.finished = true;
+    m.roundIdx = m.maxRounds;
+    var res = outcomeFor(m);
+    var fxp = Score.finalXp(m, res);
+    var newBest = m.player.score > S.stats.bestScore;
+    if (newBest) S.stats.bestScore = m.player.score;
+    var acc = m.player.answered ? Math.round((m.player.correct / m.player.answered) * 100) : 0;
+    if (acc > S.stats.bestAcc) S.stats.bestAcc = acc;
+    if (m.player.best > S.stats.bestStreak) S.stats.bestStreak = m.player.best;
+    S.stats.games++;
+    if (res === "win") S.stats.wins++;
+    else if (res === "lose") S.stats.losses++;
+    else S.stats.ties++;
+    S.stats.xp += fxp;
+    for (var t in m.adaptive.topics) {
+      var g = m.adaptive.topics[t];
+      if (g.n > 0) {
+        S.stats.mastery[t] = { mastery: g.mastery, confidence: g.confidence, n: g.n };
+      }
+    }
+    var earned = checkAchievements(m, res);
+    for (var i = 0; i < earned.length; i++) if (S.stats.achievements.indexOf(earned[i]) < 0) S.stats.achievements.push(earned[i]);
+    var saved = saveStats(S.stats);
+    renderEnd(m, res, fxp, newBest, earned, saved);
+  };
+
+  function renderEnd(m, res, fxp, newBest, earned, saved) {
+    var icon = res === "win" ? "🏆" : (res === "lose" ? "🤖" : "🤝");
+    var head = res === "win" ? "Victory!" : (res === "lose" ? "The Bot wins" : "A fair draw");
+    var msg = res === "win" ? "You out-answered " + m.bot.preset.name + " across " + m.maxRounds + " rounds." :
+      (res === "lose" ? m.bot.preset.name + " edged you out this time. Rematch and reclaim the podium." : "You and the bot finished level. Every draw is a new chance to attack.");
+    setText("btResIcon", icon);
+    setText("btResHead", head);
+    setText("btFbMsg", msg);
+    setText("btResScore", m.player.score);
+    setText("btResBotScore", m.botScore);
+    var acc = m.player.answered ? Math.round((m.player.correct / m.player.answered) * 100) : 0;
+    setText("btResAcc", acc + "%");
+    setText("btResRoundsW", m.rounds.filter(function (r) { return r.playerCorrect && !r.botCorrect; }).length + " (you)");
+    setText("btResStreak", m.player.best);
+    var at = avgPlayerMs(m);
+    setText("btResAvgT", at === null ? "—" : (at / 1000).toFixed(1) + "s");
+    setText("btResXp", "+" + fxp);
+    setText("btResLevel", Score.levelFor(S.stats.xp));
+    setHidden("btNewBest", !newBest);
+    // round recap
+    var rhtml = "";
+    for (var i = 0; i < m.rounds.length; i++) {
+      var r = m.rounds[i];
+      var cls = r.playerCorrect === r.botCorrect ? "tie" : (r.playerCorrect ? "win" : "lose");
+      rhtml += '<div class="bfb-round-cell ' + cls + '"><b>' + (r.playerCorrect ? "✓" : "✗") + '</b><span>' + TOPIC_MAP[r.topic].icon + " · " + (r.playerPts >= 0 ? "+" : "") + r.playerPts + "</span></div>";
+    }
+    el("btRoundList").innerHTML = rhtml;
+    // topic mastery
+    var thtml = "";
+    for (var t2 in m.adaptive.topics) {
+      var g = m.adaptive.topics[t2];
+      if (g.n === 0) continue;
+      var lab = TOPIC_MAP[t2].label;
+      var icon = TOPIC_MAP[t2].icon;
+      thtml += '<div class="bfb-topic-cell"><b>' + icon + " " + lab + ' (n=' + g.n + ')</b><div class="bfb-mastery" role="img" aria-label="mastery ' + Math.round(g.mastery * 100) + ' percent"><i style="width:' + Math.round(g.mastery * 100) + '%"></i></div></div>';
+    }
+    el("btTopicList").innerHTML = thtml;
+    if (!thtml) el("btTopicList").innerHTML = '<div class="bfb-none">No topics attempted.</div>';
+    // achievements
+    var own = {};
+    for (var k = 0; k < S.stats.achievements.length; k++) own[S.stats.achievements[k]] = 1;
+    var newIds = {};
+    for (var e2 = 0; e2 < earned.length; e2++) newIds[earned[e2]] = 1;
+    var ahtml = "";
+    for (var a2 = 0; a2 < ACHIEVEMENTS.length; a2++) {
+      var ac = ACHIEVEMENTS[a2];
+      var got = !!own[ac.id];
+      var isNew = !!newIds[ac.id];
+      ahtml += '<div class="bfb-ach-pill' + (got ? "" : " locked") + '"><span>' + (got ? ac.icon : "🔒") + "</span>" + ac.label + (isNew ? " (new!)" : "") + "</div>";
+    }
+    el("btEndAchList").innerHTML = ahtml;
+    showScreen("end");
+    renderLobbyProfile();
+  }
+
+  S.pause = function () {
+    var m = S.m;
+    if (!m || m.finished) return;
+    S.stopTimer();
+    showOverlay(true);
+    renderTimer();
+  };
+  S.resume = function () {
+    if (!S.overlayOpen) return;
+    showOverlay(false);
+    var m = S.m;
+    if (m && m.current && !m.current.evaluating && !m.current.botDone) {
+      S.tickLeft = m.current.msLeft;
+      startTimer();
+    }
+  };
+  S.exitToLobby = function () {
+    S.stopTimer();
+    showOverlay(false);
+    S.m = null;
+    showScreen("start");
+    renderLobbyProfile();
+  };
+  S.restart = function () {
+    S.stopTimer();
+    showOverlay(false);
+    S.m = new Match(S.prefs);
+    startBattle();
+  };
+
+  S.start = function () {
+    S.m = new Match(S.prefs);
+    startBattle();
+  };
+  function startBattle() {
+    var m = S.m;
+    m.beginRound();
+    showScreen("battle");
+    renderRound();
+    startTimer();
+  }
+
+  function wireEvents() {
+    var groups = ["mode", "level", "bot", "timing"];
+    for (var g = 0; g < groups.length; g++) {
+      (function (group) {
+        var box = el("bt" + group.charAt(0).toUpperCase() + group.slice(1));
+        if (!box) return;
+        var btns = box.querySelectorAll(".bfb-option");
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].addEventListener("click", function () {
+            selectSetting(group, this.getAttribute("data-value"));
+          });
+        }
+      }(groups[g]));
+    }
+    el("btStartBtn").addEventListener("click", function () { S.start(); });
+    el("btHintBtn").addEventListener("click", function () { S.useHint(); });
+    el("btNextBtn").addEventListener("click", function () { S.next(); });
+    el("btPauseBtn").addEventListener("click", function () { S.pause(); });
+    el("btRestartBtn").addEventListener("click", function () { S.restart(); });
+    el("btExitBtn").addEventListener("click", function () { S.exitToLobby(); });
+    el("btPauseResume").addEventListener("click", function () { S.resume(); });
+    el("btPauseRestart").addEventListener("click", function () { S.restart(); });
+    el("btPauseExit").addEventListener("click", function () { S.exitToLobby(); });
+    el("btRematch").addEventListener("click", function () { S.restart(); });
+    el("btChangeMode").addEventListener("click", function () { S.exitToLobby(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (S.screen !== "battle") return;
+      if (S.overlayOpen) return;
+      var key = e.key;
+      if (["1", "2", "3", "4"].indexOf(key) >= 0) { S.submit(parseInt(key, 10) - 1); return; }
+      if (key === "h" || key === "H") { S.useHint(); return; }
+      if (key === "p" || key === "P") { S.pause(); return; }
+    });
+    var navToggle = el("nav-toggle");
+    var navLinks = el("nav-links");
+    if (navToggle && navLinks) {
+      navToggle.addEventListener("click", function () {
+        var open = navLinks.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    }
+    var yr = el("year");
+    if (yr) yr.textContent = String(CURRENT_YEAR);
+  }
+
+  /* ---------------- test hook ---------------- */
+  function readState() {
+    var m = S.m;
+    return {
+      screen: S.screen,
+      overlayOpen: S.overlayOpen,
+      prefs: { mode: S.prefs.mode, level: S.prefs.level, bot: S.prefs.bot, timing: S.prefs.timing },
+      match: m ? {
+        mode: m.cfg.mode, level: m.cfg.level, bot: m.cfg.bot, timing: m.cfg.timing,
+        roundIdx: m.roundIdx, maxRounds: m.maxRounds, band: m.band,
+        roundMs: m.roundMs, reason: m.reason,
+        player: { score: m.player.score, correct: m.player.correct, wrong: m.player.wrong, answered: m.player.answered, streak: m.player.streak, best: m.player.best, hints: m.player.hints, times: m.player.times.slice() },
+        botScore: m.botScore, wasTrailing: m.wasTrailing, finished: m.finished,
+        roundCount: m.rounds.length,
+        last: m.lastResult ? { idx: m.lastResult.idx, ok: m.lastResult.ok, pts: m.lastResult.pts.points, usedHint: m.lastResult.usedHint } : null,
+        current: m.current ? { q: m.current.q.q, answer: m.current.q.answer, topic: m.current.q.topic, diff: m.current.q.diff, msLeft: m.current.msLeft, evaluating: m.current.evaluating, botDone: m.current.botDone, options: m.current.q.options } : null
+      } : null
+    };
+  }
+
+  if (window.__BT_TEST__) {
+    window.__BT__ = {
+      utils: {
+        ri: ri, pick: pick, clamp: clamp, gcd: gcd, reduceFrac: reduceFrac, isPrime: isPrime,
+        numStr: numStr, dec2: dec2, divsOf: divsOf, mulberry: mulberry, makeOptions: makeOptions,
+        fracCandidates: fracCandidates, fracEqual: fracEqual
+      },
+      config: { TOPICS: TOPICS, MODES: MODES, LEVELS: LEVELS, PRESETS: PRESETS, DIFF_WEIGHT: DIFF_WEIGHT, DIFF_NAME: DIFF_NAME, ACHIEVEMENTS: ACHIEVEMENTS, bandFor: bandFor, DIFF_ADJ: DIFF_ADJ },
+      generators: { GENS: GENS, generateQuestion: generateQuestion, buildQuestion: buildQuestion },
+      Adaptive: Adaptive,
+      Bot: Bot,
+      Score: Score,
+      Match: Match,
+      persistence: { loadStats: loadStats, saveStats: saveStats, defaultStats: defaultStats },
+      matchEngine: { outcomeFor: outcomeFor, checkAchievements: checkAchievements, avgPlayerMs: avgPlayerMs },
+      P: (function () {
+        return {
+          selectSetting: function (g, v) { selectSetting(g, v); },
+          startMatch: function () { S.start(); },
+          beginRound: function () { if (S.m && !S.m.finished) { S.m.beginRound(); renderRound(); } },
+          submit: function (idx) { S.submit(idx); },
+          revealBot: function () { S.revealBot(); },
+          next: function () { S.next(); },
+          tick: function () { if (S.m && S.m.current) { S.m.current.msLeft = Math.max(0, S.m.current.msLeft - 1000); renderTimer(); if (S.m.current.msLeft <= 0 && !S.m.current.evaluating) S.submit(-1); } },
+          setTimeLeft: function (ms) { if (S.m && S.m.current) { S.m.current.msLeft = Math.max(0, ms); renderTimer(); } },
+          hint: function () { return S.useHint(); },
+          pause: function () { S.pause(); },
+          resume: function () { S.resume(); },
+          restart: function () { S.restart(); },
+          exit: function () { S.exitToLobby(); },
+          state: readState,
+          getMatch: function () { return S.m; }
+        };
+      })()
+    };
+  }
+
+  /* ---------------- init ---------------- */
+  window.__BT_READY__ = true;
+  S.stats = loadStats();
+  if (window.__SERIALIZE_TIMERS__) { /* placeholder for harness scheduler */ }
+  function init() {
+    S.stats = loadStats();
+    for (var g = 0; g < ["mode", "level", "bot", "timing"].length; g++) {
+      applyPrefGroup(["mode", "level", "bot", "timing"][g]);
+    }
+    updateHowChip();
+    renderLobbyProfile();
+    showScreen("start");
+    wireEvents();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>
