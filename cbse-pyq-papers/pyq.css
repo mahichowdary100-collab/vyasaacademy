@@ -1,0 +1,41 @@
+.pyq-main { padding-top: 2.5rem; }
+.pyq-section-heading { display:flex; align-items:end; justify-content:space-between; gap:1rem; margin-bottom:1.25rem; }
+.pyq-section-heading h2,.pyq-other-class h2 { margin:.25rem 0; color:#111827; font-size:1.8rem; }
+.pyq-section-heading p,.pyq-other-class p { margin:.25rem 0; color:#596579; }
+.pyq-eyebrow { color:#1e40af; text-transform:uppercase; letter-spacing:.12em; font-size:.75rem; font-weight:700; }
+.pyq-count { background:#eff6ff; color:#1e40af; padding:.5rem .75rem; border-radius:999px; font-weight:700; white-space:nowrap; }
+.pyq-source-note { border:1px solid #bfdbfe; background:#eff6ff; color:#1e3a8a; padding:1rem 1.2rem; line-height:1.6; border-radius:10px; margin:1.25rem 0; }
+.pyq-filters { display:grid; grid-template-columns:minmax(220px,2fr) repeat(3,minmax(145px,1fr)); gap:.85rem; padding:1rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; margin:1.25rem 0; }
+.pyq-filters label { display:grid; gap:.35rem; color:#344256; font-size:.82rem; font-weight:600; }
+.pyq-filters input,.pyq-filters select { min-height:44px; width:100%; border:1px solid #cbd5e1; border-radius:8px; background:#fff; padding:.6rem .7rem; color:#111827; font:inherit; }
+.pyq-filters input:focus,.pyq-filters select:focus,.pyq-button:focus-visible { outline:3px solid #93c5fd; outline-offset:2px; }
+.pyq-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr)); gap:1rem; margin:1rem 0 1.5rem; }
+.pyq-card { border:1px solid #e2e8f0; border-radius:12px; padding:1.1rem; background:#fff; box-shadow:0 3px 12px rgba(15,23,42,.05); }
+.pyq-card-top { display:flex; justify-content:space-between; align-items:center; gap:.5rem; }
+.pyq-badge { border-radius:999px; padding:.28rem .65rem; font-size:.73rem; font-weight:700; }
+.pyq-badge.board { background:#e0f2fe; color:#075985; }
+.pyq-badge.sample { background:#fef3c7; color:#92400e; }
+.pyq-year { color:#1e40af; font-weight:700; }
+.pyq-card h3 { margin:.85rem 0 .2rem; font-size:1.13rem; color:#111827; }
+.pyq-exam { margin:0 0 .75rem; color:#526075; font-size:.9rem; }
+.pyq-details { margin:0; border-top:1px solid #eef2f7; }
+.pyq-details div { display:grid; grid-template-columns:130px 1fr; gap:.6rem; padding:.45rem 0; border-bottom:1px solid #eef2f7; font-size:.82rem; }
+.pyq-details dt { color:#667085; }
+.pyq-details dd { margin:0; color:#273449; font-weight:500; }
+.pyq-actions { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:.9rem; }
+.pyq-button { display:inline-flex; align-items:center; justify-content:center; border:1px solid #cbd5e1; border-radius:8px; padding:.58rem .8rem; min-height:40px; background:#fff; color:#1e3a8a; font:600 .85rem Inter, sans-serif; text-decoration:none; cursor:pointer; }
+.pyq-button:hover { background:#f1f5f9; }
+.pyq-button-primary { color:#fff; background:#1e40af; border-color:#1e40af; }
+.pyq-button-primary:hover { color:#fff; background:#1e3a8a; }
+.pyq-marking-wrap { margin-top:.65rem; font-size:.85rem; }
+.pyq-marking { color:#1d4ed8; }
+.pyq-empty { padding:1rem; text-align:center; color:#526075; border:1px dashed #cbd5e1; border-radius:10px; }
+.pyq-official-links { color:#526075; line-height:1.8; font-size:.88rem; margin:1rem 0 2rem; }
+.pyq-other-class { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin:2rem 0; padding:1.25rem; border:1px solid #e2e8f0; border-radius:12px; background:#f8fafc; }
+.pyq-viewer { border:0; border-radius:12px; padding:0; width:min(1100px,96vw); height:min(850px,92vh); box-shadow:0 25px 70px rgba(0,0,0,.35); }
+.pyq-viewer::backdrop { background:rgba(15,23,42,.72); }
+.pyq-viewer-head { display:flex; align-items:center; justify-content:space-between; padding:.65rem .9rem; }
+.pyq-viewer iframe { display:block; width:100%; height:calc(100% - 105px); border:0; background:#eef2f7; }
+.pyq-viewer p { padding:0 .9rem; margin:.55rem 0; font-size:.82rem; color:#526075; }
+@media(max-width:850px) { .pyq-filters { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px) { .pyq-main { padding-top:1.5rem; } .pyq-section-heading,.pyq-other-class { align-items:start; flex-direction:column; } .pyq-section-heading h2 { font-size:1.5rem; } .pyq-filters { grid-template-columns:1fr; } .pyq-details div { grid-template-columns:110px 1fr; } .pyq-viewer { width:100vw; height:95vh; max-height:95vh; border-radius:0; } }
