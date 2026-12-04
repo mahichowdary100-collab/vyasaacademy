@@ -1,0 +1,235 @@
+{
+  "registry": [
+    {
+      "id": "S01",
+      "title": "Curiosity and Probe and Ponder",
+      "pages": "1",
+      "subtopics": {
+        "curiosity": "Everyday curiosity and living diversity",
+        "estimate": "Estimation and uncertainty"
+      }
+    },
+    {
+      "id": "S02",
+      "title": "The science journey",
+      "pages": "2",
+      "subtopics": {
+        "journey": "Learning across Grades 6–8",
+        "symbols": "Imagination grounded in observations"
+      }
+    },
+    {
+      "id": "S03",
+      "title": "The Class 8 science themes",
+      "pages": "3–5",
+      "subtopics": {
+        "living": "Microbes, health and ecosystems",
+        "physical": "Electricity, forces, pressure and materials",
+        "sky": "Light, Moon phases and calendars"
+      }
+    },
+    {
+      "id": "S04",
+      "title": "Observation, measurement and inference",
+      "pages": "6–7",
+      "subtopics": {
+        "observation": "Direct observations",
+        "measurement": "Qualitative and quantitative records",
+        "inference": "Alternative explanations",
+        "comparison": "Comparable measurements"
+      }
+    },
+    {
+      "id": "S05",
+      "title": "Questions, explanations and predictions",
+      "pages": "2, 6–7",
+      "subtopics": {
+        "question": "Focused questions",
+        "hypothesis": "Testable explanations",
+        "prediction": "Expected observations"
+      }
+    },
+    {
+      "id": "S06",
+      "title": "Variables and fair testing",
+      "pages": "6–7",
+      "subtopics": {
+        "independent": "Changed factor",
+        "dependent": "Measured outcome",
+        "controls": "Conditions kept the same",
+        "confound": "Confounded comparisons"
+      }
+    },
+    {
+      "id": "S07",
+      "title": "Instruments, records and repeated trials",
+      "pages": "6–7",
+      "subtopics": {
+        "instrument": "Appropriate instrument and units",
+        "record": "Tables, labels and units",
+        "repeat": "Variation and repeated observations"
+      }
+    },
+    {
+      "id": "S08",
+      "title": "The puri investigation",
+      "pages": "1, 6–7",
+      "subtopics": {
+        "puff": "Puffing and uneven layers",
+        "puri-factor": "Potential factors in the virtual case",
+        "puri-outcome": "Yes/no and numerical outcomes",
+        "puri-next": "New questions and safe modelling"
+      }
+    },
+    {
+      "id": "S09",
+      "title": "Evidence, conclusions and uncertainty",
+      "pages": "2, 6–7",
+      "subtopics": {
+        "evidence": "Evidence supports a limited claim",
+        "limits": "Limits and unusual readings",
+        "revision": "Revise and test again"
+      }
+    },
+    {
+      "id": "S10",
+      "title": "Environmental responsibility",
+      "pages": "5, 7",
+      "subtopics": {
+        "environment": "Repeatable environmental observations",
+        "action": "Evidence and responsible action"
+      }
+    }
+  ],
+  "assessment": [
+    {
+      "id": "S01",
+      "title": "Curiosity and Probe and Ponder",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "curiosity",
+        "estimate"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "The science journey",
+      "bank": 10,
+      "quiz": 2,
+      "test": 2,
+      "subtopicIds": [
+        "journey",
+        "symbols"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "The Class 8 science themes",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "living",
+        "physical",
+        "sky"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Observation, measurement and inference",
+      "bank": 18,
+      "quiz": 4,
+      "test": 5,
+      "subtopicIds": [
+        "observation",
+        "measurement",
+        "inference",
+        "comparison"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Questions, explanations and predictions",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "question",
+        "hypothesis",
+        "prediction"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Variables and fair testing",
+      "bank": 22,
+      "quiz": 4,
+      "test": 6,
+      "subtopicIds": [
+        "independent",
+        "dependent",
+        "controls",
+        "confound"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Instruments, records and repeated trials",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "instrument",
+        "record",
+        "repeat"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "The puri investigation",
+      "bank": 20,
+      "quiz": 4,
+      "test": 5,
+      "subtopicIds": [
+        "puff",
+        "puri-factor",
+        "puri-outcome",
+        "puri-next"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Evidence, conclusions and uncertainty",
+      "bank": 16,
+      "quiz": 3,
+      "test": 5,
+      "subtopicIds": [
+        "evidence",
+        "limits",
+        "revision"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Environmental responsibility",
+      "bank": 8,
+      "quiz": 2,
+      "test": 2,
+      "subtopicIds": [
+        "environment",
+        "action"
+      ]
+    }
+  ],
+  "unmapped": {
+    "Bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}

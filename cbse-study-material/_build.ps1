@@ -1,4 +1,4 @@
-# =====================================================================
+﻿# =====================================================================
 # VYASA ACADEMY - CBSE STUDY MATERIAL GENERATOR
 # Data-driven static pages for /cbse-study-material/.
 #   Source of truth : cbse-study-material/study-data.json
@@ -444,6 +444,15 @@ foreach ($c in $data.classes) {
       } else {
       if ($c.academicYear) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s)
+        if ($s.slug -eq 'science' -and
+            (Get-ContentOverride $c.number $s.slug $ch.slug 'activities') -and
+            (Get-ContentOverride $c.number $s.slug $ch.slug 'game')) {
+          $chapterResources = @($chapterResources | Where-Object { $_.slug -notin @('activities','lab') })
+          $chapterResources += @(
+            [pscustomobject]@{ slug='activities'; label='Virtual Science Laboratories'; icon='fa-flask'; blurb='Explore scientific ideas through virtual investigations.' }
+            [pscustomobject]@{ slug='game'; label='Science Games'; icon='fa-gamepad'; blurb='Use chapter concepts to complete science missions.' }
+          )
+        }
         $headCh = Add-CurriculumStyles (Build-Head $chTitle $chDesc $chUrl $true @((Get-BreadcrumbLd $crumbCh))) $c.number
         $chBody = Get-CurriculumChapterPage $c $s $ch $chapters $chapterResources $crumbCh $subUrl
         $chPage = "$headCh$nl<body>$nl$navHtml$nl$chBody$nl$footerHtml$nl<script src=""/cbse-study-material/sm.js""></script>$nl$authScripts$nl<script src=""/chatbot/chatbot-loader.js"" defer></script>$nl</body>$nl</html>"

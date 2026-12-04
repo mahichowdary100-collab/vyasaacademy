@@ -1,0 +1,32 @@
+
+.inquiry-page { --inquiry-ink:#152f4b; --inquiry-accent:#1a7467; }
+.inquiry-page .square-hero { border-color:#c7dbe1; background:linear-gradient(130deg,#eaf5fb,#eaf5ef); }
+.inquiry-page .square-hero img { object-fit:cover; }
+.inquiry-page .square-note { scroll-margin-top:5rem; overflow-wrap:anywhere; }
+.inquiry-example { border-left:3px solid #297d69; margin:1rem 0; padding:.85rem 1rem; border-radius:.55rem; background:#f0f8f4; }
+.inquiry-figure { margin:1rem 0; border:1px solid #d2e1e7; border-radius:.9rem; overflow:hidden; background:#eff7fb; }
+.inquiry-figure img { display:block; width:100%; height:auto; }
+.inquiry-figure figcaption { padding:.65rem .9rem; }
+.inquiry-controls { display:flex; flex-wrap:wrap; gap:.75rem; align-items:end; margin:.9rem 0; }
+.inquiry-controls label { flex:1 1 10rem; min-width:0; }
+.inquiry-page select,.inquiry-controls input,.inquiry-lab textarea { display:block; width:100%; min-width:0; max-width:100%; }
+.inquiry-controls input[type=checkbox] { display:inline; width:auto; }
+.inquiry-controls button,.inquiry-lab button { padding:.55rem .8rem; border:1px solid #9fb9c3; border-radius:.55rem; color:#123650; background:#eef6fb; cursor:pointer; overflow-wrap:anywhere; }
+.inquiry-lab fieldset { min-width:0; }
+.inquiry-lab canvas { display:block; width:100%; height:auto; aspect-ratio:20 / 9; border:1px solid #cbdce3; border-radius:.8rem; margin:.8rem 0; background:#eef7fb; }
+.inquiry-lab textarea { padding:.55rem; }
+.inquiry-result { display:block; padding:.7rem .95rem; border-left:3px solid #168075; background:#edf8f6; overflow-wrap:anywhere; }
+.inquiry-table { max-width:100%; overflow:auto; margin:.8rem 0; }
+.inquiry-table table { min-width:38rem; }
+.inquiry-table th,.inquiry-table td { padding:.55rem; vertical-align:top; border:1px solid #d4e2e8; }
+.inquiry-page #question-bank-app .square-note-tools label { min-width:0; max-width:100%; }
+.inquiry-page :focus-visible { outline:3px solid #8c3d70; outline-offset:3px; }
+@media(max-width:620px){
+  .inquiry-page #question-bank-app .square-note-tools label:has(select),
+  .inquiry-page #question-bank-app .square-note-tools label:has(input[type=search]) { flex:1 1 100%; }
+  .inquiry-page #question-bank-app .square-note-tools input[type=search] { display:block; width:100%; }
+}
+@media print{
+  .inquiry-controls,.inquiry-page .square-tabs,.inquiry-page [data-print] { display:none!important }
+  .inquiry-example,.inquiry-figure { break-inside:avoid }
+}

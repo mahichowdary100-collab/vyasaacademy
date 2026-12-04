@@ -496,6 +496,20 @@
       var dataTopic = dataTopics.find(function (entry) { return entry[0].test(query); });
       if (dataTopic) return {text:dataTopic[2] + " " + dataRoute + dataTopic[1], topic:null, source:"knowledge"};
     }
+    if (!/\b(?:maths|mathematics|ganita)\b/.test(query)) {
+      var inquiryTopics = [
+        [/\bpuri (?:experiment|investigation|puffing)\b/, "activities/#puri", "The virtual puri activity compares recorded outcomes and modelled conditions. Its data illustrate scientific inquiry."],
+        [/\b(?:fair test(?:ing)?|variables?)\b/, "activities/#fair-test", "A fair comparison changes the chosen factor and keeps other relevant conditions the same."],
+        [/\b(?:scientific instruments?|measurement units?)\b/, "activities/#instruments", "Choose an instrument that measures the intended quantity, then read and record its unit."],
+        [/\b(?:hypothes[ie]s|predictions?)\b/, "notes/#hypothesis", "A hypothesis is a testable possible explanation. A prediction describes an expected observation."],
+        [/\b(?:scientific curiosity|scientific investigations?|observation and inference|evidence.based conclusion|scientific uncertainty)\b/, "notes/", "Begin with an observation, ask a focused question and compare evidence before drawing a limited conclusion."]
+      ];
+      var inquiry = inquiryTopics.find(function (entry) { return entry[0].test(query); });
+      if (inquiry) {
+        var scienceInquiryRoute = "https://www.vyasaacademy.in/cbse-study-material/class-8/science/exploring-the-investigative-world-of-science/";
+        return {text:inquiry[2] + " " + scienceInquiryRoute + inquiry[1],topic:null,source:"knowledge"};
+      }
+    }
     if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|revision|laborator|mind map|area tycoon|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
     var normalize = function (value) {
       return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
