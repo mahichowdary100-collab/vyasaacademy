@@ -510,6 +510,18 @@
         return {text:inquiry[2] + " " + scienceInquiryRoute + inquiry[1],topic:null,source:"knowledge"};
       }
     }
+    if (!/\b(?:maths|mathematics|ganita)\b/.test(query)) {
+      var microTopics = [
+        [/\b(?:microscope|microscopy|magnification)\b/, "activities/#microscope", "For a compound microscope, multiply the eyepiece by the objective to get total magnification. Resolution is the ability to tell nearby details apart."],
+        [/\b(?:plant cell|animal cell|cheek cells|onion cells)\b/, "notes/#compare", "Both typical plant and animal cells have a membrane, cytoplasm and nucleus. Green plant cells can also have chloroplasts and have a supporting cell wall."],
+        [/\b(?:nucleoid|bacterial cells?)\b/, "activities/#bacterial", "A bacterial nucleoid contains DNA without a membrane-bound nucleus."],
+        [/\b(?:rhizobium|nitrogen fixation)\b/, "notes/#nodules", "Rhizobium can associate with legume roots, and nitrogen fixation can help supply biologically usable nitrogen."],
+        [/\b(?:microalgae|spirogyra|paramecium|amoeba)\b/, "activities/#pond", "Use a prepared field and compare recorded structures before identifying an organism."],
+        [/\b(?:curd formation|fermentation|yeast)\b/, "activities/#food", "Yeast can release carbon dioxide as it uses sugars. In curd, lactic acid bacteria acidify milk, which changes its proteins."]
+      ];
+      var micro = microTopics.find(function (entry) { return entry[0].test(query); });
+      if (micro) return {text:micro[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/the-invisible-living-world/"+micro[1],topic:null,source:"knowledge"};
+    }
     if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|revision|laborator|mind map|area tycoon|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
     var normalize = function (value) {
       return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();

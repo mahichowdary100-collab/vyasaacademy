@@ -1,0 +1,267 @@
+{
+  "registry": [
+    {
+      "id": "M01",
+      "title": "Magnification, microscopes and discovery",
+      "pages": "9–10",
+      "subtopics": {
+        "lens": "Lenses and magnification",
+        "resolution": "Magnification and resolution",
+        "hooke": "Hooke, cork and microscopy history"
+      }
+    },
+    {
+      "id": "M02",
+      "title": "Cell structure and functions",
+      "pages": "10–13",
+      "subtopics": {
+        "boundary": "Cell membrane",
+        "cytoplasm": "Cytoplasm",
+        "nucleus": "Nucleus",
+        "wall": "Wall, vacuole and chloroplast"
+      }
+    },
+    {
+      "id": "M03",
+      "title": "Plant and animal cell comparison",
+      "pages": "11–13",
+      "subtopics": {
+        "onion": "Onion epidermis",
+        "cheek": "Cheek epithelium",
+        "compare": "Comparing plant and animal cells"
+      }
+    },
+    {
+      "id": "M04",
+      "title": "Cell specialisation",
+      "pages": "13–14",
+      "subtopics": {
+        "shape": "Cell shape, size and roles",
+        "special": "Muscle, nerve, cheek and plant cells"
+      }
+    },
+    {
+      "id": "M05",
+      "title": "Levels of organisation",
+      "pages": "14–15",
+      "subtopics": {
+        "levels": "Cells, tissues, organs and systems",
+        "unit": "Single cells and whole organisms"
+      }
+    },
+    {
+      "id": "M06",
+      "title": "Microscopic habitats and observations",
+      "pages": "15–18",
+      "subtopics": {
+        "habitat": "Soil, water and host environments",
+        "pond": "Prepared pond and soil observations",
+        "observe": "Evidence and limits of identification"
+      }
+    },
+    {
+      "id": "M07",
+      "title": "Microbial groups",
+      "pages": "16–18, 23–24",
+      "subtopics": {
+        "fungi": "Yeast, mould and other fungi",
+        "protozoa": "Amoeba and Paramecium",
+        "virus": "Viruses and the limits of cell classification"
+      }
+    },
+    {
+      "id": "M08",
+      "title": "Decomposition and environmental cleaning",
+      "pages": "18–20",
+      "subtopics": {
+        "decompose": "Decomposition and nutrient recycling",
+        "cleanup": "Biogas and microbial environmental roles"
+      }
+    },
+    {
+      "id": "M09",
+      "title": "Rhizobium and nitrogen fixation",
+      "pages": "21–22",
+      "subtopics": {
+        "nodules": "Root nodules and mutual benefit",
+        "nitrogen": "Plant-available nitrogen"
+      }
+    },
+    {
+      "id": "M10",
+      "title": "Food microbiology",
+      "pages": "20–22",
+      "subtopics": {
+        "ferment": "Yeast and carbon dioxide",
+        "curd": "Lactic acid and curd",
+        "evidence": "Controls and fermentation evidence"
+      }
+    },
+    {
+      "id": "M11",
+      "title": "Microalgae and aquatic ecosystems",
+      "pages": "22–23",
+      "subtopics": {
+        "algae": "Photosynthesis, aquatic food webs and cyanobacteria"
+      }
+    },
+    {
+      "id": "M12",
+      "title": "Bacterial cells and basic units of life",
+      "pages": "23–24",
+      "subtopics": {
+        "nucleoid": "Nucleoid and bacterial cell",
+        "division": "Unicellular and multicellular organisation"
+      }
+    }
+  ],
+  "assessment": [
+    {
+      "id": "M01",
+      "title": "Magnification, microscopes and discovery",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "lens",
+        "resolution",
+        "hooke"
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "Cell structure and functions",
+      "bank": 20,
+      "quiz": 4,
+      "test": 5,
+      "subtopicIds": [
+        "boundary",
+        "cytoplasm",
+        "nucleus",
+        "wall"
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "Plant and animal cell comparison",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "onion",
+        "cheek",
+        "compare"
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "Cell specialisation",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "shape",
+        "special"
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "Levels of organisation",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "levels",
+        "unit"
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "Microscopic habitats and observations",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "habitat",
+        "pond",
+        "observe"
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "Microbial groups",
+      "bank": 14,
+      "quiz": 3,
+      "test": 3,
+      "subtopicIds": [
+        "fungi",
+        "protozoa",
+        "virus"
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "Decomposition and environmental cleaning",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "decompose",
+        "cleanup"
+      ]
+    },
+    {
+      "id": "M09",
+      "title": "Rhizobium and nitrogen fixation",
+      "bank": 8,
+      "quiz": 2,
+      "test": 2,
+      "subtopicIds": [
+        "nodules",
+        "nitrogen"
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "Food microbiology",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "ferment",
+        "curd",
+        "evidence"
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "Microalgae and aquatic ecosystems",
+      "bank": 8,
+      "quiz": 1,
+      "test": 2,
+      "subtopicIds": [
+        "algae"
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "Bacterial cells and basic units of life",
+      "bank": 8,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "nucleoid",
+        "division"
+      ]
+    }
+  ],
+  "unmapped": {
+    "Bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}

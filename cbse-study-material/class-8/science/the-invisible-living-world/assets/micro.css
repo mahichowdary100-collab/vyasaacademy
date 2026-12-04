@@ -1,0 +1,31 @@
+
+.micro-page{--micro-ink:#122e3e;--micro-accent:#11695c}
+.micro-page .square-hero{border-color:#b8d8d1;background:linear-gradient(135deg,#e5f5ef,#e9f2fa)}
+.micro-page .square-hero img{object-fit:cover}
+.micro-page .square-note{scroll-margin-top:5rem;overflow-wrap:anywhere}
+.micro-example{background:#eef8f4;border-left:3px solid #27806d;border-radius:.6rem;margin:.85rem 0;padding:.7rem .95rem}
+.micro-controls{display:flex;flex-wrap:wrap;gap:.7rem;align-items:end;margin:.9rem 0}
+.micro-controls label{flex:1 1 10rem;min-width:0}
+.micro-controls select,.micro-controls input:not([type=checkbox]),.micro-controls textarea{display:block;width:100%;min-width:0;max-width:100%}
+.micro-controls button,.micro-lab button{padding:.55rem .8rem;border:1px solid #a1bebd;border-radius:.55rem;color:#123b47;background:#eef7f5;cursor:pointer;overflow-wrap:anywhere}
+.micro-result{display:block;border-left:3px solid #218677;padding:.8rem 1rem;background:#e7f6f2}
+.micro-lab canvas,.micro-viewport{display:block;width:100%;height:auto;aspect-ratio:20 / 11;border-radius:.75rem;background:#e4f2ef}
+.micro-lab canvas{touch-action:none;aspect-ratio:100 / 53}
+.micro-viewport{height:clamp(185px,45vw,410px);overflow:hidden;touch-action:none}
+.micro-viewport canvas{border-radius:0;width:100%;height:100%;aspect-ratio:auto}
+.micro-page .micro-table{overflow:auto;max-width:100%;margin:.85rem 0}
+.micro-table .square-table{margin:0}
+.micro-page table th,.micro-page table td{vertical-align:top}
+.micro-page progress{max-width:100%;width:100%;height:1.2rem;accent-color:#237c6f}
+.micro-page #question-bank-app .square-note-tools label,.micro-page #question-bank-app select{min-width:0;max-width:100%}
+.micro-page .bank-text-model{white-space:pre-wrap}
+.micro-page :focus-visible{outline:3px solid #814789;outline-offset:3px}
+.micro-image-comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem}
+.micro-image-comparison figure{margin:0}
+.micro-image-comparison img{width:100%;height:auto;border-radius:.7rem}
+@media(max-width:620px){
+ .micro-page #question-bank-app .square-note-tools label:has(select),.micro-page #question-bank-app .square-note-tools label:has(input[type=search]){flex:1 1 100%}
+ .micro-page #question-bank-app .square-note-tools select,.micro-page #question-bank-app .square-note-tools input[type=search]{display:block;width:100%}
+}
+@media print{.micro-controls,.micro-page .square-tabs,.micro-page [data-print]{display:none!important}.micro-example{break-inside:avoid}}
+.micro-page #question-bank-app article>img{display:block;width:min(100%,32rem);height:auto;margin:.75rem 0;border-radius:.65rem}
