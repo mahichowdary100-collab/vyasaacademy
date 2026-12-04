@@ -1,15 +1,15 @@
 {
   "counts": {
-    "notes": 13,
-    "solutions": 13,
-    "quiz": 13,
-    "practice-paper": 13,
-    "test": 13,
-    "question-bank": 13,
-    "mind-map": 13,
-    "quick-revision": 13,
-    "activities": 13,
-    "game": 12
+    "notes": 14,
+    "solutions": 14,
+    "quiz": 14,
+    "practice-paper": 14,
+    "test": 14,
+    "question-bank": 14,
+    "mind-map": 14,
+    "quick-revision": 14,
+    "activities": 14,
+    "game": 13
   },
   "chapters": [
     {
@@ -202,7 +202,18 @@
       "chapter": 12,
       "slug": "tales-by-dots-and-lines",
       "title": "Tales by Dots and Lines",
-      "available": []
+      "available": [
+        "notes",
+        "solutions",
+        "quiz",
+        "practice-paper",
+        "test",
+        "question-bank",
+        "mind-map",
+        "quick-revision",
+        "activities",
+        "game"
+      ]
     },
     {
       "chapter": 13,

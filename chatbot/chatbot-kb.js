@@ -480,6 +480,22 @@
 
   function class8Answer(query) {
     if (!class8 || !/\b(?:class|grade)\s*(?:8|viii)\b/i.test(query)) return null;
+    var dataRoute = "https://www.vyasaacademy.in/cbse-study-material/class-8/mathematics/tales-by-dots-and-lines/";
+    var concernsScience = /\b(?:science|curiosity)\b/.test(query);
+    if (!concernsScience) {
+      var dataTopics = [
+        [/\b(?:game of hex|hex game)\b/, "game/#hex", "In Hex, take turns filling empty cells. A player wins by connecting their assigned opposite edges with edge-neighbouring pieces."],
+        [/\bspreadsheet(?: formulas?)?\b/, "activities/#spreadsheet", "A worksheet cell uses a column letter and row number. For example, =AVERAGE(B2:B6) averages the numeric values from B2 through B6, skipping blanks."],
+        [/\b(?:mean as a balance point|balance point)\b/, "activities/#balance", "The mean balances the sums of distances on either side. Add the signed distances from the mean and the total is zero."],
+        [/\b(?:arithmetic mean|fair shar(?:e|ing))\b/, "notes/#fair", "Add every observation and divide by the count. This gives the equal share you would obtain if the total were redistributed."],
+        [/\bmedian\b/, "notes/#odd", "Sort the data. Take the middle value for an odd count; take the average of the two middle values for an even count."],
+        [/\bfrequency tables?\b/, "notes/#weighted", "Multiply each value by its frequency, add the products and divide by the total frequency. Use cumulative counts to locate median ranks."],
+        [/\b(?:graph scales?|misleading graphs?)\b/, "activities/#scale", "Changes in the plotted scale affect apparent steepness. Read the tick values and compare differences from the data."],
+        [/\b(?:line graphs?|data interpretation)\b/, "notes/#plot", "Align dates, read the axis units and compare recorded points. Use a gap where a reading was not taken."]
+      ];
+      var dataTopic = dataTopics.find(function (entry) { return entry[0].test(query); });
+      if (dataTopic) return {text:dataTopic[2] + " " + dataRoute + dataTopic[1], topic:null, source:"knowledge"};
+    }
     if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|revision|laborator|mind map|area tycoon|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
     var normalize = function (value) {
       return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();

@@ -1,0 +1,267 @@
+{
+  "registry": [
+    {
+      "id": "D01",
+      "title": "Mean, fair sharing, dot plots and balance",
+      "pages": "103–105",
+      "subtopics": {
+        "fair": "Fair sharing and fractional means",
+        "dots": "Read multiplicities on a dot plot",
+        "balance": "Equalising distances on the mean balance"
+      }
+    },
+    {
+      "id": "D02",
+      "title": "Adding, removing and changing observations",
+      "pages": "105–107",
+      "subtopics": {
+        "add": "Append a value",
+        "remove": "Remove a value",
+        "change": "Change a value",
+        "same": "Keep the mean unchanged"
+      }
+    },
+    {
+      "id": "D03",
+      "title": "Transformations and equally spaced observations",
+      "pages": "106–108",
+      "subtopics": {
+        "translate": "Translate all observations",
+        "scale": "Scale or divide all observations",
+        "spaced": "Mean of equally spaced data"
+      }
+    },
+    {
+      "id": "D04",
+      "title": "Median and changes in median",
+      "pages": "108–109",
+      "subtopics": {
+        "odd": "Sort and select the odd-count median",
+        "even": "Average the two middle values",
+        "tinker": "Preserve or alter the median"
+      }
+    },
+    {
+      "id": "D05",
+      "title": "Choice of mean or median",
+      "pages": "108–109, 115–116",
+      "subtopics": {
+        "extreme": "Effect of an extreme value",
+        "choice": "Choose a representative measure"
+      }
+    },
+    {
+      "id": "D06",
+      "title": "Missing and corrected values",
+      "pages": "109, 114–115",
+      "subtopics": {
+        "missing": "Recover an unknown observation",
+        "correct": "Correct a recorded value",
+        "combine": "Combine groups using counts"
+      }
+    },
+    {
+      "id": "D07",
+      "title": "Frequency tables",
+      "pages": "110, 115",
+      "subtopics": {
+        "weighted": "Frequency-weighted mean",
+        "cumulative": "Find middle ranks with cumulative frequencies",
+        "funknown": "Recover a whole-number frequency"
+      }
+    },
+    {
+      "id": "D08",
+      "title": "Spreadsheets",
+      "pages": "111–113",
+      "subtopics": {
+        "ref": "Cell references and rectangular ranges",
+        "sheet": "Automatic calculation with formulas"
+      }
+    },
+    {
+      "id": "D09",
+      "title": "Line graphs",
+      "pages": "116–119",
+      "subtopics": {
+        "plot": "Choose axes, labels and a meaningful scale",
+        "trend": "Read a change and interpret a trend",
+        "gap": "Handle unsampled intervals"
+      }
+    },
+    {
+      "id": "D10",
+      "title": "Multiple graphs and textbook data stories",
+      "pages": "119–122, 126, 131–132",
+      "subtopics": {
+        "series": "Space, rain and sleep comparisons",
+        "time": "Sunrise, sunset and moon observations"
+      }
+    },
+    {
+      "id": "D11",
+      "title": "Infographics and activity strips",
+      "pages": "123–126",
+      "subtopics": {
+        "strip": "Compare durations using a common timeline"
+      }
+    },
+    {
+      "id": "D12",
+      "title": "Graph scales and evidence",
+      "pages": "126–127, 130–132",
+      "subtopics": {
+        "evidence": "Evaluate visual steepness and unsupported claims"
+      }
+    }
+  ],
+  "assessment": [
+    {
+      "id": "D01",
+      "title": "Mean, fair sharing, dot plots and balance",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "fair",
+        "dots",
+        "balance"
+      ]
+    },
+    {
+      "id": "D02",
+      "title": "Adding, removing and changing observations",
+      "bank": 18,
+      "quiz": 4,
+      "test": 5,
+      "subtopicIds": [
+        "add",
+        "remove",
+        "change",
+        "same"
+      ]
+    },
+    {
+      "id": "D03",
+      "title": "Transformations and equally spaced observations",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "translate",
+        "scale",
+        "spaced"
+      ]
+    },
+    {
+      "id": "D04",
+      "title": "Median and changes in median",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "odd",
+        "even",
+        "tinker"
+      ]
+    },
+    {
+      "id": "D05",
+      "title": "Choice of mean or median",
+      "bank": 10,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "extreme",
+        "choice"
+      ]
+    },
+    {
+      "id": "D06",
+      "title": "Missing and corrected values",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "missing",
+        "correct",
+        "combine"
+      ]
+    },
+    {
+      "id": "D07",
+      "title": "Frequency tables",
+      "bank": 14,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "weighted",
+        "cumulative",
+        "funknown"
+      ]
+    },
+    {
+      "id": "D08",
+      "title": "Spreadsheets",
+      "bank": 12,
+      "quiz": 2,
+      "test": 3,
+      "subtopicIds": [
+        "ref",
+        "sheet"
+      ]
+    },
+    {
+      "id": "D09",
+      "title": "Line graphs",
+      "bank": 16,
+      "quiz": 3,
+      "test": 4,
+      "subtopicIds": [
+        "plot",
+        "trend",
+        "gap"
+      ]
+    },
+    {
+      "id": "D10",
+      "title": "Multiple graphs and textbook data stories",
+      "bank": 10,
+      "quiz": 2,
+      "test": 2,
+      "subtopicIds": [
+        "series",
+        "time"
+      ]
+    },
+    {
+      "id": "D11",
+      "title": "Infographics and activity strips",
+      "bank": 6,
+      "quiz": 1,
+      "test": 2,
+      "subtopicIds": [
+        "strip"
+      ]
+    },
+    {
+      "id": "D12",
+      "title": "Graph scales and evidence",
+      "bank": 4,
+      "quiz": 1,
+      "test": 1,
+      "subtopicIds": [
+        "evidence"
+      ]
+    }
+  ],
+  "unmapped": {
+    "Bank": [],
+    "Quiz A": [],
+    "Quiz B": [],
+    "Quiz C": [],
+    "Test A": [],
+    "Test B": [],
+    "Test C": []
+  }
+}
