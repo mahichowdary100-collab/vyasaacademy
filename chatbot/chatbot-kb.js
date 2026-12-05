@@ -542,6 +542,19 @@
     if (health && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
       return {text:health[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/"+health[1],topic:null,source:"knowledge"};
     }
+    var electricityTopics = [
+      [/\b(?:oersted|ørsted|compass deflection)\b/, "activities/#oersted", "A nearby wire adds a magnetic field when current flows. Compare the compass’s on and off directions."],
+      [/\b(?:electromagnets?|iron core|magnetic crane)\b/, "notes/#electromagnets", "Current through a coil makes a magnetic field. An iron core can strengthen it and reversing current swaps the poles."],
+      [/\b(?:circuit builder|circuit symbols|closed circuits?)\b/, "activities/#builder", "A complete path through a source and load lets current flow. Use the virtual builder to inspect the connections."],
+      [/\b(?:electric bell|magnetic field explorer|relay model)\b/, "activities/#bell", "A bell’s coil pulls the armature, which opens the contact. The spring returns it and the cycle repeats."],
+      [/\b(?:heating effect|nichrome|heating element)\b/, "activities/#heating", "A resistor can transfer electrical energy into heat. Use a virtual comparison to change one factor at a time."],
+      [/\b(?:voltaic|lemon cell|dry cells?|electrolyte|rechargeable batter)\w*/, "notes/#voltaic", "A Voltaic cell uses different electrodes and an electrolyte. Chemical reactions supply energy to the circuit."],
+      [/\b(?:short circuit|electrical overload|miniature circuit breaker|electric fuse)\b/, "activities/#breaker", "An overload and a short are different faults. Explore the virtual protection lab and report damaged electrical equipment to an adult."]
+    ];
+    var electricity = electricityTopics.find(function (entry) { return entry[0].test(query); });
+    if (electricity && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
+      return {text:electricity[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/electricity-magnetic-and-heating-effects/"+electricity[1],topic:null,source:"knowledge"};
+    }
     if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|revision|laborator|mind map|area tycoon|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
     var normalize = function (value) {
       return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();

@@ -1,0 +1,166 @@
+{
+  "registry": {
+    "E01": {
+      "title": "Cells, circuits and symbols",
+      "pages": "46–48, 55–56",
+      "objectives": {
+        "loop": "A continuous conducting path through a source and load is required for steady current.",
+        "symbols": "Symbols show connections. The long plate of a cell symbol represents the positive terminal.",
+        "current": "Conventional current leaves the positive terminal outside a source. Electrons in metal drift oppositely.",
+        "led": "An LED needs a forward-oriented path and a suitable source. A dark LED alone does not prove there is no voltage."
+      }
+    },
+    "E02": {
+      "title": "Ørsted and compass observations",
+      "pages": "47–49",
+      "objectives": {
+        "oersted": "Ørsted linked current with magnetism by observing a nearby compass move when the circuit state changed.",
+        "baseline": "With the wire de-energised, the compass follows the ambient field. Current adds a field.",
+        "direction": "Reversing the current reverses the wire’s magnetic field direction. The compass responds to the combined local field.",
+        "distance": "At a fixed current, a long straight wire’s field is stronger near the wire than farther away.",
+        "field": "Around a long straight wire, ideal field lines are concentric circles in planes perpendicular to the wire."
+      }
+    },
+    "E03": {
+      "title": "Coils, poles and electromagnet strength",
+      "pages": "49–51, 60–61",
+      "objectives": {
+        "coil": "A current-carrying coil produces a magnetic field even with air in its centre.",
+        "core": "An iron core typically strengthens a coil’s field for the same winding and current.",
+        "poles": "A coil has opposite poles. A compass’s north end is attracted toward the coil’s south pole.",
+        "reverse": "Reversing current in the same winding interchanges the coil’s north and south poles.",
+        "turns": "At the same current and similar geometry, more turns can strengthen the coil’s magnetic effect.",
+        "strength": "For fixed coil geometry and core, larger current generally gives a stronger magnetic effect in the classroom range.",
+        "temporary": "The coil’s current-produced field disappears when current stops. Some real cores can retain slight magnetism."
+      }
+    },
+    "E04": {
+      "title": "Applications of electromagnets",
+      "pages": "49, 52, 60",
+      "objectives": {
+        "crane": "A lifting electromagnet attracts ferromagnetic objects such as many iron and steel items, and can release them when switched off.",
+        "device": "A bell, motor or loudspeaker can use the interaction between a current and a magnetic field.",
+        "failed": "Weak current or a connection problem can reduce lifting force. A warm wire can reflect residual heat or current too small to lift."
+      }
+    },
+    "E05": {
+      "title": "Heating effect and heating appliances",
+      "pages": "52–54, 59–61",
+      "objectives": {
+        "heating": "Electrical energy transfers into heat when current flows through a resistive conductor.",
+        "nichrome": "Nichrome has higher resistivity than copper and tolerates high operating temperatures, making it useful as a heating element.",
+        "time": "For a fixed current and resistance, longer current flow transfers more energy into heat.",
+        "fairheat": "Material and dimensions affect resistance, and the supply affects current. Compare heating with controlled conditions.",
+        "element": "A heater, kettle and iron use a heating element. Unwanted wiring heat wastes energy and can damage equipment."
+      }
+    },
+    "E06": {
+      "title": "Voltaic, dry and rechargeable cells",
+      "pages": "55–58, 60–61",
+      "objectives": {
+        "voltaic": "A simple Voltaic cell uses different electrodes and an electrolyte. Reactions supply energy to its external circuit.",
+        "electrolyte": "The electrolyte permits ion movement. Lemon juice supports the illustrated simple cell better than pure water.",
+        "drycell": "A textbook zinc–carbon dry cell uses a moist paste and is portable. Its zinc container is negative and its carbon-rod cap is positive.",
+        "recharge": "Rechargeable cells can be reused after charging, but capacity gradually declines. Only designated rechargeable types should be charged."
+      }
+    },
+    "E07": {
+      "title": "Electrical safety and evidence",
+      "pages": "48, 53–54, 61",
+      "objectives": {
+        "safety": "A faulty circuit or damaged equipment is a safety issue. Observe virtual faults and leave installed equipment to qualified adults.",
+        "evidence": "A fair comparison changes one planned factor and states model and measurement limitations."
+      }
+    }
+  },
+  "summary": [
+    [
+      "E01 · Cells, circuits and symbols",
+      21,
+      4,
+      4,
+      "Loop, Symbols, Current, LED orientation",
+      "46–48, 55–56"
+    ],
+    [
+      "E02 · Ørsted and compass observations",
+      19,
+      5,
+      5,
+      "Ørsted’s observation, Baseline, Direction, Distance, Field",
+      "47–49"
+    ],
+    [
+      "E03 · Coils, poles and electromagnet strength",
+      25,
+      7,
+      9,
+      "Coil, Iron core, Poles, Reverse, Coil turns, Strength, Temporary",
+      "49–51, 60–61"
+    ],
+    [
+      "E04 · Applications of electromagnets",
+      16,
+      3,
+      4,
+      "Crane, Device, Weak lifting and residual heating",
+      "49, 52, 60"
+    ],
+    [
+      "E05 · Heating effect and heating appliances",
+      27,
+      5,
+      8,
+      "Heating, Nichrome, Time, Fair heating comparisons, Element",
+      "52–54, 59–61"
+    ],
+    [
+      "E06 · Voltaic, dry and rechargeable cells",
+      22,
+      4,
+      8,
+      "Voltaic, Electrolyte, Dry-cell structure, Rechargeable batteries",
+      "55–58, 60–61"
+    ],
+    [
+      "E07 · Electrical safety and evidence",
+      20,
+      2,
+      2,
+      "Safety, Evidence",
+      "48, 53–54, 61"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "loop",
+    "symbols",
+    "current",
+    "led",
+    "oersted",
+    "baseline",
+    "direction",
+    "distance",
+    "field",
+    "coil",
+    "core",
+    "poles",
+    "reverse",
+    "turns",
+    "strength",
+    "temporary",
+    "crane",
+    "device",
+    "failed",
+    "heating",
+    "nichrome",
+    "time",
+    "fairheat",
+    "element",
+    "voltaic",
+    "electrolyte",
+    "drycell",
+    "recharge",
+    "safety",
+    "evidence"
+  ]
+}
