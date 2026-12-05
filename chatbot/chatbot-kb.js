@@ -555,6 +555,17 @@
     if (electricity && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
       return {text:electricity[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/electricity-magnetic-and-heating-effects/"+electricity[1],topic:null,source:"knowledge"};
     }
+    var forcesTopics = [
+      [/\b(?:force vectors?|resultant force|tug.of.war|push and pull)\b/, "activities/#vectors", "Add forces pointing in the same direction. Opposite collinear forces subtract. Force arrows refer to one chosen object."],
+      [/\b(?:friction|rolling resistance|stopping distance)\b/, "activities/#friction", "Friction acts against relative slipping or the tendency to slip. Compare surfaces with the same object and launch conditions."],
+      [/\b(?:mass and weight|spring balance|lunar weight|falling objects|gravity laboratory)\b/, "activities/#weight", "A spring balance measures weight in newtons. The same object has unchanged mass and weighs less on the Moon."],
+      [/\b(?:buoyancy|upthrust|floating and sinking)\b/, "activities/#buoyancy", "An object floating at rest has upthrust equal to its weight. Try changing the density in the virtual model."],
+      [/\b(?:electrostatic forces?|like charges|charged balloons)\b/, "activities/#electrostatic", "Like charges repel and unlike charges attract. A charged object can also attract a neutral object by redistributing charge."]
+    ];
+    var forces = forcesTopics.find(function (entry) { return entry[0].test(query); });
+    if (forces && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
+      return {text:forces[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/exploring-forces/"+forces[1],topic:null,source:"knowledge"};
+    }
     if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|revision|laborator|mind map|area tycoon|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
     var normalize = function (value) {
       return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();

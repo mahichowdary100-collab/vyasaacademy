@@ -1,0 +1,168 @@
+{
+  "registry": {
+    "F01": {
+      "title": "Force and interaction",
+      "pages": "62–67, 77",
+      "objectives": {
+        "push": "A force is a push or pull on an object due to an interaction.",
+        "interact": "Describe a force by identifying the source and the object acted on.",
+        "unit": "The SI unit of force is the newton, symbol N.",
+        "direction": "Force has magnitude and direction. Arrows represent the force on the chosen object."
+      }
+    },
+    "F02": {
+      "title": "Effects of forces",
+      "pages": "64–65, 78",
+      "objectives": {
+        "start": "A net force can start an object moving from rest.",
+        "stop": "A force opposite motion can decrease speed and stop an object.",
+        "steer": "A net force can change direction even without changing speed at that moment.",
+        "shape": "A force can change shape even when the object as a whole stays in place."
+      }
+    },
+    "F03": {
+      "title": "Combining forces and contact",
+      "pages": "65–68",
+      "objectives": {
+        "combine": "Same-direction collinear forces add, while opposite-direction collinear forces oppose each other.",
+        "balance": "Equal opposite forces on one object give zero net force. A resting object can remain still while forces act.",
+        "muscle": "Muscular force is a contact force produced by muscles and transmitted through contact.",
+        "support": "A surface can support an object in contact. A taut string can pull an attached object."
+      }
+    },
+    "F04": {
+      "title": "Friction and motion",
+      "pages": "67–69, 78",
+      "objectives": {
+        "friction": "Friction opposes relative motion or its tendency at the contact between surfaces.",
+        "surface": "Friction depends on the specific surfaces and conditions. Compare one factor at a time.",
+        "grip": "Friction provides useful traction. Low grip can let a shoe slip.",
+        "wheels": "Rolling resistance is often less than sliding resistance for a comparable task.",
+        "distance": "With the same launch conditions, a stronger resistive effect generally shortens stopping distance.",
+        "tradeoff": "Friction helps gripping and braking while it can cause wear and heating."
+      }
+    },
+    "F05": {
+      "title": "Magnetic and electrostatic forces",
+      "pages": "69–72",
+      "objectives": {
+        "magnet": "Magnetic force can act across a gap. Like magnetic poles repel and unlike poles attract.",
+        "magnetic": "Magnets attract suitable magnetic materials and their effect varies with distance.",
+        "charges": "Like electric charges repel. Opposite electric charges attract.",
+        "neutral": "A charged object can attract neutral paper because charges in the paper redistribute slightly."
+      }
+    },
+    "F06": {
+      "title": "Gravity, weight and measurement",
+      "pages": "72–75, 78",
+      "objectives": {
+        "gravity": "Near Earth, gravity pulls objects downward toward Earth’s centre.",
+        "apex": "At the top of a vertical throw, speed is briefly zero while gravity still acts.",
+        "mass": "Mass is measured in kilograms and stays unchanged when local gravity changes.",
+        "weight": "Weight is the local gravitational force. The Moon’s weaker gravity gives about one-sixth the Earth weight.",
+        "spring": "A spring balance measures force. Read the zero, the marked scale and the smallest division."
+      }
+    },
+    "F07": {
+      "title": "Buoyancy and investigations",
+      "pages": "76–79",
+      "objectives": {
+        "upthrust": "A fluid exerts an upward buoyant force on an immersed object.",
+        "float": "A freely floating object at rest displaces enough fluid for buoyancy to balance weight.",
+        "depth": "For equal shapes floating in the same liquid, the one displacing more water has greater weight.",
+        "fair": "Observations support conclusions best when controlled trials change one factor and are repeated."
+      }
+    }
+  },
+  "summary": [
+    [
+      "F01 · Force and interaction",
+      18,
+      4,
+      4,
+      "Push, Interact, Unit, Direction",
+      "62–67, 77"
+    ],
+    [
+      "F02 · Effects of forces",
+      14,
+      4,
+      5,
+      "Start, Stop, Steer, Shape",
+      "64–65, 78"
+    ],
+    [
+      "F03 · Combining forces and contact",
+      20,
+      4,
+      6,
+      "Combine, Balance, Muscle, Support",
+      "65–68"
+    ],
+    [
+      "F04 · Friction and motion",
+      30,
+      6,
+      11,
+      "Friction, Surface, Grip, Wheels, Distance, Tradeoff",
+      "67–69, 78"
+    ],
+    [
+      "F05 · Magnetic and electrostatic forces",
+      20,
+      4,
+      4,
+      "Magnet, Magnetic, Charges, Neutral",
+      "69–72"
+    ],
+    [
+      "F06 · Gravity, weight and measurement",
+      31,
+      4,
+      5,
+      "Gravity, Gravity at the highest point, Mass, Weight, Spring balance scale",
+      "72–75, 78"
+    ],
+    [
+      "F07 · Buoyancy and investigations",
+      17,
+      4,
+      5,
+      "Buoyant force, Float, Immersion and relative weight, Fair comparisons",
+      "76–79"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "push",
+    "interact",
+    "unit",
+    "direction",
+    "start",
+    "stop",
+    "steer",
+    "shape",
+    "combine",
+    "balance",
+    "muscle",
+    "support",
+    "friction",
+    "surface",
+    "grip",
+    "wheels",
+    "distance",
+    "tradeoff",
+    "magnet",
+    "magnetic",
+    "charges",
+    "neutral",
+    "gravity",
+    "apex",
+    "mass",
+    "weight",
+    "spring",
+    "upthrust",
+    "float",
+    "depth",
+    "fair"
+  ]
+}
