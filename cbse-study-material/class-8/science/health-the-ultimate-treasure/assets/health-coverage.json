@@ -1,0 +1,232 @@
+{
+  "registry": {
+    "H01": {
+      "title": "Dimensions of health",
+      "pages": "29",
+      "objectives": {
+        "wellbeing": "Health includes physical, mental and social well-being.",
+        "support": "Social support and everyday habits can affect several dimensions of health."
+      }
+    },
+    "H02": {
+      "title": "Nutrition and deficiencies",
+      "pages": "30, 35–36",
+      "objectives": {
+        "balance": "Variety helps supply energy and different nutrients.",
+        "deficiency": "A specific nutrient shortage can cause a non-communicable condition."
+      }
+    },
+    "H03": {
+      "title": "Healthy habits and environment",
+      "pages": "30–31",
+      "objectives": {
+        "habits": "Activity, rest, hygiene and avoiding tobacco support well-being.",
+        "clean": "Clean shared environments remove hazards and support safe activity."
+      }
+    },
+    "H04": {
+      "title": "Signs, symptoms and disease types",
+      "pages": "31–32, 35–36",
+      "objectives": {
+        "signs": "A sign is observed or measured. A symptom is experienced and reported.",
+        "types": "Communicable diseases can be transmitted directly or indirectly. Non-communicable conditions do not spread through ordinary infection.",
+        "risk": "Risk factors affect likelihood. They rarely explain an individual outcome on their own."
+      }
+    },
+    "H05": {
+      "title": "Disease-causing agents",
+      "pages": "32–35",
+      "objectives": {
+        "bacteria": "Some bacteria cause infections. Other bacteria are harmless or useful.",
+        "virus": "Influenza, measles, hepatitis A, polio and dengue are viral examples.",
+        "parasite": "Malaria is caused by a protozoan parasite. Ascariasis is caused by a worm."
+      }
+    },
+    "H06": {
+      "title": "Transmission routes",
+      "pages": "32–35, 44",
+      "objectives": {
+        "air": "Respiratory particles may carry infectious agents. Ventilation and respiratory hygiene help reduce exposure.",
+        "water": "Contaminated food and water can carry pathogens even when contamination is invisible.",
+        "contact": "Some agents transfer through relevant direct contact or contaminated objects. The route depends on the disease."
+      }
+    },
+    "H07": {
+      "title": "Vectors, malaria and dengue",
+      "pages": "33, 35, 43–44",
+      "objectives": {
+        "vector": "A vector carries the pathogen. Infected mosquitoes transmit malaria and dengue through a bite in the textbook examples.",
+        "dengue": "Malaria and dengue involve different agents and mosquito vectors.",
+        "trends": "Hospital case counts describe a pattern. Weather and standing water are plausible factors, so test explanations with more evidence."
+      }
+    },
+    "H08": {
+      "title": "Prevention and sanitation",
+      "pages": "31, 35, 37, 44",
+      "objectives": {
+        "sanitation": "Sanitation helps keep waste separate from food and water and protects shared spaces.",
+        "prevention": "Match protections to the relevant route. Individual and community measures work together."
+      }
+    },
+    "H09": {
+      "title": "Immunity and defences",
+      "pages": "37–39, 45",
+      "objectives": {
+        "defence": "The immune system recognises threats and responds. Barriers and specialised white blood cells play different roles.",
+        "memory": "Recognition of a familiar antigen can produce a faster, stronger response through immune memory."
+      }
+    },
+    "H10": {
+      "title": "Vaccination and history",
+      "pages": "37–39, 45",
+      "objectives": {
+        "vaccine": "Vaccination trains the immune system against a particular target and reduces disease risk.",
+        "smallpox": "Historical evidence and organised vaccination campaigns helped eradicate smallpox."
+      }
+    },
+    "H11": {
+      "title": "Antibiotics and resistance",
+      "pages": "39–42, 44",
+      "objectives": {
+        "antibiotics": "Antibiotics act against bacteria. They do not treat viruses such as those that cause colds and flu.",
+        "resistance": "Resistance describes microbes that can survive a drug’s action and may become more common after selection.",
+        "stewardship": "Clinical oversight and preventing infection help preserve effective antibiotics."
+      }
+    },
+    "H12": {
+      "title": "Community health and evidence",
+      "pages": "37–42, 44–45",
+      "objectives": {
+        "community": "Community protection depends on coordinated services, trustworthy information and inclusive participation."
+      }
+    }
+  },
+  "summary": [
+    [
+      "H01 · Dimensions of health",
+      14,
+      2,
+      2,
+      "Wellbeing, Support",
+      "29"
+    ],
+    [
+      "H02 · Nutrition and deficiencies",
+      13,
+      3,
+      4,
+      "Balance, Deficiency",
+      "30, 35–36"
+    ],
+    [
+      "H03 · Healthy habits and environment",
+      13,
+      2,
+      3,
+      "Habits, Clean",
+      "30–31"
+    ],
+    [
+      "H04 · Signs, symptoms and disease types",
+      17,
+      3,
+      4,
+      "Signs, Types, Risk",
+      "31–32, 35–36"
+    ],
+    [
+      "H05 · Disease-causing agents",
+      13,
+      3,
+      3,
+      "Bacteria, Virus, Parasite",
+      "32–35"
+    ],
+    [
+      "H06 · Transmission routes",
+      10,
+      4,
+      4,
+      "Air, Water, Contact",
+      "32–35, 44"
+    ],
+    [
+      "H07 · Vectors, malaria and dengue",
+      12,
+      3,
+      5,
+      "Vector, Dengue, Trends",
+      "33, 35, 43–44"
+    ],
+    [
+      "H08 · Prevention and sanitation",
+      8,
+      2,
+      4,
+      "Sanitation, Prevention",
+      "31, 35, 37, 44"
+    ],
+    [
+      "H09 · Immunity and defences",
+      9,
+      2,
+      2,
+      "Defence, Memory",
+      "37–39, 45"
+    ],
+    [
+      "H10 · Vaccination and history",
+      9,
+      2,
+      3,
+      "Vaccine, Smallpox",
+      "37–39, 45"
+    ],
+    [
+      "H11 · Antibiotics and resistance",
+      16,
+      3,
+      4,
+      "Antibiotics, Resistance, Stewardship",
+      "39–42, 44"
+    ],
+    [
+      "H12 · Community health and evidence",
+      16,
+      1,
+      2,
+      "Community",
+      "37–42, 44–45"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "wellbeing",
+    "support",
+    "balance",
+    "deficiency",
+    "habits",
+    "clean",
+    "signs",
+    "types",
+    "risk",
+    "bacteria",
+    "virus",
+    "parasite",
+    "air",
+    "water",
+    "contact",
+    "vector",
+    "dengue",
+    "trends",
+    "sanitation",
+    "prevention",
+    "defence",
+    "memory",
+    "vaccine",
+    "smallpox",
+    "antibiotics",
+    "resistance",
+    "stewardship",
+    "community"
+  ]
+}
