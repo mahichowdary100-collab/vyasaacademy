@@ -67,8 +67,27 @@
     empty.hidden = filtered.length > 0;
   }
 
-  form.addEventListener("change", render);
+  function syncSubjectShortcuts() {
+    const selected = form.elements.namedItem("subject").value;
+    document.querySelectorAll("[data-subject-filter]").forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.subjectFilter === selected));
+    });
+  }
+
+  form.addEventListener("change", () => {
+    syncSubjectShortcuts();
+    render();
+  });
   search.addEventListener("input", render);
+  document.querySelector(".pyq-subject-shortcuts").addEventListener("click", (event) => {
+    const button = event.target.closest("[data-subject-filter]");
+    if (!button) return;
+    const subject = form.elements.namedItem("subject");
+    subject.value = subject.value === button.dataset.subjectFilter ? "" : button.dataset.subjectFilter;
+    syncSubjectShortcuts();
+    render();
+    document.querySelector(".pyq-results-heading").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
   list.addEventListener("click", (event) => {
     const button = event.target.closest("[data-view]");
     if (button) openPDF(button.dataset.view, button.dataset.title);

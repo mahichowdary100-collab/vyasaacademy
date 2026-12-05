@@ -35,29 +35,62 @@
     </div>
   </nav>
 
-  <header class="portal-hero">
+  <header class="portal-hero pyq-hero">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>CBSE PYQ Papers</span></nav>
-      <h1>CBSE Previous Year Question Papers</h1>
-      <p>Official Class 10 papers, organised by subject, year and exam</p>
+      <div class="pyq-hero-grid">
+        <div class="pyq-hero-copy">
+          <span class="pyq-hero-kicker"><span></span> Official CBSE question papers</span>
+          <h1>Practice smarter.<br><em>Prepare with confidence.</em></h1>
+          <p>Find Class 10 papers by subject, year and exam. Open official CBSE files and practise at your own pace.</p>
+          <div class="pyq-hero-actions">
+            <a class="pyq-hero-cta" href="#class10-title">Explore papers <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+            <a class="pyq-hero-link" href="https://www.cbse.gov.in/cbsenew/question-paper.html" target="_blank" rel="noopener">Visit CBSE <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          </div>
+          <div class="pyq-hero-stats" aria-label="Collection overview">
+            <div><strong>6</strong><span>exam years</span></div>
+            <div><strong>4</strong><span>core subjects</span></div>
+            <div><i class="fas fa-shield-halved" aria-hidden="true"></i><span>official sources</span></div>
+          </div>
+        </div>
+        <div class="pyq-hero-art" aria-hidden="true">
+          <div class="pyq-hero-orbit"></div>
+          <div class="pyq-paper-sheet pyq-paper-back"><span>CBSE · CLASS X</span><i class="fas fa-square-root-variable"></i><i class="fas fa-atom"></i><i class="fas fa-earth-asia"></i></div>
+          <div class="pyq-paper-sheet pyq-paper-front"><span class="pyq-paper-mark">PYQ</span><span class="pyq-paper-year">2021 <b>—</b> 2026</span><strong>Your next<br>practice set.</strong><span class="pyq-paper-rule"></span><span class="pyq-paper-source"><i class="fas fa-circle-check"></i> Official CBSE sources</span></div>
+          <span class="pyq-hero-sticker"><i class="fas fa-book-open"></i> Learn by practice</span>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="section pyq-main">
     <div class="container">
-      <section aria-labelledby="class10-title">
-        <div class="pyq-section-heading"><div><span class="pyq-eyebrow">CBSE</span><h2 id="class10-title">Class 10</h2><p>Official question papers and archived 2021-22 sample resources</p></div><span id="paper-count" class="pyq-count" aria-live="polite">Loading papers…</span></div>
-        <div class="pyq-source-note"><strong>Source and file note:</strong> CBSE publishes 2022-2026 examination material as subject ZIP archives. We link to those archives directly; internal paper codes, sets, page counts and individual PDFs are not claimed unless individually verified. The 2021-22 materials below are sample question papers, not 2021 board exam papers. CBSE cancelled the regular 2021 Class 10 board examination.</div>
+      <section aria-labelledby="class10-title" class="pyq-library">
+        <div class="pyq-section-heading"><div><span class="pyq-eyebrow">Your question bank</span><h2 id="class10-title">Class 10 papers, all in one place</h2><p>Choose a subject, then narrow by year or examination.</p></div><span class="pyq-section-icon"><i class="fas fa-book-open" aria-hidden="true"></i></span></div>
 
-        <form id="paper-filters" class="pyq-filters" role="search" onsubmit="return false">
-          <label class="pyq-search"><span>Search papers</span><input id="paper-search" type="search" placeholder="Subject, code, year or exam" autocomplete="off"></label>
-          <label><span>Subject</span><select name="subject"><option value="">All subjects</option><option>Mathematics Standard</option><option>Mathematics Basic</option><option>Science</option><option>Social Science</option></select></label>
-          <label><span>Year</span><select name="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label>
-          <label><span>Examination</span><select name="exam"><option value="">All exams</option><option value="main">Main / First Board</option><option value="Second Board">Second Board</option><option value="Compartment">Compartment</option><option value="Term 1">Term 1</option><option value="Term 2">Term 2</option></select></label>
-        </form>
+        <div class="pyq-shortcut-heading"><h3>Start with a subject</h3><span>Pick one to filter the papers</span></div>
+        <div class="pyq-subject-shortcuts" aria-label="Filter papers by subject">
+          <button type="button" class="pyq-subject-tile math-standard" data-subject-filter="Mathematics Standard" aria-pressed="false"><span class="pyq-subject-icon"><i class="fas fa-square-root-variable" aria-hidden="true"></i></span><span><strong>Mathematics</strong><small>Standard <b>041</b></small></span><i class="fas fa-arrow-right pyq-tile-arrow" aria-hidden="true"></i></button>
+          <button type="button" class="pyq-subject-tile math-basic" data-subject-filter="Mathematics Basic" aria-pressed="false"><span class="pyq-subject-icon"><i class="fas fa-calculator" aria-hidden="true"></i></span><span><strong>Mathematics</strong><small>Basic <b>241</b></small></span><i class="fas fa-arrow-right pyq-tile-arrow" aria-hidden="true"></i></button>
+          <button type="button" class="pyq-subject-tile science" data-subject-filter="Science" aria-pressed="false"><span class="pyq-subject-icon"><i class="fas fa-flask" aria-hidden="true"></i></span><span><strong>Science</strong><small>Subject code <b>086</b></small></span><i class="fas fa-arrow-right pyq-tile-arrow" aria-hidden="true"></i></button>
+          <button type="button" class="pyq-subject-tile social" data-subject-filter="Social Science" aria-pressed="false"><span class="pyq-subject-icon"><i class="fas fa-earth-asia" aria-hidden="true"></i></span><span><strong>Social Science</strong><small>Subject code <b>087</b></small></span><i class="fas fa-arrow-right pyq-tile-arrow" aria-hidden="true"></i></button>
+        </div>
+
+        <div class="pyq-source-note"><span class="pyq-note-icon"><i class="fas fa-circle-info" aria-hidden="true"></i></span><p><strong>A quick note about the files</strong> CBSE provides 2022–2026 exam papers in subject ZIP archives. The 2021–22 resources are official sample papers, not board exam papers; CBSE cancelled the regular 2021 Class 10 board examination. Paper codes and set details are shown only when verified.</p></div>
+
+        <div class="pyq-filter-panel">
+          <div class="pyq-filter-heading"><span class="pyq-filter-icon"><i class="fas fa-sliders" aria-hidden="true"></i></span><div><h3>Find your paper</h3><p>Search and filter the official collection</p></div></div>
+          <form id="paper-filters" class="pyq-filters" role="search" onsubmit="return false">
+            <label class="pyq-search"><span>Search papers</span><span class="pyq-input-wrap"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><input id="paper-search" type="search" placeholder="Subject, code, year or exam" autocomplete="off"></span></label>
+            <label><span>Subject</span><select name="subject"><option value="">All subjects</option><option>Mathematics Standard</option><option>Mathematics Basic</option><option>Science</option><option>Social Science</option></select></label>
+            <label><span>Year</span><select name="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label>
+            <label><span>Examination</span><select name="exam"><option value="">All exams</option><option value="main">Main / First Board</option><option value="Second Board">Second Board</option><option value="Compartment">Compartment</option><option value="Term 1">Term 1</option><option value="Term 2">Term 2</option></select></label>
+          </form>
+        </div>
+        <div class="pyq-results-heading"><div><span class="pyq-eyebrow">Official collection</span><h3>Papers and sample resources</h3></div><span id="paper-count" class="pyq-count" aria-live="polite">Loading papers…</span></div>
         <p id="paper-empty" class="pyq-empty" hidden>No papers match these filters. Try a different subject, year or search term.</p>
         <div id="paper-list" class="pyq-list" aria-live="polite"></div>
-        <p class="pyq-official-links">Official indexes: <a href="https://www.cbse.gov.in/cbsenew/question-paper.html" target="_blank" rel="noopener">CBSE question papers</a> · <a href="https://www.cbse.gov.in/cbsenew/marking-scheme.html" target="_blank" rel="noopener">CBSE marking schemes</a> · <a href="https://cbseacademic.nic.in/sqp_classx_2021-22.html" target="_blank" rel="noopener">2021-22 sample papers and marking schemes</a></p>
+        <div class="pyq-official-links"><span>Need more from CBSE?</span><a href="https://www.cbse.gov.in/cbsenew/question-paper.html" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> Question papers</a><a href="https://www.cbse.gov.in/cbsenew/marking-scheme.html" target="_blank" rel="noopener"><i class="fas fa-list-check" aria-hidden="true"></i> Marking schemes</a><a href="https://cbseacademic.nic.in/sqp_classx_2021-22.html" target="_blank" rel="noopener"><i class="fas fa-book-open" aria-hidden="true"></i> 2021–22 samples</a></div>
       </section>
 
       <section class="pyq-other-class" aria-labelledby="class12-title">
