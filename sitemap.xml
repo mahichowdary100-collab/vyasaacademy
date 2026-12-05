@@ -1339,6 +1339,81 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/activities/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/coverage/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/game/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/mind-map/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/notes/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/practice-paper/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/question-bank/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/quick-revision/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/quiz/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/quiz/variant-b/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/quiz/variant-c/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/solutions/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/test/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/test/variant-b/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/test/variant-c/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.vyasaacademy.in/cbse-study-material/class-8/science/how-nature-works-in-harmony/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2438,5 +2513,3 @@
     <loc>https://www.vyasaacademy.in/science-virtual-labs/lunar-eclipse/</loc>
   </url>
 </urlset>
-
-

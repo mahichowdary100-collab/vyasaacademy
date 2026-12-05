@@ -522,6 +522,26 @@
       var micro = microTopics.find(function (entry) { return entry[0].test(query); });
       if (micro) return {text:micro[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/the-invisible-living-world/"+micro[1],topic:null,source:"knowledge"};
     }
+    if (/\b(?:diagnose me|my symptoms|what medicine should i take|prescribe|do i have (?:dengue|malaria|flu|diabetes)|what dose)\b/.test(query)) {
+      return {text:"Vyasa Guru can explain Class 8 science, but cannot diagnose or prescribe. For personal health concerns, speak with a trusted adult or qualified healthcare professional.",topic:null,source:"knowledge"};
+    }
+    var healthTopics = [
+      [/\b(?:ultimate treasure|dimensions of health|well.?being)\b/, "notes/#health", "Physical, mental and social wellbeing all contribute to health."],
+      [/\b(?:balanced diet|nutrient deficiency|scurvy|nutrition studio)\b/, "notes/#nutrition", "Different foods supply energy and nutrients. Scurvy is associated with vitamin C deficiency."],
+      [/\b(?:hand hygiene|handwashing|personal hygiene|healthy habits)\b/, "activities/#hygiene", "The classroom tracer model compares hand hygiene records. Tracer marks are not measures of disease risk."],
+      [/\b(?:communicable|non.communicable|signs and symptoms)\b/, "notes/#disease", "Communicable diseases can spread directly or indirectly. Asthma and diabetes are non-communicable examples."],
+      [/\b(?:pathogens?|disease.causing agents?)\b/, "notes/#pathogens", "Pathogens cause disease. The chapter classifies examples involving bacteria, viruses, protozoa and worms."],
+      [/\b(?:disease transmission|respiratory particles|water.borne)\b/, "activities/#transmission", "Different infections can spread through respiratory particles, food or water, contact or vectors. Prevention depends on the route."],
+      [/\b(?:malaria|dengue|disease vectors?|mosquito)\b/, "activities/#vectors", "An infected mosquito can act as a vector. The malaria parasite differs from the dengue virus."],
+      [/\b(?:community health|sanitation|disease prevention)\b/, "notes/#sanitation", "Sanitation and safe water reduce contamination. Community facilities can support individual prevention."],
+      [/\b(?:immunity|immune system|immune memory|antibodies)\b/, "activities/#immunity", "Immune memory can lead to a quicker response on encountering the same target again."],
+      [/\b(?:vaccination|vaccines?|smallpox)\b/, "notes/#vaccination", "Vaccination prepares the immune system to recognise a particular target and can reduce disease risk."],
+      [/\b(?:antibiotic|antibiotics|antimicrobial resistance)\b/, "notes/#medicine", "Antibiotics act against bacteria. In antibiotic resistance, bacteria can survive the effect of a drug."]
+    ];
+    var health = healthTopics.find(function (entry) { return entry[0].test(query); });
+    if (health && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
+      return {text:health[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/health-the-ultimate-treasure/"+health[1],topic:null,source:"knowledge"};
+    }
     if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|revision|laborator|mind map|area tycoon|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
     var normalize = function (value) {
       return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
