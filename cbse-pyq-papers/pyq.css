@@ -205,3 +205,42 @@
 @media(prefers-reduced-motion:reduce) {
   .pyq-subject-tile,.pyq-card,.pyq-button,.pyq-hero-cta,.pyq-tile-arrow { transition:none; }
 }
+
+.pyq-class-switch { display:flex; gap:.5rem; margin:0 0 1.4rem; }
+.pyq-class-switch a { padding:.55rem 1rem; border:1px solid #dce5eb; border-radius:999px; color:#52647a; background:#fff; font-size:.83rem; font-weight:700; text-decoration:none; }
+.pyq-class-switch a:hover,.pyq-class-switch a.active { border-color:#176e70; color:#fff; background:#176e70; }
+.pyq-class12 { margin-top:3.6rem; padding-top:2.7rem; border-top:1px solid #e6ebf0; }
+.pyq12-subject-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.9rem; margin:1.25rem 0 1.4rem; }
+.pyq12-subject-card { display:flex; min-height:224px; flex-direction:column; align-items:flex-start; padding:1rem; border:1px solid #e5eaf0; border-radius:14px; color:#233248; background:linear-gradient(150deg,#fff,#f8fafc); text-align:left; box-shadow:0 7px 22px rgba(19,39,70,.05); cursor:pointer; transition:transform .18s,border-color .18s,box-shadow .18s; }
+.pyq12-subject-card:hover,.pyq12-subject-card:focus-visible { transform:translateY(-3px); border-color:#aac9d1; box-shadow:0 14px 30px rgba(19,39,70,.1); outline:0; }
+.pyq12-icon { display:grid; width:43px; height:43px; place-items:center; border-radius:12px; color:#fff; background:#2869b2; font-size:1rem; }
+.pyq12-subject-card.applied .pyq12-icon { background:#7855b6; }
+.pyq12-subject-card.physics .pyq12-icon { background:#1289a1; }
+.pyq12-subject-card.chemistry .pyq12-icon { background:#278464; }
+.pyq12-subject-card.biology .pyq12-icon { background:#549058; }
+.pyq12-title { margin-top:.8rem; font-weight:750; font-size:.98rem; }
+.pyq12-code { color:#718096; font-size:.75rem; }
+.pyq12-stats { margin-top:.65rem; color:#68778a; font-size:.71rem; line-height:1.6; }
+.pyq12-stats b { color:#263c55; }
+.pyq12-years { margin-top:auto; padding-top:.6rem; color:#64748b; font-size:.71rem; }
+.pyq12-explore { display:flex; width:100%; justify-content:space-between; margin-top:.6rem; padding-top:.55rem; border-top:1px solid #e9edf1; color:#176e70; font-size:.76rem; font-weight:700; }
+.pyq12-filter-panel { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.8rem; margin:1.25rem 0 1.6rem; padding:1rem; border:1px solid #e6ebf0; border-radius:12px; background:#f8fafc; }
+.pyq12-filter-panel label { display:grid; gap:.4rem; color:#53647a; font-size:.76rem; font-weight:650; }
+.pyq12-filter-panel select { min-height:42px; padding:.55rem .7rem; border:1px solid #dce4eb; border-radius:8px; color:#34445b; background:#fff; }
+.pyq12-list .pyq-card::before { background:#2869b2; }
+.pyq12-list .pyq-card[data-subject="Applied Mathematics"]::before { background:#7855b6; }
+.pyq12-list .pyq-card[data-subject="Physics"]::before { background:#1289a1; }
+.pyq12-list .pyq-card[data-subject="Chemistry"]::before { background:#278464; }
+.pyq12-list .pyq-card[data-subject="Biology"]::before { background:#549058; }
+.pyq12-list .pyq-card .pyq-exam { min-height:3.5em; }
+.pyq12-note { margin-top:1.25rem; padding:1rem 1.1rem; border:1px solid #e2e9f0; border-radius:10px; color:#5f6f83; background:#f7f9fb; font-size:.8rem; line-height:1.65; }
+.pyq12-note strong { color:#30435a; }
+.pyq12-study-links { display:flex; align-items:center; flex-wrap:wrap; gap:.55rem 1rem; margin:1rem 0; padding:.9rem 1rem; border:1px solid #e5ebf0; border-radius:10px; color:#53647a; background:#fbfcfd; font-size:.78rem; }
+.pyq12-study-links span { color:#34445b; font-weight:700; }
+.pyq12-study-links a { color:#176e70; font-weight:650; text-decoration:none; }
+.pyq12-study-links a:hover { text-decoration:underline; }
+@media(max-width:980px) { .pyq12-subject-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:980px) { .pyq12-filter-panel { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:650px) { .pyq-class12 { margin-top:2.6rem; padding-top:2rem; } .pyq12-subject-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; } .pyq12-subject-card { min-height:208px; padding:.8rem; } .pyq12-filter-panel { grid-template-columns:1fr; padding:.8rem; } .pyq12-study-links { align-items:flex-start; flex-direction:column; } }
+@media(max-width:380px) { .pyq12-subject-grid { grid-template-columns:1fr; } .pyq12-subject-card { min-height:180px; } }
+@media(prefers-reduced-motion:reduce) { .pyq12-subject-card { transition:none; } }

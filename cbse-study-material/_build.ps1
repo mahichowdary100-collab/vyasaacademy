@@ -301,7 +301,12 @@ foreach ($c in $data.classes) {
       "  <div class=""sm-card-body"">$nl    <h3>$($s.label)</h3>$nl    <p>$chCnt chapters</p>$nl    <span class=""sm-card-go"">Open subject <i class=""fas fa-arrow-right""></i></span>$nl  </div>$nl</a>"
   }
 
-  $classBody = "<main class=""sm-page"">$nl  <div class=""container sm-container"">$nl    $(Get-SmCrumbs $crumbClass)$nl    <section class=""sm-hero sm-hero-slim"">$nl      <p class=""sm-eyebrow"">CBSE Study Material</p>$nl      <h1>CBSE Class $($c.number)</h1>$nl      <p>$($c.heroSub)</p>$nl    </section>$nl    <div class=""sm-grid sm-grid-2"" id=""smGrid"">$nl$($subCards -join "$nl$nl")$nl    </div>$nl    <a class=""sm-back"" href=""/cbse-study-material/""><i class=""fas fa-arrow-left""></i> All classes</a>$nl  </div>$nl</main>"
+  $pyqClassLinks = ''
+  if ($c.number -eq 12) {
+    $pyqClassLinks = "<p class=""sm-pyq-callout""><strong>Preparing for board exams?</strong> <a href=""/cbse-pyq-papers/?class=12#class12-papers"">Browse official Class 12 PYQ papers and marking scheme archives</a>.</p>"
+  }
+
+  $classBody = "<main class=""sm-page"">$nl  <div class=""container sm-container"">$nl    $(Get-SmCrumbs $crumbClass)$nl    <section class=""sm-hero sm-hero-slim"">$nl      <p class=""sm-eyebrow"">CBSE Study Material</p>$nl      <h1>CBSE Class $($c.number)</h1>$nl      <p>$($c.heroSub)</p>$nl    </section>$nl    $pyqClassLinks$nl    <div class=""sm-grid sm-grid-2"" id=""smGrid"">$nl$($subCards -join "$nl$nl")$nl    </div>$nl    <a class=""sm-back"" href=""/cbse-study-material/""><i class=""fas fa-arrow-left""></i> All classes</a>$nl  </div>$nl</main>"
   $classPage = "$headClass$nl<body>$nl$navHtml$nl$classBody$nl$footerHtml$nl<script src=""/cbse-study-material/sm.js""></script>$nl$authScripts$nl<script src=""/chatbot/chatbot-loader.js"" defer></script>$nl</body>$nl</html>"
   Set-ContentUtf8 -Path (Join-Path $classDir 'index.html') -Value $classPage
   Write-Host "Generated /cbse-study-material/class-$($c.number)/index.html"
@@ -383,7 +388,12 @@ foreach ($c in $data.classes) {
     }
 
     $relatedSub = Get-RelatedHtml $s.related
-    $subBody = "<main class=""sm-page"">$nl  <div class=""container sm-container"">$nl    $(Get-SmCrumbs $crumbSub)$nl    <section class=""sm-hero sm-hero-slim"">$nl      <p class=""sm-eyebrow"">CBSE Class $($c.number)</p>$nl      <h1>$($s.label)</h1>$nl      <p>$($s.heroSub)</p>$nl      <div class=""sm-search"">$nl        <i class=""fas fa-search""></i>$nl        <input type=""text"" id=""smSearch"" placeholder=""Search chapters..."" aria-label=""Search chapters"" />$nl      </div>$nl    </section>$nl    <p class=""sm-empty"" id=""smEmpty"" hidden>No matching chapter found.</p>$nl    <div class=""sm-grid"" id=""smGrid"">$nl$($chCards -join "$nl$nl")$nl    </div>$nl    $relatedSub$nl    <a class=""sm-back"" href=""/cbse-study-material/class-$($c.number)/""><i class=""fas fa-arrow-left""></i> Back to Class $($c.number)</a>$nl  </div>$nl</main>"
+    $pyqSubjectLink = ''
+    if ($c.number -eq 12) {
+      $pyqQuery = if ($s.slug -eq 'mathematics') { '?class=12&subject=Mathematics#class12-papers' } else { '?class=12#class12-papers' }
+      $pyqSubjectLink = "<p class=""sm-pyq-callout""><strong>Board paper practice:</strong> <a href=""/cbse-pyq-papers/$pyqQuery"">Open official Class 12 PYQ archives</a> for this subject.</p>"
+    }
+    $subBody = "<main class=""sm-page"">$nl  <div class=""container sm-container"">$nl    $(Get-SmCrumbs $crumbSub)$nl    <section class=""sm-hero sm-hero-slim"">$nl      <p class=""sm-eyebrow"">CBSE Class $($c.number)</p>$nl      <h1>$($s.label)</h1>$nl      <p>$($s.heroSub)</p>$nl      <div class=""sm-search"">$nl        <i class=""fas fa-search""></i>$nl        <input type=""text"" id=""smSearch"" placeholder=""Search chapters..."" aria-label=""Search chapters"" />$nl      </div>$nl    </section>$nl    $pyqSubjectLink$nl    <p class=""sm-empty"" id=""smEmpty"" hidden>No matching chapter found.</p>$nl    <div class=""sm-grid"" id=""smGrid"">$nl$($chCards -join "$nl$nl")$nl    </div>$nl    $relatedSub$nl    <a class=""sm-back"" href=""/cbse-study-material/class-$($c.number)/""><i class=""fas fa-arrow-left""></i> Back to Class $($c.number)</a>$nl  </div>$nl</main>"
     if ($c.academicYear) {
       $oldGrid = "<div class=""sm-grid"" id=""smGrid"">$nl$($chCards -join "$nl$nl")$nl    </div>"
       $grouped = Get-CurriculumSubjectList $s $chapters $chCards
@@ -529,6 +539,11 @@ foreach ($c in $data.classes) {
           $indexableUrls += $resUrl
           Write-Host "Generated .../$($ch.slug)/$($r.slug)/index.html (content override)"
         } else {
+          if ($c.number -eq 12 -and $r.slug -eq 'practice-paper') {
+            $pyqQuery = if ($s.slug -eq 'mathematics') { '?class=12&amp;subject=Mathematics#class12-papers' } else { '?class=12#class12-papers' }
+            $pyqCallout = "<p class=""sm-pyq-callout""><strong>More board practice:</strong> <a href=""/cbse-pyq-papers/$pyqQuery"">Open official Class 12 previous year paper archives</a>.</p>$nl    "
+            $resPage = $resPage.Replace('<nav class="sm-chips"', "$pyqCallout<nav class=""sm-chips""")
+          }
           Write-Host "Generated /cbse-study-material/class-$($c.number)/$($s.slug)/$($ch.slug)/$($r.slug)/index.html"
         }
         Set-ContentUtf8 -Path (Join-Path $resDir 'index.html') -Value $resPage

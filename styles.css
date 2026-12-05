@@ -2346,6 +2346,17 @@ input, textarea, select, button { font-family: inherit; font-size: inherit; }
   background: #fce7f3;
 }
 
+.sm-pyq-callout {
+  margin: 0 0 1.25rem;
+  padding: 0.9rem 1rem;
+  border-left: 3px solid var(--primary);
+  border-radius: 8px;
+  color: #34445b;
+  background: rgba(26,35,126,0.06);
+  line-height: 1.6;
+}
+.sm-pyq-callout a { color: var(--primary); font-weight: 700; text-underline-offset: 2px; }
+
 .sm-chapter-card-has-img {
   flex-direction: column;
   align-items: stretch;
