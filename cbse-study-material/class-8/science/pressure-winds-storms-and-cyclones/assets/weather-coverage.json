@@ -1,0 +1,168 @@
+{
+  "registry": {
+    "P01": {
+      "title": "Pressure of solids and applications",
+      "pages": "81–83, 95–96",
+      "objectives": {
+        "definition": "Pressure is perpendicular force per unit area.",
+        "unit": "One pascal is one newton per square metre.",
+        "force": "At a fixed contact area, increasing normal force increases pressure.",
+        "area": "The same force spread over a larger area gives less average pressure.",
+        "applications": "A narrow edge concentrates pressure and a broad support spreads the load."
+      }
+    },
+    "P02": {
+      "title": "Liquid pressure and connected vessels",
+      "pages": "83–85, 94–96",
+      "objectives": {
+        "depth": "For one liquid open to air, gauge pressure rises with depth below its free surface.",
+        "sides": "Liquids at rest exert pressure in every direction, including against side walls.",
+        "equal": "Same liquid and equal depth give equal gauge pressure, regardless of vessel shape.",
+        "bottom": "At equal bottom pressure, a larger horizontal base has a greater total water force.",
+        "connected": "Open connected vessels containing the same liquid settle to a common free-surface height.",
+        "tanks": "For the same water, a greater height difference from free surface to outlet raises static pressure."
+      }
+    },
+    "P03": {
+      "title": "Air pressure and seals",
+      "pages": "85–87, 94",
+      "objectives": {
+        "air": "Air exerts pressure on objects and container walls in every direction.",
+        "suction": "A suction cup holds when a seal maintains lower pressure underneath.",
+        "balance": "Ordinary atmospheric pressure acts around the body, while internal pressure and tissues help balance the loading."
+      }
+    },
+    "P04": {
+      "title": "Wind and circulation",
+      "pages": "87–90, 95–96",
+      "objectives": {
+        "gradient": "A pressure difference drives air from higher toward lower pressure in the chapter model.",
+        "heating": "Warmed air is often less dense than nearby cooler air at comparable pressure and can rise.",
+        "sea": "Daytime land often warms faster than water, with a surface sea breeze blowing from sea to land.",
+        "land": "At night land often cools faster, favouring a surface land breeze toward the relatively warmer sea.",
+        "fast": "Moving air can have lower static pressure under the conditions of the textbook balloon demonstration."
+      }
+    },
+    "P05": {
+      "title": "Thunderstorms, lightning and thunder",
+      "pages": "90–92, 95–96",
+      "objectives": {
+        "storm": "Rising warm moist air can cool and condense into a deep storm cloud when the atmosphere supports strong vertical motion.",
+        "charges": "Collisions involving ice and water within moving storm clouds can separate electric charge.",
+        "lightning": "Lightning is a sudden discharge when charge separation generates a field strong enough for air to break down.",
+        "thunder": "Rapid heating by the discharge makes air expand and launch a sound wave.",
+        "shelter": "When thunder is heard, seek a substantial building or an enclosed hard-topped metal vehicle if needed."
+      }
+    },
+    "P06": {
+      "title": "Cyclone formation, structure and impacts",
+      "pages": "92–93, 95–97",
+      "objectives": {
+        "ocean": "Warm ocean water supplies moisture and energy. Condensation releases heat and can support further rising air.",
+        "spin": "Earth’s rotation helps organise tropical cyclone circulation. Extra conditions are needed for development.",
+        "eye": "A mature cyclone’s eye can be comparatively calm while the surrounding eyewall can be severe.",
+        "landfall": "A storm often weakens inland after losing much warm-ocean moisture and energy, but dangerous rain and wind may continue.",
+        "surge": "Cyclone winds can pile seawater toward shore. Surge is a water-level rise above the expected tide and differs from rain flooding."
+      }
+    },
+    "P07": {
+      "title": "Monitoring, warnings and fair evidence",
+      "pages": "93–97",
+      "objectives": {
+        "monitor": "Satellites help monitor storm systems. Follow official IMD and local warnings for actual conditions.",
+        "research": "Change one factor and compare repeatable observations before attributing an effect."
+      }
+    }
+  },
+  "summary": [
+    [
+      "P01 · Pressure of solids and applications",
+      33,
+      5,
+      5,
+      "Definition, Unit, Force, Area, Applications",
+      "81–83, 95–96"
+    ],
+    [
+      "P02 · Liquid pressure and connected vessels",
+      21,
+      5,
+      9,
+      "Depth, Sides, Equal depths, Pressure and base force, Connected, Tanks",
+      "83–85, 94–96"
+    ],
+    [
+      "P03 · Air pressure and seals",
+      12,
+      3,
+      3,
+      "Air, Suction, Balance",
+      "85–87, 94"
+    ],
+    [
+      "P04 · Wind and circulation",
+      28,
+      5,
+      7,
+      "Gradient, Heating, Sea, Land, High-speed air demonstration",
+      "87–90, 95–96"
+    ],
+    [
+      "P05 · Thunderstorms, lightning and thunder",
+      25,
+      5,
+      5,
+      "Storm, Charges, Lightning, Thunder, Shelter",
+      "90–92, 95–96"
+    ],
+    [
+      "P06 · Cyclone formation, structure and impacts",
+      23,
+      5,
+      8,
+      "Ocean, Cyclone rotation, Eye, Landfall, Storm surge",
+      "92–93, 95–97"
+    ],
+    [
+      "P07 · Monitoring, warnings and fair evidence",
+      8,
+      2,
+      3,
+      "Monitor, Fair comparisons",
+      "93–97"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "definition",
+    "unit",
+    "force",
+    "area",
+    "applications",
+    "depth",
+    "sides",
+    "equal",
+    "bottom",
+    "connected",
+    "tanks",
+    "air",
+    "suction",
+    "balance",
+    "gradient",
+    "heating",
+    "sea",
+    "land",
+    "fast",
+    "storm",
+    "charges",
+    "lightning",
+    "thunder",
+    "shelter",
+    "ocean",
+    "spin",
+    "eye",
+    "landfall",
+    "surge",
+    "monitor",
+    "research"
+  ]
+}

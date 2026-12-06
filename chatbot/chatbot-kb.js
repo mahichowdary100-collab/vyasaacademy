@@ -566,6 +566,16 @@
     if (forces && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
       return {text:forces[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/exploring-forces/"+forces[1],topic:null,source:"knowledge"};
     }
+    var weatherTopics = [
+      [/\b(?:contact area|force per unit area|pascal|liquid pressure)\b/, "notes/#pressure", "Pressure is perpendicular force per unit area. In static water, gauge pressure increases with depth."],
+      [/\b(?:atmospheric pressure|suction cup|sea breeze|land breeze)\b/, "activities/#breeze", "Pressure differences drive the model airflow. A sea breeze moves from sea to land at the surface."],
+      [/\b(?:thunderstorms?|lightning and thunder)\b/, "notes/#lightning", "Lightning is a discharge. The rapid heating and expansion of nearby air creates thunder."],
+      [/\b(?:cyclones?|storm surge|eyewall|tropical storms?)\b/, "activities/#cyclone", "Explore a fictional classroom model of cyclone development and coastal hazards. Use IMD and local authorities for real warnings."]
+    ];
+    var weather = weatherTopics.find(function (entry) { return entry[0].test(query); });
+    if (weather && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
+      return {text:weather[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/pressure-winds-storms-and-cyclones/"+weather[1],topic:null,source:"knowledge"};
+    }
     if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|revision|laborator|mind map|area tycoon|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
     var normalize = function (value) {
       return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
