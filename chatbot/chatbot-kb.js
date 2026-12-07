@@ -576,6 +576,16 @@
     if (weather && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
       return {text:weather[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/pressure-winds-storms-and-cyclones/"+weather[1],topic:null,source:"knowledge"};
     }
+    var opticsScienceTopics = [
+      [/\b(?:reflection|angle of incidence|angle of reflection)\b/, "activities/#reflection", "Measure incidence and reflection from the normal. The angles are equal."],
+      [/\b(?:concave mirror|convex mirror|spherical mirrors?)\b/, "activities/#spherical", "A concave mirror can converge parallel light. A convex mirror spreads reflected rays and gives a wider field."],
+      [/\b(?:refraction|apparent depth|glass slab)\b/, "activities/#refraction", "Light may change direction at an angled boundary between transparent media."],
+      [/\b(?:convex lens|concave lens|ray diagram|light image formation)\b/, "activities/#convex-lens", "A convex lens converges a parallel bundle. Trace actual rays and backward extensions to classify images."]
+    ];
+    var opticsScience = opticsScienceTopics.find(function (entry) { return entry[0].test(query); });
+    if (opticsScience && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
+      return {text:opticsScience[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/light-mirrors-and-lenses/"+opticsScience[1],topic:null,source:"knowledge"};
+    }
     var solutionScienceTopics = [
       [/\b(?:solutes?|solvents?|miscible|immiscible)\b/, "notes/#definition", "A solution has a uniform composition. A solute is dispersed in a solvent."],
       [/\b(?:saturat(?:ion|ed)|solubility|dissolution rate|dissolving speed|dilution)\b/, "activities/#saturation", "Solubility describes the equilibrium amount. Stirring can change the rate of reaching that amount."],
