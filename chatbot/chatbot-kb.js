@@ -576,6 +576,16 @@
     if (weather && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
       return {text:weather[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/pressure-winds-storms-and-cyclones/"+weather[1],topic:null,source:"knowledge"};
     }
+    var matterTopics = [
+      [/\b(?:particulate nature|particle arrangement|states of matter)\b/, "activities/#arrangement", "Typical solid particles vibrate near fixed sites, liquid particles can pass one another, and gas particles spread through the available space."],
+      [/\b(?:diffusion|liquid diffusion|gas diffusion)\b/, "activities/#liquid-diffusion", "Random particle motion tends to spread a tracer from higher concentration toward lower concentration. Compare controlled model trials."],
+      [/\b(?:gas compression|ideal gas pressure|sealed syringe)\b/, "activities/#compression", "Reducing a sealed gas volume brings the same particles closer. At fixed temperature, the ideal model pressure increases."],
+      [/\b(?:state changes?|melting curve|cooling curve|solid liquid gas)\b/, "activities/#transform", "Changes of state alter arrangement and motion. The same substance remains through a physical change of state."]
+    ];
+    var matter = matterTopics.find(function (entry) { return entry[0].test(query); });
+    if (matter && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
+      return {text:matter[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/particulate-nature-of-matter/"+matter[1],topic:null,source:"knowledge"};
+    }
     if (!/(?:textbook|ncert|chapters?|curriculum|study material|notes|solutions?|quiz|question bank|practice paper|chapter test|revision|laborator|mind map|area tycoon|ganita prakash|curiosity|syllabus)/i.test(query)) return null;
     var normalize = function (value) {
       return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();

@@ -1,0 +1,136 @@
+{
+  "registry": {
+    "M01": {
+      "title": "Matter and evidence for particles",
+      "pages": "98–101, 113–114",
+      "objectives": {
+        "matter": "Matter has mass and occupies space.",
+        "mass": "A gas adds mass to an object that contains it. A fair comparison controls the container and measurement conditions.",
+        "chalk": "Grinding chalk into powder changes its size and shape without creating a different material.",
+        "scale": "Visible grains contain a great many much smaller constituent particles.",
+        "evidence": "Evidence can support the particle model even when individual particles are too small to see."
+      }
+    },
+    "M02": {
+      "title": "Solid, liquid and gas properties",
+      "pages": "101–106, 112–114",
+      "objectives": {
+        "solid": "A solid usually keeps its shape and volume because closely packed particles vibrate about positions.",
+        "liquid": "A liquid usually keeps approximately the same volume while taking the shape of its container.",
+        "slide": "Liquid particles stay relatively close but can move past one another.",
+        "gas": "A gas spreads through the available space and takes the container’s shape and volume.",
+        "grains": "Each grain of rice stays solid even if a pile pours or conforms to a jar.",
+        "vibrate": "Solid particles can vibrate even if the solid has no bulk motion.",
+        "attract": "The chapter’s simple comparison ranks effective particle attraction strongest in solids and weakest in gases for similar conditions."
+      }
+    },
+    "M03": {
+      "title": "Particle spacing, dissolution and compression",
+      "pages": "106–109, 114",
+      "objectives": {
+        "spacing": "Solids and liquids pack particles relatively closely. Gases typically have much larger average separations.",
+        "syringe": "Air in a sealed syringe model can occupy a smaller volume because neighbouring particles come closer.",
+        "compress": "Solids and liquids are much less compressible than gases under ordinary conditions.",
+        "dissolve": "When sugar dissolves, its molecules separate from the solid crystal and are distributed throughout water.",
+        "salt": "Dissolved salt remains in seawater as dispersed ions, although individual ions are invisible to the eye.",
+        "volume": "The dissolved mixture need not have the sum of the two separate apparent volumes."
+      }
+    },
+    "M04": {
+      "title": "Movement, diffusion and heating",
+      "pages": "109–112, 114",
+      "objectives": {
+        "motion": "Particles of matter are in motion. Their type of motion differs by state.",
+        "liquiddiff": "Diffusion is the spreading and mixing of particles due to their motion, tending from greater concentration to smaller concentration.",
+        "gasdiff": "Gas particles mix across connected spaces as they move.",
+        "temp": "Higher temperature generally corresponds to greater average kinetic energy and faster particle motion.",
+        "warmdiff": "Under comparable conditions, diffusion in the liquid example is generally faster in warm water than cold water."
+      }
+    },
+    "M05": {
+      "title": "Changes of state and investigation",
+      "pages": "102–105, 112–115",
+      "objectives": {
+        "melt": "Melting is a physical change from solid to liquid. Added energy helps particles move beyond fixed positions.",
+        "boil": "During boiling, vaporisation occurs throughout a liquid. Gas particles spread further apart.",
+        "evaporate": "Evaporation is surface escape and can occur below boiling.",
+        "condense": "When water vapour condenses, the resulting water is liquid.",
+        "identity": "Changing physical state changes arrangement and motion while retaining water’s chemical identity.",
+        "fair": "A fair class experiment changes one intended factor and keeps other conditions comparable."
+      }
+    }
+  },
+  "summary": [
+    [
+      "M01 · Matter and evidence for particles",
+      37,
+      5,
+      5,
+      "Matter, Mass of air, Chalk, Scale, Evidence",
+      "98–101, 113–114"
+    ],
+    [
+      "M02 · Solid, liquid and gas properties",
+      28,
+      7,
+      10,
+      "Solid, Liquid, Slide, Gas, Grains, Vibrate, Attract",
+      "101–106, 112–114"
+    ],
+    [
+      "M03 · Particle spacing, dissolution and compression",
+      28,
+      6,
+      9,
+      "Spacing, Gas compression, Compress, Dissolve, Salt, Volume change on dissolving",
+      "106–109, 114"
+    ],
+    [
+      "M04 · Movement, diffusion and heating",
+      26,
+      6,
+      9,
+      "Motion, Liquid diffusion, Gas diffusion, Temp, Temperature and diffusion",
+      "109–112, 114"
+    ],
+    [
+      "M05 · Changes of state and investigation",
+      31,
+      6,
+      7,
+      "Melt, Boil, Evaporate, Condense, Identity, Fair",
+      "102–105, 112–115"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "matter",
+    "mass",
+    "chalk",
+    "scale",
+    "evidence",
+    "solid",
+    "liquid",
+    "slide",
+    "gas",
+    "grains",
+    "vibrate",
+    "attract",
+    "spacing",
+    "syringe",
+    "compress",
+    "dissolve",
+    "salt",
+    "volume",
+    "motion",
+    "liquiddiff",
+    "gasdiff",
+    "temp",
+    "warmdiff",
+    "melt",
+    "boil",
+    "evaporate",
+    "condense",
+    "identity",
+    "fair"
+  ]
+}
