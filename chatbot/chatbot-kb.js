@@ -576,6 +576,17 @@
     if (weather && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
       return {text:weather[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/pressure-winds-storms-and-cyclones/"+weather[1],topic:null,source:"knowledge"};
     }
+    var solutionScienceTopics = [
+      [/\b(?:solutes?|solvents?|miscible|immiscible)\b/, "notes/#definition", "A solution has a uniform composition. A solute is dispersed in a solvent."],
+      [/\b(?:saturat(?:ion|ed)|solubility|dissolution rate|dissolving speed|dilution)\b/, "activities/#saturation", "Solubility describes the equilibrium amount. Stirring can change the rate of reaching that amount."],
+      [/\b(?:dissolved oxygen|dissolved gases|carbonated water)\b/, "activities/#gas", "At comparable gas pressure, cooler water generally holds more dissolved oxygen at equilibrium."],
+      [/\b(?:density|meniscus|displacement|floating egg|saltwater egg)\b/, "activities/#density", "Density is mass divided by volume. Compare the average density of the object with that of the liquid."],
+      [/\b(?:crystallisation|crystallization|crystals from solution)\b/, "activities/#crystals", "Cooling or removing solvent can reduce capacity, leaving some solute as crystals."]
+    ];
+    var solutionScience = solutionScienceTopics.find(function (entry) { return entry[0].test(query); });
+    if (solutionScience && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
+      return {text:solutionScience[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/the-amazing-world-of-solutes-solvents-and-solutions/"+solutionScience[1],topic:null,source:"knowledge"};
+    }
     var chemistryTopics = [
       [/\b(?:classification of matter|pure substances?|elements? compounds? (?:and )?mixtures?|homogeneous|heterogeneous|alloys?|air composition)\b/, "notes/#mixtures", "A pure substance has a definite identity. Mixtures have variable composition and may be uniform or non-uniform."],
       [/\b(?:periodic table|chemical symbols?|atomic number|metals? and non.metals?)\b/, "activities/#periodic", "Use names, symbols and proton count to distinguish elements in the interactive periodic table."],

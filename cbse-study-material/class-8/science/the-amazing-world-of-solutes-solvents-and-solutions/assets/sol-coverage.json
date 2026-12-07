@@ -1,0 +1,136 @@
+{
+  "registry": {
+    "S01": {
+      "title": "Solutes, solvents and solutions",
+      "pages": "135–136",
+      "objectives": {
+        "solution": "A solution is a uniform mixture of two or more substances.",
+        "solute": "The substance dissolved in the liquid is the solute in the solid-in-liquid example.",
+        "solvent": "A solvent is the medium in which a solute dissolves.",
+        "combine": "A homogeneous liquid mixture can be described using the larger and smaller components when they play the solvent and solute roles.",
+        "insoluble": "Sand remains as a separate phase in water under classroom conditions.",
+        "miscible": "Miscible liquids form one liquid phase when mixed under the specified conditions."
+      }
+    },
+    "S02": {
+      "title": "Concentration, saturation and solubility",
+      "pages": "136–139",
+      "objectives": {
+        "concentration": "Concentration compares dissolved solute amounts on the same stated basis.",
+        "dilute": "Adding solvent without losing solute decreases the amount of dissolved solute per unit of solvent.",
+        "saturated": "A saturated solution holds the maximum dissolved amount for the conditions.",
+        "unsaturated": "An unsaturated solution can dissolve more of the same solute at that temperature.",
+        "limit": "Solubility is a maximum for a stated solute, solvent amount and temperature.",
+        "temperature": "Warming often increases the solubility of many solids, but the result depends on the pair.",
+        "rate": "Stirring generally changes how fast a soluble solid dissolves, while equilibrium capacity is a separate quantity."
+      }
+    },
+    "S03": {
+      "title": "Gases and aquatic conditions",
+      "pages": "139–140",
+      "objectives": {
+        "gas": "The solubility of gases in water generally falls as temperature increases at fixed gas pressure and composition.",
+        "fish": "Aquatic organisms such as fish use oxygen dissolved in water.",
+        "fizz": "Dissolved carbon dioxide can leave a drink when the pressure above it drops."
+      }
+    },
+    "S04": {
+      "title": "Mass, volume and density measurements",
+      "pages": "140–147",
+      "objectives": {
+        "floating": "For a fully immersed ordinary object, an average density lower than the liquid favours floating.",
+        "density": "Density is mass divided by volume.",
+        "mass": "Mass measures the amount of matter in an object and is reported in grams or kilograms.",
+        "tare": "Taring a balance with the empty holder removes the holder’s contribution from the display.",
+        "volume": "Volume is the space occupied; one millilitre equals one cubic centimetre.",
+        "scale": "Find the smallest cylinder division by dividing the difference between marked values by the number of intervals.",
+        "meniscus": "Read ordinary clear water at the bottom of its concave meniscus with your eye level at the surface.",
+        "cuboid": "A cuboid’s volume equals length times width times height.",
+        "displacement": "An immersed solid displaces a liquid volume equal to its immersed volume, if it does not dissolve or absorb appreciably."
+      }
+    },
+    "S05": {
+      "title": "Density changes and applications",
+      "pages": "147–151",
+      "objectives": {
+        "thermal": "When an object expands without changing mass, its density decreases.",
+        "pressure": "Compressing a fixed mass of gas into a smaller volume increases its density.",
+        "ice": "Ice floats because its open structure makes it less dense than liquid water.",
+        "saltfloat": "Dissolved salt can raise water density enough that an egg may float, depending on the egg and solution."
+      }
+    }
+  },
+  "summary": [
+    [
+      "S01 · Solutes, solvents and solutions",
+      41,
+      6,
+      6,
+      "Solution, Solute, Solvent, Two-liquid solutions, Insoluble, Miscible",
+      "135–136"
+    ],
+    [
+      "S02 · Concentration, saturation and solubility",
+      28,
+      7,
+      10,
+      "Concentration, Dilute, Saturated, Unsaturated, Solubility limit, Temperature, Dissolving rate",
+      "136–139"
+    ],
+    [
+      "S03 · Gases and aquatic conditions",
+      9,
+      3,
+      3,
+      "Gas solubility, Fish, Fizz",
+      "139–140"
+    ],
+    [
+      "S04 · Mass, volume and density measurements",
+      52,
+      10,
+      16,
+      "Floating, Density, Mass, Tare, Volume, Scale, Meniscus, Cuboid, Displacement",
+      "140–147"
+    ],
+    [
+      "S05 · Density changes and applications",
+      20,
+      4,
+      5,
+      "Thermal, Pressure, Ice, Egg in salt water",
+      "147–151"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "solution",
+    "solute",
+    "solvent",
+    "combine",
+    "insoluble",
+    "miscible",
+    "concentration",
+    "dilute",
+    "saturated",
+    "unsaturated",
+    "limit",
+    "temperature",
+    "rate",
+    "gas",
+    "fish",
+    "fizz",
+    "floating",
+    "density",
+    "mass",
+    "tare",
+    "volume",
+    "scale",
+    "meniscus",
+    "cuboid",
+    "displacement",
+    "thermal",
+    "pressure",
+    "ice",
+    "saltfloat"
+  ]
+}
