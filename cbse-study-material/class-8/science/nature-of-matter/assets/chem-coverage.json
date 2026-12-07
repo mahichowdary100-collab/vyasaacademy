@@ -1,0 +1,136 @@
+{
+  "registry": {
+    "C01": {
+      "title": "Mixtures and air",
+      "pages": "117–120",
+      "objectives": {
+        "components": "During physical mixing, the components retain their chemical identities.",
+        "uniform": "A uniform mixture has the same composition in representative portions on the stated scale.",
+        "nonuniform": "A non-uniform mixture has regions of different composition.",
+        "air": "Dry clean air is a uniform mixture, mostly nitrogen and oxygen.",
+        "co2": "A milky limewater test in the textbook record supports the presence of carbon dioxide.",
+        "dust": "Airborne dust varies with location and is distinct from the usual gas components of clean air.",
+        "types": "Mixture types can describe the physical states of their original components."
+      }
+    },
+    "C02": {
+      "title": "Purity, elements and atoms",
+      "pages": "120–123",
+      "objectives": {
+        "purity": "A pure substance has a definite identity and cannot be separated into other substances by physical processes.",
+        "element": "An element contains one kind of atom and cannot be chemically decomposed into simpler substances.",
+        "atoms": "Atoms of a given element share the same atomic identity.",
+        "same": "A molecule of an element can contain several bonded atoms of the same kind.",
+        "metals": "Iron and aluminium are metals, while oxygen and sulfur are non-metals.",
+        "metalloid": "Silicon and boron illustrate elements with partly intermediate properties."
+      }
+    },
+    "C03": {
+      "title": "Compounds and composition",
+      "pages": "121–125",
+      "objectives": {
+        "state": "Melting and vaporisation retain the chemical identity of pure water.",
+        "water": "Water is a compound with hydrogen and oxygen in a fixed 2:1 atom ratio.",
+        "decompose": "Chemical decomposition can reveal the constituents of a compound, whereas physical changes preserve its identity.",
+        "properties": "A compound can have properties very different from those of the elements that form it.",
+        "salt": "Sodium chloride has sodium and chloride in a fixed 1:1 ratio.",
+        "sugar": "The textbook sugar record supports the presence of carbon, hydrogen and oxygen in sugar."
+      }
+    },
+    "C04": {
+      "title": "Physical mixing, chemical change and separation",
+      "pages": "120, 125–128",
+      "objectives": {
+        "ironmix": "Iron filings and sulfur powder retain their identities when physically mixed.",
+        "fes": "Iron and sulfur chemically combine to form iron sulfide, with different properties.",
+        "magnets": "The magnetic response of iron filings is evidence about free iron, not a general test for all iron compounds.",
+        "recovery": "A suitable physical method exploits a property difference between mixture components.",
+        "gasrecord": "The textbook records hydrogen from the iron-containing mixture and a different gas from the iron sulfide sample."
+      }
+    },
+    "C05": {
+      "title": "Applications, minerals and evidence",
+      "pages": "128–133",
+      "objectives": {
+        "alloy": "An alloy is a metallic mixture whose formulation can vary.",
+        "uses": "The composition of a material helps explain its use.",
+        "minerals": "Most minerals are compounds, while some occur naturally as elements.",
+        "rock": "Most rocks contain more than one mineral, while an individual mineral is described by its characteristic composition.",
+        "matter": "Air and solids are matter, while light is energy and sound is a disturbance."
+      }
+    }
+  },
+  "summary": [
+    [
+      "C01 · Mixtures and air",
+      45,
+      7,
+      9,
+      "Components, Uniform, Non-uniform mixtures, Air, Carbon dioxide evidence, Dust, Types",
+      "117–120"
+    ],
+    [
+      "C02 · Purity, elements and atoms",
+      20,
+      6,
+      7,
+      "Purity, Element, Atoms, Elemental molecules, Metals, Metalloid",
+      "120–123"
+    ],
+    [
+      "C03 · Compounds and composition",
+      32,
+      7,
+      10,
+      "Water and changes of state, Water, Decompose, Properties, Salt, Sugar",
+      "121–125"
+    ],
+    [
+      "C04 · Physical mixing, chemical change and separation",
+      26,
+      5,
+      8,
+      "Iron and sulfur mixture, Iron sulfide, Magnets, Recovery, Virtual gas identification",
+      "120, 125–128"
+    ],
+    [
+      "C05 · Applications, minerals and evidence",
+      27,
+      5,
+      6,
+      "Alloy, Uses, Minerals, Rock, Matter",
+      "128–133"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "components",
+    "uniform",
+    "nonuniform",
+    "air",
+    "co2",
+    "dust",
+    "types",
+    "purity",
+    "element",
+    "atoms",
+    "same",
+    "metals",
+    "metalloid",
+    "state",
+    "water",
+    "decompose",
+    "properties",
+    "salt",
+    "sugar",
+    "ironmix",
+    "fes",
+    "magnets",
+    "recovery",
+    "gasrecord",
+    "alloy",
+    "uses",
+    "minerals",
+    "rock",
+    "matter"
+  ]
+}

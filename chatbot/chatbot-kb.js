@@ -576,6 +576,17 @@
     if (weather && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
       return {text:weather[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/pressure-winds-storms-and-cyclones/"+weather[1],topic:null,source:"knowledge"};
     }
+    var chemistryTopics = [
+      [/\b(?:classification of matter|pure substances?|elements? compounds? (?:and )?mixtures?|homogeneous|heterogeneous|alloys?|air composition)\b/, "notes/#mixtures", "A pure substance has a definite identity. Mixtures have variable composition and may be uniform or non-uniform."],
+      [/\b(?:periodic table|chemical symbols?|atomic number|metals? and non.metals?)\b/, "activities/#periodic", "Use names, symbols and proton count to distinguish elements in the interactive periodic table."],
+      [/\b(?:atom counting|chemical formulae?|chemical formulas?|molecules?|fixed composition)\b/, "activities/#formula", "Subscripts count atoms or formula units. A coefficient multiplies the entire formula."],
+      [/\b(?:chemical combination|iron sulfide|iron and sulfur)\b/, "activities/#combination", "Iron and sulfur retain their identities when physically mixed. Iron sulfide has a fixed composition and different properties."],
+      [/\b(?:magnetic separation|filtration|evaporation|distillation|sedimentation)\b/, "activities/#separation", "Choose a separation method that exploits a property difference, then account for where the components go."]
+    ];
+    var chemistry = chemistryTopics.find(function (entry) { return entry[0].test(query); });
+    if (chemistry && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
+      return {text:chemistry[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/nature-of-matter/"+chemistry[1],topic:null,source:"knowledge"};
+    }
     var matterTopics = [
       [/\b(?:particulate nature|particle arrangement|states of matter)\b/, "activities/#arrangement", "Typical solid particles vibrate near fixed sites, liquid particles can pass one another, and gas particles spread through the available space."],
       [/\b(?:diffusion|liquid diffusion|gas diffusion)\b/, "activities/#liquid-diffusion", "Random particle motion tends to spread a tracer from higher concentration toward lower concentration. Compare controlled model trials."],
