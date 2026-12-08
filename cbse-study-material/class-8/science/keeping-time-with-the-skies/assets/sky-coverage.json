@@ -1,0 +1,122 @@
+{
+  "registry": {
+    "A01": {
+      "title": "Observed lunar changes",
+      "pages": "171–177",
+      "objectives": {
+        "moonlight": "The Moon is seen mainly by reflected sunlight.",
+        "waxing": "The visible sunlit fraction grows during waxing.",
+        "waning": "The visible sunlit fraction shrinks during waning.",
+        "new": "Near New Moon, the visible near side receives very little direct sunlight.",
+        "full": "Near Full Moon, the Moon is approximately opposite the Sun in the sky.",
+        "quarter": "A first-quarter Moon is roughly 90° east of the Sun and is prominent around sunset.",
+        "daymoon": "The Moon can be above the local horizon during daylight.",
+        "delay": "Moonrise is often later on successive days, averaging about 50 minutes, but the interval varies.",
+        "shade": "Ordinary lunar phases follow the viewing and lighting geometry. Earth's shadow is involved in lunar eclipses.",
+        "orientation": "The illuminated limb points broadly towards the Sun. Orientation can vary with location and how the image is rotated."
+      }
+    },
+    "A02": {
+      "title": "Astronomical time and observations",
+      "pages": "177–181",
+      "objectives": {
+        "day": "A solar day tracks successive solar noons. Earth’s rotation is chiefly responsible.",
+        "shadow": "A taller Sun altitude gives a shorter shadow for the same vertical object.",
+        "mean": "The mean solar day averages 24 hours. Apparent solar and civil time need not agree.",
+        "month": "The phase cycle, or synodic month, is about 29.5 days.",
+        "year": "A year is related to Earth’s orbit around the Sun.",
+        "season": "The repeating seasons are mainly due to Earth’s axial tilt as it orbits the Sun."
+      }
+    },
+    "A03": {
+      "title": "Calendars, leap years and traditions",
+      "pages": "179–184, 187–189",
+      "objectives": {
+        "lunar": "Twelve synodic months total about 354 days, shorter than a solar year.",
+        "solar": "A seasonal solar calendar keeps calendar dates near the same seasons over time.",
+        "lunisolar": "A lunisolar calendar combines lunar months with periodic alignment to the solar year.",
+        "leap": "Gregorian years divisible by four are leap years except centuries not divisible by 400.",
+        "drift": "A fixed 365-day calendar loses about one seasonal day in four years without leap correction.",
+        "saka": "The official National Calendar is a solar calendar. Chaitra starts on 22 March in an ordinary Gregorian year and 21 March in a leap year.",
+        "festival": "Festival dating follows the rules of the community’s calendar. Lunar dates shift against Gregorian dates.",
+        "intercalary": "When the synodic month becomes longer while the solar year stays fixed, twelve lunar months fall less short of that year.",
+        "birthday": "The Gregorian birthday repeats on a calendar date but the Moon phase need not repeat."
+      }
+    },
+    "A04": {
+      "title": "Satellites and inquiry",
+      "pages": "185–189",
+      "objectives": {
+        "artificial": "An artificial satellite is a human-made object placed into orbit. The Moon is a natural satellite.",
+        "purpose": "Satellites support communication, navigation, weather monitoring, disaster observation and astronomy.",
+        "spotting": "Some satellites are visible in twilight when an orbiting object reflects sunlight towards an observer in darkness.",
+        "debris": "Retired spacecraft and fragments can endanger working satellites through collisions."
+      }
+    }
+  },
+  "summary": [
+    [
+      "A01 · Observed lunar changes",
+      60,
+      10,
+      12,
+      "Reflected sunlight, Waxing, Waning, New, Full, Quarter, Daytime Moon, Delay, Phases versus eclipses, Orientation",
+      "171–177"
+    ],
+    [
+      "A02 · Astronomical time and observations",
+      23,
+      6,
+      9,
+      "Day, Shadow, Mean solar day, Month, Year, Season",
+      "177–181"
+    ],
+    [
+      "A03 · Calendars, leap years and traditions",
+      47,
+      10,
+      14,
+      "Lunar, Solar, Lunisolar, Leap, Drift, Indian National Calendar, Festival, Intercalary, Birthday",
+      "179–184, 187–189"
+    ],
+    [
+      "A04 · Satellites and inquiry",
+      20,
+      4,
+      5,
+      "Artificial, Purpose, Spotting, Debris",
+      "185–189"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "moonlight",
+    "waxing",
+    "waning",
+    "new",
+    "full",
+    "quarter",
+    "daymoon",
+    "delay",
+    "shade",
+    "orientation",
+    "day",
+    "shadow",
+    "mean",
+    "month",
+    "year",
+    "season",
+    "lunar",
+    "solar",
+    "lunisolar",
+    "leap",
+    "drift",
+    "saka",
+    "festival",
+    "intercalary",
+    "birthday",
+    "artificial",
+    "purpose",
+    "spotting",
+    "debris"
+  ]
+}

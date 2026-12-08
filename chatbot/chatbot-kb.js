@@ -576,6 +576,17 @@
     if (weather && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
       return {text:weather[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/pressure-winds-storms-and-cyclones/"+weather[1],topic:null,source:"knowledge"};
     }
+    var celestialTimeTopics = [
+      [/\b(?:moon phases?|waxing|waning|lunar phases?)\b/, "activities/#phase", "The lit fraction changes as the Moon moves around Earth. Ordinary phases come from viewing and lighting geometry."],
+      [/\b(?:solar days?|sidereal days?|solar noon|sundial|gnomon)\b/, "activities/#sun-path", "Local solar noon is when the Sun reaches its greatest height for the day. A vertical post then gives its shortest shadow."],
+      [/\b(?:lunisolar|luni.solar|saka calendar|indian national calendar|tithi|leap years?)\b/, "activities/#calendar-india", "Civil calendars use explicit correction rules. Model tithi is a separate calculation using twelve-degree sectors."],
+      [/\b(?:star map|planetarium|north celestial pole|polaris)\b/, "activities/#planetarium", "Observer latitude and star time determine which catalogue stars are above the geometric horizon."],
+      [/\b(?:artificial satellites?|cartosat|astrosat)\b/, "notes/#satellites", "Satellites support communication, navigation, weather observations, mapping and astronomy."]
+    ];
+    var celestialTime = celestialTimeTopics.find(function (entry) { return entry[0].test(query); });
+    if (celestialTime && !/\b(?:quiz|question bank|chapter test|practice paper|solutions?|mind map)\b/.test(query)) {
+      return {text:celestialTime[2]+" https://www.vyasaacademy.in/cbse-study-material/class-8/science/keeping-time-with-the-skies/"+celestialTime[1],topic:null,source:"knowledge"};
+    }
     var opticsScienceTopics = [
       [/\b(?:reflection|angle of incidence|angle of reflection)\b/, "activities/#reflection", "Measure incidence and reflection from the normal. The angles are equal."],
       [/\b(?:concave mirror|convex mirror|spherical mirrors?)\b/, "activities/#spherical", "A concave mirror can converge parallel light. A convex mirror spreads reflected rays and gives a wider field."],
