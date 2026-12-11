@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 2 resource routes, without interfering with other class queries.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\b(?:chapter\s*2\b|arithmetic expressions|expression quest)\b/.test(q)) ||
+          /\b(?:arithmetic expressions|expression quest)\b/.test(q))) {
+        var arithmeticBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-02/";
+        var arithmeticRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam|test/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/lab|activities|interactive/, "activities/"], [/game|quest/, "game/"], [/notes/, "notes/"]
+        ];
+        var match = arithmeticRoutes.find(function (entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 2 — Arithmetic Expressions. Explore the "+(match ? match[1].replace(/[-\/]/g," ").trim() : "chapter resources")+" here: "+arithmeticBase+(match ? match[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 1 resource routes, without interfering with other class queries.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\b(?:chapter\s*1\b|large numbers|number tycoon|place value)\b/.test(q)) ||
           /\b(?:large numbers around us|number tycoon)\b/.test(q))) {

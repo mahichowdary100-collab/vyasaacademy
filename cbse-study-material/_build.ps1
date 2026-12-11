@@ -407,7 +407,7 @@ foreach ($c in $data.classes) {
     foreach ($ch in $chapters) {
       Add-TreeLine 3 $ch.label
       $chapterResources = @($resourceList)
-      if ($c.number -eq 9 -and $s.slug -eq 'mathematics' -and $ch.slug -eq 'chapter-01') {
+      if ($c.number -eq 9 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02')) {
         $chapterResources += [pscustomobject]@{ slug = 'solutions'; label = 'Chapter 1 Solutions'; icon = 'fa-square-root-variable'; blurb = 'Original step-by-step solutions for the chapter exercises.' }
       }
       if ($c.number -eq 9 -and $s.slug -eq 'mathematics' -and $ch.slug -eq 'chapter-02') {
@@ -451,8 +451,8 @@ foreach ($c in $data.classes) {
       $hasScienceLabsAndGame = $c.academicYear -and $s.slug -eq 'science' -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'activities') -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'game')
-      # Class 7 Chapter 1 authored resources
-      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -eq 'chapter-01' -and $hasChapterOverride) {
+      # Class 7 Chapters 1–2 authored resources
+      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02') -and $hasChapterOverride) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -ne 'lab' })
       } elseif ($hasScienceLabsAndGame) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -notin @('activities','lab') })
@@ -555,10 +555,10 @@ foreach ($c in $data.classes) {
         Set-ContentUtf8 -Path (Join-Path $resDir 'index.html') -Value $resPage
       }
 
-      # Preserve the nested authored assessments and coverage for Class 7 Chapter 1.
-      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -eq 'chapter-01') {
+      # Preserve the nested authored assessments and coverage for Class 7 Chapters 1–2.
+      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02')) {
         foreach ($extra in @('quiz/variant-b','quiz/variant-c','test/variant-b','test/variant-c','coverage')) {
-          $extraSource = Join-Path $smDir "content/class-7/mathematics/chapter-01/$extra/index.html"
+          $extraSource = Join-Path $smDir "content/class-7/mathematics/$($ch.slug)/$extra/index.html"
           if (Test-Path -LiteralPath $extraSource) {
             $extraDir = Join-Path $chDir $extra
             New-Item -ItemType Directory -Path $extraDir -Force | Out-Null

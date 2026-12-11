@@ -1,0 +1,198 @@
+{
+  "registry": {
+    "A01": {
+      "title": "Simple expressions and comparisons",
+      "pages": "24–26",
+      "objectives": {
+        "addition": "Addition",
+        "subtraction": "Subtraction",
+        "product": "Product",
+        "quotient": "Quotient",
+        "compare": "Compare",
+        "missing": "Missing"
+      }
+    },
+    "A02": {
+      "title": "Context and mathematical representations",
+      "pages": "27, 32–35, 42–43",
+      "objectives": {
+        "shopping": "Shopping",
+        "groups": "Groups",
+        "change": "Change",
+        "packing": "Packing"
+      }
+    },
+    "A03": {
+      "title": "Terms and signs",
+      "pages": "28–31, 34",
+      "objectives": {
+        "terms": "Terms",
+        "negative": "Negative",
+        "termchange": "Change one term",
+        "swap": "Swap"
+      }
+    },
+    "A04": {
+      "title": "Operation priority",
+      "pages": "27–31, 34",
+      "objectives": {
+        "priority": "Priority",
+        "divmultiply": "Division and multiplication left to right",
+        "subadd": "Subtraction and addition left to right",
+        "mixed": "Mixed"
+      }
+    },
+    "A05": {
+      "title": "Grouping and brackets",
+      "pages": "27, 35–38",
+      "objectives": {
+        "grouping": "Grouping",
+        "minusgroup": "Subtract a sum",
+        "minusnegative": "Subtract a difference",
+        "nested": "Nested"
+      }
+    },
+    "A06": {
+      "title": "Properties and equivalence",
+      "pages": "29–31, 39–42",
+      "objectives": {
+        "association": "Association",
+        "commutation": "Commutation",
+        "distribute": "Distribute",
+        "factor": "Factor"
+      }
+    },
+    "A07": {
+      "title": "Mental mathematics and puzzles",
+      "pages": "38, 41–45",
+      "objectives": {
+        "compensate": "Compensate",
+        "nearproduct": "Near-base products",
+        "missingop": "Missing operator",
+        "target": "Target"
+      }
+    }
+  },
+  "summary": [
+    [
+      "A01 · Simple expressions and comparisons",
+      29,
+      6,
+      10,
+      "Addition, Subtraction, Product, Quotient, Compare, Missing",
+      "24–26"
+    ],
+    [
+      "A02 · Context and mathematical representations",
+      21,
+      4,
+      4,
+      "Shopping, Groups, Change, Packing",
+      "27, 32–35, 42–43"
+    ],
+    [
+      "A03 · Terms and signs",
+      16,
+      4,
+      4,
+      "Terms, Negative, Change one term, Swap",
+      "28–31, 34"
+    ],
+    [
+      "A04 · Operation priority",
+      16,
+      4,
+      5,
+      "Priority, Division and multiplication left to right, Subtraction and addition left to right, Mixed",
+      "27–31, 34"
+    ],
+    [
+      "A05 · Grouping and brackets",
+      19,
+      4,
+      5,
+      "Grouping, Subtract a sum, Subtract a difference, Nested",
+      "27, 35–38"
+    ],
+    [
+      "A06 · Properties and equivalence",
+      33,
+      4,
+      4,
+      "Association, Commutation, Distribute, Factor",
+      "29–31, 39–42"
+    ],
+    [
+      "A07 · Mental mathematics and puzzles",
+      16,
+      4,
+      8,
+      "Compensate, Near-base products, Missing operator, Target",
+      "38, 41–45"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "addition",
+    "subtraction",
+    "product",
+    "quotient",
+    "compare",
+    "missing",
+    "shopping",
+    "groups",
+    "change",
+    "packing",
+    "terms",
+    "negative",
+    "termchange",
+    "swap",
+    "priority",
+    "divmultiply",
+    "subadd",
+    "mixed",
+    "grouping",
+    "minusgroup",
+    "minusnegative",
+    "nested",
+    "association",
+    "commutation",
+    "distribute",
+    "factor",
+    "compensate",
+    "nearproduct",
+    "missingop",
+    "target"
+  ],
+  "textbookSections": [
+    {
+      "section": "2.1",
+      "pages": "24–26",
+      "title": "Simple Expressions"
+    },
+    {
+      "section": "2.2",
+      "pages": "26–34",
+      "title": "Complex expressions, terms, swapping and grouping"
+    },
+    {
+      "section": "2.2 continued",
+      "pages": "35–38",
+      "title": "Removing brackets I and Tinker the Terms I"
+    },
+    {
+      "section": "2.2 continued",
+      "pages": "38–42",
+      "title": "Removing brackets II, distributivity and Tinker the Terms II"
+    },
+    {
+      "section": "Final Figure it Out",
+      "pages": "42–44",
+      "title": "Applications, comparisons, equivalence"
+    },
+    {
+      "section": "Expression Engineer",
+      "pages": "45",
+      "title": "Number and operation puzzles"
+    }
+  ]
+}
