@@ -1,4 +1,4 @@
-﻿# =====================================================================
+# =====================================================================
 # VYASA ACADEMY - CBSE STUDY MATERIAL GENERATOR
 # Data-driven static pages for /cbse-study-material/.
 #   Source of truth : cbse-study-material/study-data.json
@@ -451,7 +451,10 @@ foreach ($c in $data.classes) {
       $hasScienceLabsAndGame = $c.academicYear -and $s.slug -eq 'science' -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'activities') -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'game')
-      if ($hasScienceLabsAndGame) {
+      # Class 7 Chapter 1 authored resources
+      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -eq 'chapter-01' -and $hasChapterOverride) {
+        $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -ne 'lab' })
+      } elseif ($hasScienceLabsAndGame) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -notin @('activities','lab') })
         $chapterResources += @(
           [pscustomobject]@{ slug='activities'; label='Virtual Science Laboratories'; icon='fa-flask'; blurb='Explore scientific ideas through virtual investigations.' }
@@ -550,6 +553,19 @@ foreach ($c in $data.classes) {
           Write-Host "Generated /cbse-study-material/class-$($c.number)/$($s.slug)/$($ch.slug)/$($r.slug)/index.html"
         }
         Set-ContentUtf8 -Path (Join-Path $resDir 'index.html') -Value $resPage
+      }
+
+      # Preserve the nested authored assessments and coverage for Class 7 Chapter 1.
+      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -eq 'chapter-01') {
+        foreach ($extra in @('quiz/variant-b','quiz/variant-c','test/variant-b','test/variant-c','coverage')) {
+          $extraSource = Join-Path $smDir "content/class-7/mathematics/chapter-01/$extra/index.html"
+          if (Test-Path -LiteralPath $extraSource) {
+            $extraDir = Join-Path $chDir $extra
+            New-Item -ItemType Directory -Path $extraDir -Force | Out-Null
+            Copy-Item -LiteralPath $extraSource -Destination (Join-Path $extraDir 'index.html') -Force
+            $indexableUrls += "$chUrl$extra/"
+          }
+        }
       }
 
       # Publish an explicitly authored solutions page only when that chapter

@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 1 resource routes, without interfering with other class queries.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\b(?:chapter\s*1\b|large numbers|number tycoon|place value)\b/.test(q)) ||
+          /\b(?:large numbers around us|number tycoon)\b/.test(q))) {
+        var largeBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-01/";
+        var largeRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam|test/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/lab|activities|interactive/, "activities/"], [/game|tycoon/, "game/"], [/notes/, "notes/"]
+        ];
+        var match = largeRoutes.find(function (entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 1 — Large Numbers Around Us. Explore the "+(match ? match[1].replace(/[-\/]/g," ").trim() : "chapter resources")+" here: "+largeBase+(match ? match[1] : ""),topic:null,source:"knowledge"};
+      }
       var curriculumAnswer = class8Answer(q);
       if (curriculumAnswer) return curriculumAnswer;
 

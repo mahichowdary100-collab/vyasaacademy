@@ -1,0 +1,11 @@
+(function(root,factory){const e=factory();if(typeof module==='object')module.exports=e;else root.VyasaLarge=e})(typeof globalThis!=='undefined'?globalThis:this,function(){
+'use strict';
+const parse=s=>{s=String(s).trim();if(!/^(?:0|[1-9]\d{0,17}|[1-9]\d{0,2}(?:,\d{3})+|[1-9]\d?(?:,\d{2})*,\d{3})$/.test(s))throw Error('Enter a non-negative whole number with correct grouping (up to 18 digits).');let t=s.replace(/,/g,'');if(t.length>18)throw Error('Maximum 18 digits.');return BigInt(t)};
+const intl=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+const indian=n=>{let s=String(n);return s.length<=3?s:s.slice(0,-3).replace(/\B(?=(\d{2})+(?!\d))/g,',')+','+s.slice(-3)};
+const round=(n,u)=>{if(u<=0n)throw Error('Unit must be positive.');const lower=n/u*u,upper=lower+u;return {lower,upper,result:n-lower<upper-n?lower:upper}};
+const build=(s,high)=>{if(!/^\d{1,18}$/.test(s))throw Error('Enter digits only.');let a=[...s].sort();if(high)a.reverse();else if(a[0]==='0'){let k=a.findIndex(d=>d!=='0');if(k>=0)[a[0],a[k]]=[a[k],a[0]];}return BigInt(a.join(''))};
+const words=(n,ind)=>{const low=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'],t=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];if(n<20n)return low[Number(n)];if(n<100n)return t[Number(n/10n)]+(n%10n?' '+low[Number(n%10n)]:'');const units=ind?[[1000000000n,'arab'],[10000000n,'crore'],[100000n,'lakh'],[1000n,'thousand'],[100n,'hundred']]:[[1000000000000n,'trillion'],[1000000000n,'billion'],[1000000n,'million'],[1000n,'thousand'],[100n,'hundred']];for(let [u,l] of units)if(n>=u)return words(n/u,ind)+' '+l+(n%u?' '+words(n%u,ind):'');};
+const calculate=(a,b,op)=>{switch(op){case '+':return a+b;case '−':return a-b;case '×':return a*b;case '÷':if(!b)throw Error('Division by zero is undefined.');return {quotient:a/b,remainder:a%b};default:throw Error('Choose an operation.')}};
+return {parse,intl,indian,round,build,words,calculate}
+});

@@ -1,0 +1,266 @@
+{
+  "registry": {
+    "N01": {
+      "title": "Scale and units",
+      "pages": "1–4, 16–19",
+      "objectives": {
+        "lakh": "Lakh",
+        "days": "Days",
+        "seats": "Seats"
+      }
+    },
+    "N02": {
+      "title": "Place value and button patterns",
+      "pages": "5–7",
+      "objectives": {
+        "place": "Place",
+        "expanded": "Expanded",
+        "clicks": "Clicks",
+        "button": "Button"
+      }
+    },
+    "N03": {
+      "title": "Indian number system",
+      "pages": "4–9",
+      "objectives": {
+        "indian": "Indian",
+        "crores": "Crores",
+        "lakhcount": "Lakhs Per Number"
+      }
+    },
+    "N04": {
+      "title": "International numeration",
+      "pages": "8–9",
+      "objectives": {
+        "international": "International",
+        "million": "Million",
+        "billion": "Billion"
+      }
+    },
+    "N05": {
+      "title": "Comparison and number lines",
+      "pages": "9–13",
+      "objectives": {
+        "compare": "Compare",
+        "gap": "Gap",
+        "between": "Between"
+      }
+    },
+    "N06": {
+      "title": "Number formation and puzzles",
+      "pages": "19–23",
+      "objectives": {
+        "greatest": "Greatest",
+        "smallest": "Smallest",
+        "digitstream": "Digit Sequence"
+      }
+    },
+    "N07": {
+      "title": "Rounding and estimates",
+      "pages": "10–13",
+      "objectives": {
+        "round": "Round",
+        "midpoint": "Midpoint",
+        "estimate": "Estimate",
+        "nearest": "Nearest"
+      }
+    },
+    "N08": {
+      "title": "Product patterns and operations",
+      "pages": "13–18",
+      "objectives": {
+        "shortcut": "Shortcut",
+        "productlength": "Product Length",
+        "divide": "Divide",
+        "product": "Product"
+      }
+    },
+    "N09": {
+      "title": "Applications",
+      "pages": "16–21",
+      "objectives": {
+        "budget": "Budget",
+        "population": "Population",
+        "distance": "Distance"
+      }
+    }
+  },
+  "summary": [
+    [
+      "N01 · Scale and units",
+      15,
+      3,
+      6,
+      "Lakh, Days, Seats",
+      "1–4, 16–19"
+    ],
+    [
+      "N02 · Place value and button patterns",
+      18,
+      4,
+      5,
+      "Place, Expanded, Clicks, Button",
+      "5–7"
+    ],
+    [
+      "N03 · Indian number system",
+      12,
+      3,
+      3,
+      "Indian, Crores, Lakhs Per Number",
+      "4–9"
+    ],
+    [
+      "N04 · International numeration",
+      12,
+      3,
+      3,
+      "International, Million, Billion",
+      "8–9"
+    ],
+    [
+      "N05 · Comparison and number lines",
+      13,
+      3,
+      4,
+      "Compare, Gap, Between",
+      "9–13"
+    ],
+    [
+      "N06 · Number formation and puzzles",
+      15,
+      3,
+      4,
+      "Greatest, Smallest, Digit Sequence",
+      "19–23"
+    ],
+    [
+      "N07 · Rounding and estimates",
+      22,
+      4,
+      4,
+      "Round, Midpoint, Estimate, Nearest",
+      "10–13"
+    ],
+    [
+      "N08 · Product patterns and operations",
+      18,
+      4,
+      5,
+      "Shortcut, Product Length, Divide, Product",
+      "13–18"
+    ],
+    [
+      "N09 · Applications",
+      25,
+      3,
+      6,
+      "Budget, Population, Distance",
+      "16–21"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "lakh",
+    "days",
+    "seats",
+    "place",
+    "expanded",
+    "clicks",
+    "button",
+    "indian",
+    "crores",
+    "lakhcount",
+    "international",
+    "million",
+    "billion",
+    "compare",
+    "gap",
+    "between",
+    "greatest",
+    "smallest",
+    "digitstream",
+    "round",
+    "midpoint",
+    "estimate",
+    "nearest",
+    "shortcut",
+    "productlength",
+    "divide",
+    "product",
+    "budget",
+    "population",
+    "distance"
+  ],
+  "textbookSections": [
+    {
+      "section": "1.1",
+      "title": "A Lakh Varieties!",
+      "pages": "1–5",
+      "investigations": [
+        "Scale from days and rice varieties",
+        "Building/waterfall comparison",
+        "Read and write Indian names"
+      ]
+    },
+    {
+      "section": "1.2",
+      "title": "Land of Tens",
+      "pages": "5–8",
+      "investigations": [
+        "Calculator button patterns",
+        "Minimum button presses",
+        "Expanded notation and digit sums"
+      ]
+    },
+    {
+      "section": "1.3",
+      "title": "Of Crores and Crores!",
+      "pages": "8–9",
+      "investigations": [
+        "Indian and International grouping",
+        "Lakhs, crores, arabs, millions and billions",
+        "Comparisons"
+      ]
+    },
+    {
+      "section": "1.4",
+      "title": "Exact and Approximate Values",
+      "pages": "9–13",
+      "investigations": [
+        "Nearest neighbours",
+        "Round up and down",
+        "City population data",
+        "Estimation of sums and differences"
+      ]
+    },
+    {
+      "section": "1.5",
+      "title": "Patterns in Products",
+      "pages": "13–18",
+      "investigations": [
+        "Multiplication shortcuts",
+        "Digit length bounds",
+        "Large-scale multiplication and division facts"
+      ]
+    },
+    {
+      "section": "1.6",
+      "title": "Did You Ever Wonder…?",
+      "pages": "18–22",
+      "investigations": [
+        "Bus and ship capacity",
+        "Moon and Sun distances",
+        "End questions 1–14"
+      ]
+    },
+    {
+      "section": "Activity",
+      "title": "Toothpick Digits",
+      "pages": "23",
+      "investigations": [
+        "Add and rearrange seven-segment sticks",
+        "Optimise number length and value"
+      ]
+    }
+  ]
+}
