@@ -1,0 +1,3 @@
+const test=require('node:test'),assert=require('node:assert/strict'),C=require('./decimal-challenges.js'),D=require('./decimal-engine.js');
+for(const [g,w] of Object.entries(C.worlds))test(g+' all '+w.levels.length+' missions, 30 deterministic seeds',()=>{for(let i=0;i<w.levels.length;i++)for(let seed=1;seed<=30;seed++){const p=C.make(g,i,seed);assert.equal(p.level,i);if(p.kind==='sort')assert.ok(C.check(p,p.answerList));else if(p.kind==='collect')assert.ok(C.check(p,[0,1]));else assert.ok(C.check(p,p.answer));if(p.kind==='choose')assert.equal(p.choices.filter(x=>D.cmp(x,p.answer)===0).length,1);}});
+test('all 49 missions are registered',()=>assert.equal(Object.values(C.worlds).reduce((x,w)=>x+w.levels.length,0),49));

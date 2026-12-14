@@ -407,7 +407,7 @@ foreach ($c in $data.classes) {
     foreach ($ch in $chapters) {
       Add-TreeLine 3 $ch.label
       $chapterResources = @($resourceList)
-      if ($c.number -eq 9 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02')) {
+      if ($c.number -eq 9 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03')) {
         $chapterResources += [pscustomobject]@{ slug = 'solutions'; label = 'Chapter 1 Solutions'; icon = 'fa-square-root-variable'; blurb = 'Original step-by-step solutions for the chapter exercises.' }
       }
       if ($c.number -eq 9 -and $s.slug -eq 'mathematics' -and $ch.slug -eq 'chapter-02') {
@@ -451,8 +451,8 @@ foreach ($c in $data.classes) {
       $hasScienceLabsAndGame = $c.academicYear -and $s.slug -eq 'science' -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'activities') -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'game')
-      # Class 7 Chapters 1–2 authored resources
-      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02') -and $hasChapterOverride) {
+      # Class 7 Chapters 1–3 authored resources
+      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03') -and $hasChapterOverride) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -ne 'lab' })
       } elseif ($hasScienceLabsAndGame) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -notin @('activities','lab') })
@@ -555,8 +555,8 @@ foreach ($c in $data.classes) {
         Set-ContentUtf8 -Path (Join-Path $resDir 'index.html') -Value $resPage
       }
 
-      # Preserve the nested authored assessments and coverage for Class 7 Chapters 1–2.
-      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02')) {
+      # Preserve the nested authored assessments and coverage for Class 7 Chapters 1–3.
+      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03')) {
         foreach ($extra in @('quiz/variant-b','quiz/variant-c','test/variant-b','test/variant-c','coverage')) {
           $extraSource = Join-Path $smDir "content/class-7/mathematics/$($ch.slug)/$extra/index.html"
           if (Test-Path -LiteralPath $extraSource) {

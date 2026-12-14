@@ -1,0 +1,208 @@
+{
+  "registry": {
+    "D01": {
+      "title": "Need for smaller units",
+      "pages": "46–47",
+      "objectives": {
+        "precision": "Precision",
+        "unit": "Unit"
+      }
+    },
+    "D02": {
+      "title": "Tenths",
+      "pages": "48–52",
+      "objectives": {
+        "tenths": "Tenths",
+        "regroup": "Regroup"
+      }
+    },
+    "D03": {
+      "title": "Hundredths",
+      "pages": "52–58",
+      "objectives": {
+        "hundredths": "Hundredths",
+        "half": "Half",
+        "hundredsum": "Hundredths regrouping"
+      }
+    },
+    "D04": {
+      "title": "Decimal place value",
+      "pages": "58–64",
+      "objectives": {
+        "place": "Place",
+        "expanded": "Expanded",
+        "zero": "Trailing and internal zeros",
+        "thousandths": "Thousandths"
+      }
+    },
+    "D05": {
+      "title": "Length conversion",
+      "pages": "64–67",
+      "objectives": {
+        "mmcm": "Millimetres and centimetres",
+        "cmm": "Centimetres and metres",
+        "mkm": "Metres and kilometres"
+      }
+    },
+    "D06": {
+      "title": "Mass conversion",
+      "pages": "67–68",
+      "objectives": {
+        "gkg": "Grams and kilograms",
+        "mgg": "Milligrams and grams"
+      }
+    },
+    "D07": {
+      "title": "Rupee–paise conversion",
+      "pages": "68–69",
+      "objectives": {
+        "paise": "Paise",
+        "rupee": "Rupee"
+      }
+    },
+    "D08": {
+      "title": "Number lines and comparisons",
+      "pages": "69–73",
+      "objectives": {
+        "line": "Line",
+        "compare": "Compare",
+        "order": "Order",
+        "closest": "Closest"
+      }
+    },
+    "D09": {
+      "title": "Addition, subtraction and sequences",
+      "pages": "74–76",
+      "objectives": {
+        "add": "Add",
+        "sub": "Sub",
+        "carry": "Carry",
+        "borrow": "Borrow",
+        "sequence": "Sequence"
+      }
+    },
+    "D10": {
+      "title": "Applications and deceptive notation",
+      "pages": "76–80",
+      "objectives": {
+        "time": "Decimal hours and minutes",
+        "feet": "Decimal feet and inches",
+        "application": "Application"
+      }
+    }
+  },
+  "summary": [
+    [
+      "D01 · Need for smaller units",
+      10,
+      2,
+      4,
+      "Precision, Unit",
+      "46–47"
+    ],
+    [
+      "D02 · Tenths",
+      10,
+      2,
+      4,
+      "Tenths, Regroup",
+      "48–52"
+    ],
+    [
+      "D03 · Hundredths",
+      15,
+      3,
+      3,
+      "Hundredths, Half, Hundredths regrouping",
+      "52–58"
+    ],
+    [
+      "D04 · Decimal place value",
+      20,
+      4,
+      4,
+      "Place, Expanded, Trailing and internal zeros, Thousandths",
+      "58–64"
+    ],
+    [
+      "D05 · Length conversion",
+      15,
+      3,
+      3,
+      "Millimetres and centimetres, Centimetres and metres, Metres and kilometres",
+      "64–67"
+    ],
+    [
+      "D06 · Mass conversion",
+      10,
+      2,
+      3,
+      "Grams and kilograms, Milligrams and grams",
+      "67–68"
+    ],
+    [
+      "D07 · Rupee–paise conversion",
+      10,
+      2,
+      2,
+      "Paise, Rupee",
+      "68–69"
+    ],
+    [
+      "D08 · Number lines and comparisons",
+      20,
+      4,
+      5,
+      "Line, Compare, Order, Closest",
+      "69–73"
+    ],
+    [
+      "D09 · Addition, subtraction and sequences",
+      25,
+      5,
+      6,
+      "Add, Sub, Carry, Borrow, Sequence",
+      "74–76"
+    ],
+    [
+      "D10 · Applications and deceptive notation",
+      15,
+      3,
+      6,
+      "Decimal hours and minutes, Decimal feet and inches, Application",
+      "76–80"
+    ]
+  ],
+  "assessmentSubtopics": [
+    "precision",
+    "unit",
+    "tenths",
+    "regroup",
+    "hundredths",
+    "half",
+    "hundredsum",
+    "place",
+    "expanded",
+    "zero",
+    "thousandths",
+    "mmcm",
+    "cmm",
+    "mkm",
+    "gkg",
+    "mgg",
+    "paise",
+    "rupee",
+    "line",
+    "compare",
+    "order",
+    "closest",
+    "add",
+    "sub",
+    "carry",
+    "borrow",
+    "sequence",
+    "time",
+    "feet",
+    "application"
+  ]
+}

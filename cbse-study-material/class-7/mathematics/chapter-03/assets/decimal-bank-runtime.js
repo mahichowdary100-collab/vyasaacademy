@@ -1,0 +1,1 @@
+(()=>{'use strict';const cfg=window.VyasaChapterQuestionBank,D=window.VyasaDecimal;if(!cfg||!D)return;cfg.compareBlank=(input,coefficient)=>D.cmp(input,D.decimal(BigInt(coefficient),3))===0;})();
