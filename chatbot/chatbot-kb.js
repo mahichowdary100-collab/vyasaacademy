@@ -1,4 +1,4 @@
-﻿/* ============================================================
+/* ============================================================
    Vyasa Guru - Knowledge Base
    ------------------------------------------------------------
    Single source of truth for the chatbot's deterministic
@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 4 resource routes, without interfering with other class queries.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\b(?:chapter\s*4\b|expressions using letter[- ]numbers|algebra factory|algebra city|robot engineering|algebra escape|algebra galaxy|algebra bot|algebra\b)\b/.test(q)) ||
+          /\b(?:expressions using letter[- ]numbers|algebra factory|algebra city|robot engineering laboratory|algebra escape room|algebra galaxy|algebra bot)\b/.test(q))) {
+        var letterBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-04/";
+        var letterRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam|test/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/lab|activities|interactive/, "activities/"], [/game|gaming|factory|robot|escape|galaxy|bot/, "game/"], [/notes/, "notes/"]
+        ];
+        var match = letterRoutes.find(function (entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 4 — Expressions Using Letter-Numbers. Explore the "+(match ? match[1].replace(/[-\/]/g," ").trim() : "chapter resources")+" here: "+letterBase+(match ? match[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 3 resource routes, without interfering with other class queries.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\b(?:chapter\s*3\b|a peek beyond the point|decimal gaming universe|decimal grand prix)\b/.test(q)) ||
           /\b(?:a peek beyond the point|decimal gaming universe|decimal grand prix)\b/.test(q))) {

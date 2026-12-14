@@ -1,0 +1,58 @@
+{
+  "edition": "NCERT Ganita Prakash Grade 7, Part I, Reprint 2026–27",
+  "chapter": 4,
+  "officialPdf": "https://ncert.nic.in/textbook/pdf/gegp104.pdf",
+  "sections": [
+    {
+      "section": "4.1 The Notion of Letter-Numbers",
+      "pages": "81–85",
+      "objectives": [
+        "Define a letter-number",
+        "Build a formula",
+        "Work backwards",
+        "Calendar positions"
+      ]
+    },
+    {
+      "section": "4.2 Revisiting Arithmetic Expressions",
+      "pages": "85–86",
+      "objectives": [
+        "Keep signs with terms",
+        "Swap and group sums",
+        "Subtract a bracket"
+      ]
+    },
+    {
+      "section": "4.3 Omission of the Multiplication Symbol in Algebraic Expressions",
+      "pages": "86–87",
+      "objectives": [
+        "Read 5m as a product",
+        "Substitute negative numbers",
+        "Keep unlike operations distinct"
+      ]
+    },
+    {
+      "section": "4.4 Simplification of Algebraic Expressions",
+      "pages": "87–95",
+      "objectives": [
+        "Group like terms",
+        "Apply the distributive property",
+        "Subtract expressions",
+        "Establish equivalence",
+        "Find a counterexample",
+        "Model a perimeter"
+      ]
+    },
+    {
+      "section": "4.5 Pick Patterns and Reveal Relationships",
+      "pages": "95–105",
+      "objectives": [
+        "Describe a number machine",
+        "Locate an item in a repeating cycle",
+        "Explain a calendar relationship",
+        "Count shared matchstick edges",
+        "Generalise a four-column grid"
+      ]
+    }
+  ]
+}
