@@ -696,6 +696,20 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 7 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          /\b(?:chapter\s*7\b|triangle|triangles|altitudes?|three intersecting lines)\b/.test(q)) ||
+          /\b(?:triangle bridge builder|geometry architect tycoon|triangle escape|mountain surveyor expedition|geometry engineering simulator|triangle bot)\b/.test(q))) {
+        var class7TriangleBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-07/";
+        var class7TriangleRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/game|bridge builder|architect tycoon|triangle escape|surveyor expedition|engineering simulator|triangle bot/, "game/"],
+          [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var triMatch = class7TriangleRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 7 — A Tale of Three Intersecting Lines. Explore "+(triMatch ? triMatch[1].replace(/[-\\/]/g," ").trim() : "the chapter resources")+" here: "+class7TriangleBase+(triMatch ? triMatch[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 6 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           /\b(?:chapter\s*6\b|number play|magic squares?|cryptarithms?|parity|virahanka)\b/.test(q)) ||
