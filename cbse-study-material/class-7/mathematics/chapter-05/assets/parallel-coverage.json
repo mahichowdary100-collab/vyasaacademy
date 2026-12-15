@@ -1,0 +1,92 @@
+{
+  "edition": "2026–27",
+  "printedPages": [
+    106,
+    126
+  ],
+  "officialPDF": "https://ncert.nic.in/textbook/pdf/gegp105.pdf",
+  "sections": [
+    [
+      "5.1 Across the Line",
+      "106–108",
+      [
+        "Planar intersections",
+        "Linear pairs",
+        "Vertically opposite angles",
+        "Reasoning and measurement error"
+      ]
+    ],
+    [
+      "5.2 Perpendicular Lines",
+      "108–109",
+      [
+        "Four equal angles at an intersection",
+        "Right-angle notation"
+      ]
+    ],
+    [
+      "5.3 Between Lines",
+      "109–110",
+      [
+        "Finite segments and their extensions",
+        "Coplanar parallel lines",
+        "Constant perpendicular distance"
+      ]
+    ],
+    [
+      "5.4 Parallel and Perpendicular Lines in Paper Folding",
+      "111–114",
+      [
+        "Repeated folds",
+        "Symmetry and creases",
+        "Line and angle markings",
+        "Dot-grid constructions"
+      ]
+    ],
+    [
+      "5.5 Transversals",
+      "115",
+      [
+        "Two distinct intersections",
+        "Eight sectors",
+        "At most four distinct values"
+      ]
+    ],
+    [
+      "5.6 Corresponding Angles",
+      "115–118",
+      [
+        "Matching relative positions",
+        "Parallel property",
+        "Converse and counterexamples"
+      ]
+    ],
+    [
+      "5.7 Drawing Parallel Lines",
+      "118–120",
+      [
+        "Sliding a set square",
+        "Parallel through a point",
+        "Double perpendicular by folding"
+      ]
+    ],
+    [
+      "5.8 Alternate Angles",
+      "120–125",
+      [
+        "Alternate interior angles",
+        "Same-side interior angles",
+        "Multi-step deductions",
+        "Unknown angle investigations"
+      ]
+    ],
+    [
+      "5.9 Parallel Illusions",
+      "125–126",
+      [
+        "Misleading backgrounds",
+        "Checking ordinary and optical drawings"
+      ]
+    ]
+  ]
+}

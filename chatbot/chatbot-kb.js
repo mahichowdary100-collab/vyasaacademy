@@ -696,6 +696,20 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 5 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          (/\bchapter\s*5\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:geometry|linear pairs?|transversals?)\b/.test(q)))) ||
+          /\b(?:parallel and intersecting lines|railway empire|metro city|laser geometry|sky tower|illusion island|geometry bot)\b/.test(q))) {
+        var parallelBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-05/";
+        var parallelRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/game|railway|metro city|laser|sky tower|island|bot/, "game/"],
+          [/lab|activities|interactive|protractor/, "activities/"], [/notes/, "notes/"]
+        ];
+        var parallelMatch = parallelRoutes.find(function (entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 5 — Parallel and Intersecting Lines. Explore the "+(parallelMatch ? parallelMatch[1].replace(/[-\/]/g," ").trim() : "chapter resources")+" here: "+parallelBase+(parallelMatch ? parallelMatch[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 4 resource routes, without interfering with other class queries.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\b(?:chapter\s*4\b|expressions using letter[- ]numbers|algebra factory|algebra city|robot engineering|algebra escape|algebra galaxy|algebra bot|algebra\b)\b/.test(q)) ||
           /\b(?:expressions using letter[- ]numbers|algebra factory|algebra city|robot engineering laboratory|algebra escape room|algebra galaxy|algebra bot)\b/.test(q))) {
