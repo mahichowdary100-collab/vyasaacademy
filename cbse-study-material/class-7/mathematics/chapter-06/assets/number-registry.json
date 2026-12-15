@@ -1,0 +1,66 @@
+{
+  "edition": "2026–27",
+  "printedPages": [
+    127,
+    145
+  ],
+  "officialPDF": "https://ncert.nic.in/textbook/pdf/gegp106.pdf",
+  "sections": [
+    [
+      "6.1 Numbers Tell us Things",
+      "127–128",
+      [
+        "Relative heights",
+        "Counting taller predecessors",
+        "Reconstructing a line",
+        "Testing always/sometimes/never statements"
+      ]
+    ],
+    [
+      "6.2 Picking Parity",
+      "129–133",
+      [
+        "Pairing and leftovers",
+        "Parity of sums and differences",
+        "Consecutive integers",
+        "Grid products",
+        "Algebraic parity",
+        "nth even and odd numbers"
+      ]
+    ],
+    [
+      "6.3 Some Explorations in Grids",
+      "133–139",
+      [
+        "Row and column targets",
+        "Grid feasibility",
+        "3 × 3 magic sums and centres",
+        "Symmetries",
+        "Generalised squares",
+        "Chautīsā, Lo Shu and other examples"
+      ]
+    ],
+    [
+      "6.4 Nature’s Favourite Sequence: The Virahāṅka–Fibonacci Numbers!",
+      "139–142",
+      [
+        "Ordered beat compositions",
+        "Recurrence",
+        "Next and previous terms",
+        "Parity cycle",
+        "Biological examples and limits"
+      ]
+    ],
+    [
+      "6.5 Digits in Disguise",
+      "142–145",
+      [
+        "Place value and carries",
+        "Repeated letters",
+        "Leading zero",
+        "Solving addition cryptarithms",
+        "Integrated Figure it Out problems"
+      ]
+    ]
+  ]
+}

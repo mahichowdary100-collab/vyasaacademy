@@ -696,6 +696,20 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 6 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          /\b(?:chapter\s*6\b|number play|magic squares?|cryptarithms?|parity|virahanka)\b/.test(q)) ||
+          /\b(?:magic square kingdom|parity factory|cryptarithm detective|fibonacci world|number grid escape|number bot)\b/.test(q))) {
+        var numberPlayBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-06/";
+        var numberPlayRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/game|kingdom|parity factory|detective|fibonacci world|escape|bot/, "game/"],
+          [/lab|activities|interactive|composer/, "activities/"], [/notes/, "notes/"]
+        ];
+        var numberPlayMatch = numberPlayRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 6 — Number Play. Explore "+(numberPlayMatch ? numberPlayMatch[1].replace(/[-\/]/g," ").trim() : "the chapter resources")+" here: "+numberPlayBase+(numberPlayMatch ? numberPlayMatch[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 5 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           (/\bchapter\s*5\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:geometry|linear pairs?|transversals?)\b/.test(q)))) ||
