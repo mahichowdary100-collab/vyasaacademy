@@ -452,7 +452,7 @@ foreach ($c in $data.classes) {
         (Get-ContentOverride $c.number $s.slug $ch.slug 'activities') -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'game')
       # Class 7 Chapters 1–3 authored resources
-      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07') -and $hasChapterOverride) {
+      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08') -and $hasChapterOverride) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -ne 'lab' })
       } elseif ($hasScienceLabsAndGame) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -notin @('activities','lab') })
@@ -556,7 +556,7 @@ foreach ($c in $data.classes) {
       }
 
       # Preserve the nested authored assessments and coverage for Class 7 Chapters 1–3.
-      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07')) {
+      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08')) {
         foreach ($extra in @('quiz/variant-b','quiz/variant-c','test/variant-b','test/variant-c','coverage')) {
           $extraSource = Join-Path $smDir "content/class-7/mathematics/$($ch.slug)/$extra/index.html"
           if (Test-Path -LiteralPath $extraSource) {

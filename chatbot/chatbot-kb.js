@@ -696,6 +696,20 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 8 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          (/\bchapter\s*8\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:working with fractions|fraction(?:s|al)?|reciprocals?)\b/.test(q)))) ||
+          /\b(?:fraction pizza empire|fraction island|fraction supermarket|fraction factory|fraction bot|brahmagupta.?s lost treasure)\b/.test(q))) {
+        var class7FractionsBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-08/";
+        var class7FractionRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/game|pizza empire|fraction island|supermarket|factory|fraction bot|lost treasure/, "game/"],
+          [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var ffMatch = class7FractionRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 8 — Working with Fractions. Explore "+(ffMatch ? ffMatch[1].replace(/[-\/]/g," ").trim() : "the chapter resources")+" here: "+class7FractionsBase+(ffMatch ? ffMatch[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 7 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           /\b(?:chapter\s*7\b|triangle|triangles|altitudes?|three intersecting lines)\b/.test(q)) ||

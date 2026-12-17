@@ -1,0 +1,47 @@
+.fraction-lab,.fraction-play {
+  margin-block:1rem;
+  padding:clamp(.8rem,2.4vw,1.45rem);
+  border:1px solid #b9d4df;
+  border-radius:.9rem;
+  background:#f7fbfc;
+  color:#122d46;
+}
+.fraction-lab > summary,.fraction-settings > summary { cursor:pointer;font-weight:700;padding:.35rem; }
+.fraction-controls { display:flex;flex-wrap:wrap;align-items:flex-end;gap:.6rem;margin-block:.85rem; }
+.fraction-controls label { display:grid;gap:.25rem;max-width:100%;font-weight:650; }
+.fraction-controls input:not([type=checkbox]),.fraction-controls select { width:min(100%,15rem);min-width:0;padding:.42rem .55rem; }
+:is(.fraction-labs,.fraction-games,.fraction-revision) :is(button,select,input:not([type=checkbox])) { min-height:44px; }
+:is(.fraction-labs,.fraction-games,.fraction-revision) button {
+  border:1px solid #235572;border-radius:.55rem;background:white;color:#173951;
+  padding:.46rem .72rem;font-size:1rem;font-weight:650;cursor:pointer;
+}
+:is(.fraction-labs,.fraction-games,.fraction-revision) button:disabled { opacity:.56;cursor:default; }
+:is(.fraction-labs,.fraction-games,.fraction-revision) :focus-visible { outline:3px solid #b65413;outline-offset:3px; }
+:is(.fraction-labs,.fraction-games) canvas { display:block;width:min(100%,49rem);height:auto;border-radius:.65rem; }
+.fraction-result,.fraction-play [data-stock] { background:#e1f3ee;border-left:.24rem solid #1a794f;padding:.6rem .8rem;margin-block:.8rem; }
+.fraction-working { padding-left:1.5rem; }
+.fraction-working li { margin-block:.3rem; }
+.fraction-game-card { background:#102d43;color:white;border:1px solid #284a64;border-radius:.95rem;overflow:hidden; }
+.fraction-game-card img { width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block; }
+.fraction-game-card h3 { color:white;margin-top:0; }
+.fraction-game-card > div { padding:1rem; }
+.fraction-game-card button { margin:.15rem .4rem .25rem 0; }
+.fraction-world-cover { position:relative;display:flex;align-items:flex-end;min-height:17rem;overflow:hidden;border-radius:.9rem;background:#14344a; }
+.fraction-world-cover img { position:absolute;inset:0;width:100%;height:100%;object-fit:cover; }
+.fraction-world-cover > div { position:relative;width:100%;padding:clamp(1rem,3vw,2rem);color:white;background:linear-gradient(0deg,#091f33,rgba(10,31,49,.85) 70%,transparent); }
+.fraction-world-cover h2 { color:white;margin:.7rem 0 .25rem; }
+.fraction-world-cover p { margin:0; }
+.fraction-settings { padding:.65rem;border:1px solid #c1d7e3;border-radius:.7rem; }
+.fraction-tray { min-height:3.1rem;padding:.45rem;border:2px dashed #486884;border-radius:.55rem; }
+.fraction-tray button { margin:.22rem; }
+.fraction-games [hidden],.fraction-revision [hidden] { display:none!important; }
+.fraction-revision article { margin-block:.7rem; }
+.fraction-bonus { margin-block:1.5rem; }
+@media (max-width:500px){
+  .fraction-lab .fraction-controls { align-items:stretch; }
+  .fraction-lab .fraction-controls label { width:100%; }
+}
+@media print {
+  .fraction-controls,.fraction-world-cover,.fraction-settings { display:none!important; }
+  .fraction-lab { break-inside:avoid; }
+}

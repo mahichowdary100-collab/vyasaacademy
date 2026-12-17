@@ -113,7 +113,8 @@
         if (!checked) { feedback.textContent="Choose an answer first."; return; }
         recordResult(q,Number(checked.value)===q.correct,feedback);
       }));
-    } else if (q.kind==="Fill in the blank" && Number.isSafeInteger(q.blankAnswer)) {
+    } else if (q.kind==="Fill in the blank" && (Number.isSafeInteger(q.blankAnswer) ||
+        (typeof config?.compareBlank === "function" && typeof q.blankAnswer === "string"))) {
       const form=make("form");
       form.className="bank-blank-form";
       const label=make("label","Your answer"), input=make("input");
