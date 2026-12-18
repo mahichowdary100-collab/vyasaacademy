@@ -1,0 +1,27 @@
+[data-construct-games] [data-world-gallery] img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+[data-construct-stage] canvas {
+  display: block;
+  width: min(100%, 45rem);
+  height: auto;
+  border-radius: .75rem;
+  margin-block: .8rem;
+}
+.construct-game-work { display: grid; gap: .6rem; justify-items: start; }
+.construct-game-board {
+  display: grid;
+  grid-template-columns: repeat(var(--board-cols), minmax(0, 1fr));
+  max-width: 100%;
+  gap: .25rem;
+}
+.construct-game-board button {
+  min-width: 0;
+  padding: .32rem .4rem;
+}
+.ground-navigation details a { display: inline-block; margin: .2rem .35rem; }
+.ground-tool { scroll-margin-top: 6rem; }

@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Construction and Tiling Laboratory | Constructions and Tilings | Vyasa Academy</title>
+<meta name="description" content="Work with the compass, explore angle constructions, design tilings and test domino boards."><link rel="canonical" href="https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-14/activities/">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/cbse-study-material/class-8/mathematics/a-square-and-a-cube/assets/square-cube.css">
+<link rel="stylesheet" href="/cbse-study-material/class-7/mathematics/chapter-03/assets/decimal.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script defer src="/cbse-study-material/class-8/mathematics/a-square-and-a-cube/assets/square-cube.js"></script><link rel="stylesheet" href="/cbse-study-material/class-7/mathematics/chapter-10/assets/integers.css"><link rel="stylesheet" href="/cbse-study-material/class-7/mathematics/chapter-14/assets/construct.css"><style>
+  .sm-notes { font-size: 1rem; line-height: 1.8; }
+  .sm-notes h2 { font-size: 1.45rem; color: var(--primary); margin: 44px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); }
+  .sm-notes h3 { font-size: 1.15rem; color: var(--dark); margin: 28px 0 12px; }
+  .sm-notes h4 { font-size: 1.05rem; color: var(--dark); margin: 20px 0 8px; }
+  .sm-notes p { margin-bottom: 14px; }
+  .sm-notes ul, .sm-notes ol { margin: 10px 0 16px 24px; }
+  .sm-notes li { margin-bottom: 6px; }
+  .sm-notes ul { list-style: disc; }
+
+  .def-box { background: #eef2ff; border-left: 4px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 22px; margin: 18px 0; }
+  .def-box .box-label { font-weight: 700; color: var(--primary); text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.5px; margin-bottom: 6px; }
+
+  .result-box { background: #fff8e1; border-left: 4px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 22px; margin: 18px 0; }
+  .result-box .box-label { font-weight: 700; color: var(--accent-dark); text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.5px; margin-bottom: 6px; }
+
+  .example-box { background: #f0fdf4; border-left: 4px solid #16a34a; border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 22px; margin: 18px 0; }
+  .example-box .box-label { font-weight: 700; color: #16a34a; text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.5px; margin-bottom: 6px; }
+
+  .tip-box { background: #eff6ff; border-left: 4px solid #2563eb; border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 22px; margin: 18px 0; }
+  .tip-box .box-label { font-weight: 700; color: #2563eb; text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.5px; margin-bottom: 6px; }
+
+  .warn-box { background: #fef2f2; border-left: 4px solid #dc2626; border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 22px; margin: 18px 0; }
+  .warn-box .box-label { font-weight: 700; color: #dc2626; text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.5px; margin-bottom: 6px; }
+
+  .steps { margin: 12px 0 16px; }
+  .steps .step { display: flex; gap: 12px; margin-bottom: 10px; }
+  .steps .step-num { flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; background: var(--primary); color: var(--white); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.82rem; margin-top: 3px; }
+  .steps .step-text { flex: 1; }
+
+  .table-wrap { overflow-x: auto; margin: 16px 0; -webkit-overflow-scrolling: touch; }
+  .sm-notes table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  .sm-notes th { background: var(--primary); color: var(--white); text-align: left; padding: 12px 14px; font-weight: 600; white-space: nowrap; }
+  .sm-notes td { padding: 10px 14px; border-bottom: 1px solid #e5e7eb; }
+  .sm-notes tr:nth-child(even) td { background: #f9fafb; }
+  .sm-notes tr:hover td { background: #eef2ff; }
+
+  .highlight { background: #fef9c3; padding: 2px 5px; border-radius: 4px; font-weight: 600; }
+  .qbox { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: var(--radius); padding: 16px 20px; margin: 12px 0; }
+  .qbox .q-label { font-weight: 700; color: var(--primary); margin-bottom: 4px; }
+
+  .app-box { background: #ecfeff; border-left: 4px solid #0891b2; border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 22px; margin: 18px 0; }
+  .app-box .box-label { font-weight: 700; color: #0e7490; text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.5px; margin-bottom: 6px; }
+
+  .comp-box { background: #f5f3ff; border-left: 4px solid #7c3aed; border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 22px; margin: 18px 0; }
+  .comp-box .box-label { font-weight: 700; color: #6d28d9; text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.5px; margin-bottom: 6px; }
+
+  .solved-box { background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #16a34a; border-radius: var(--radius); padding: 18px 22px; margin: 18px 0; box-shadow: 0 2px 8px rgba(15,23,42,.05); }
+  .solved-box .s-label { font-weight: 700; color: #16a34a; text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.5px; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  .solved-box .s-part { margin: 10px 0 0; }
+  .solved-box .s-part b { color: var(--primary); }
+
+  .solution-box { background: #f8fafc; border-left: 4px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: 14px 18px; margin: 16px 0 4px; font-size: 0.95rem; }
+  .solution-box p { margin: 8px 0; }
+
+  .case-card { background: #fff; border: 1px solid #e2e8f0; border-radius: var(--radius); margin: 22px 0; box-shadow: 0 2px 8px rgba(15,23,42,.05); overflow: hidden; }
+  .case-card-header { background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: #fff; padding: 14px 20px; }
+  .case-card-header h3 { margin: 0; font-size: 1.05rem; }
+  .case-card-body { padding: 18px 20px; }
+
+  .concept-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 18px 0; }
+  .concept-card { background: #fff; border: 1px solid #e2e8f0; border-left: 4px solid var(--primary); border-radius: var(--radius); padding: 16px 18px; transition: var(--transition); }
+  .concept-card:hover { box-shadow: 0 6px 18px rgba(79,70,229,.12); transform: translateY(-2px); }
+  .concept-card h4 { color: var(--primary); margin: 0 0 6px; font-size: 1rem; }
+  .concept-card p { margin: 0; font-size: 0.92rem; }
+
+  .tag-pill { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; vertical-align: middle; }
+  .tag-style { background: #e0e7ff; color: #3730a3; }
+
+  .sm-notes mjx-container { max-width: 100%; }
+  .sm-notes mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+
+  .resource-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0; }
+  .resource-nav a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: var(--radius); border: 2px solid #e5e7eb; font-weight: 600; font-size: 0.92rem; color: var(--dark); background: var(--white); transition: var(--transition); }
+  .resource-nav a:hover, .resource-nav a.is-active { border-color: var(--primary); background: var(--primary); color: var(--white); }
+
+  .sm-back { display: inline-flex; align-items: center; gap: 8px; margin-top: 30px; padding: 10px 0; color: var(--primary); font-weight: 600; }
+  .sm-back:hover { color: var(--accent-dark); }
+
+  .next-chapter { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; justify-content: space-between; margin-top: 26px; padding: 18px 22px; background: linear-gradient(135deg, #eef2ff, #ffffff); border: 1px solid #e0e7ff; border-radius: var(--radius); }
+  .next-chapter h3 { margin: 0; font-size: 1.02rem; }
+  .next-chapter p { margin: 4px 0 0; font-size: 0.9rem; }
+
+  @media (max-width: 640px) {
+    .sm-notes h2 { font-size: 1.25rem; }
+    .sm-notes { font-size: 0.95rem; }
+    .steps .step { gap: 8px; }
+    .steps .step-num { width: 22px; height: 22px; font-size: 0.75rem; }
+    .resource-nav { gap: 6px; }
+    .resource-nav a { padding: 8px 12px; font-size: 0.85rem; }
+    .concept-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 420px) {
+    .concept-grid { grid-template-columns: 1fr; }
+  }
+
+  .chapter-diagram { margin: 24px auto 30px; max-width: 980px; }
+  .chapter-diagram img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid #dce8ed; background: #f4f8fa; }
+  .chapter-diagram figcaption { color: var(--muted, #526578); font-size: .92rem; line-height: 1.6; padding: 10px 12px; }
+  .notes-toc { background: #f7f9ff; border: 1px solid #dbe3f5; border-radius: 14px; padding: 14px 20px; margin: 10px 0 30px; }
+  .notes-toc summary { color: var(--primary); font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+  .notes-toc ul { columns: 2; column-gap: 36px; margin: 12px 0 4px 22px; }
+  .notes-toc li { break-inside: avoid; }
+  .notes-toc a { text-decoration: none; }
+  .answer-key { padding: 14px 18px; background: #f7f9fc; border-radius: 12px; border: 1px solid #e0e7ef; }
+  .answer-key summary { font-weight: 700; cursor: pointer; color: var(--primary); }
+  @media (max-width: 640px) { .notes-toc ul { columns: 1; } .chapter-diagram { margin: 18px auto 24px; } }
+  @media print { .navbar, .resource-nav, .footer, .sm-crumbs, .notes-toc, .next-chapter, .sm-back { display: none !important; } .sm-page, .sm-container { max-width: none !important; padding: 0 !important; } .chapter-diagram img { max-width: 100%; } .sm-notes h2 { break-after: avoid; } .solved-box { break-inside: avoid; } }
+
+  .ground-notes { min-width: 0; }
+  .ground-notes section { scroll-margin-top: 100px; }
+  .ground-cover { position: relative; overflow: hidden; max-width: 1050px; margin: 14px auto 26px; border-radius: 22px; background: #0a1830; }
+  .ground-cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  .ground-cover span { display: block; pointer-events: none; position: absolute; inset: 0; background: linear-gradient(112deg, transparent 38%, #73dafa26 49%, transparent 62%); transform: translateX(-100%); }
+  .ground-cover.is-visible span { animation: ground-sheen 9s ease-in-out infinite; }
+  @keyframes ground-sheen { 42%, 100% { transform: translateX(100%); } }
+  .ground-figure { max-width: 640px; margin: 18px auto; }
+  .ground-figure img, .property-figure { display: block; height: auto; width: 100%; border-radius: 14px; border: 1px solid #cbd5e1; background: #f8fafc; }
+  .ground-figure figcaption { font-size: .92rem; color: #465570; margin-top: 8px; }
+  .construction-stages, .ground-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; align-items: start; }
+  .ground-card { color: #18243d; min-width: 0; border: 1px solid #cbd9eb; border-inline-start: 4px solid #3b6ace; border-radius: 14px; background: #f4f8ff; margin: 16px 0; padding: 12px 16px; }
+  .ground-card h3 { margin: 0 0 10px; }
+  .ground-card p:last-child { margin-bottom: 4px; }
+  .ground-card.property { background: #f9f6ff; border-inline-start-color: #7444b3; }
+  .ground-card.activity, .ground-tool { background: #effbf9; border-inline-start-color: #137e78; color: #172d3c; }
+  .ground-card.exam { background: #fff7ea; border-inline-start-color: #c75e13; }
+  .ground-mistake { background: #fff4f4; border-inline-start-color: #bb3434; color: #3b1f25; }
+  .worked-example { border-inline-start-color: #24804b; }
+  .ground-notes summary { cursor: pointer; padding-block: 5px; font-weight: 700; }
+  .ground-answer { font-weight: 700; padding: 8px 12px; background: #e8f8ee; color: #17462f; border-radius: 8px; }
+  .angle-formula { display: block; padding: 8px 12px; background: #eef1ff; color: #152756; border-radius: 8px; overflow-x: auto; }
+  .ground-table { overflow-x: auto; }
+  .ground-table table { min-width: 500px; }
+  .ground-table th { white-space: normal; }
+  .ground-check { margin: 8px 0; padding: 8px 0; border: 0; min-width: 0; }
+  .ground-check legend { font-weight: 600; }
+  .ground-notes button, .ground-dialog button, .ground-notes select, .ground-notes input { font: inherit; }
+  .ground-notes button, .ground-dialog button { padding: 5px 12px; min-height: 40px; color: #163762; background: #fff; border: 1px solid #7189a9; border-radius: 8px; cursor: pointer; }
+  .ground-notes button[aria-pressed="true"] { background: #dceafb; border-color: #234c8d; }
+  .ground-notes :focus-visible, .ground-dialog :focus-visible { outline: 3px solid #2459ae; outline-offset: 3px; }
+  .ground-feedback { font-weight: 600; margin: 6px 0; }
+  .ground-feedback:empty { display: none; }
+  .ground-canvas-frame { max-width: 760px; background: #f8fafc; border: 1px solid #adbfd3; border-radius: 12px; overflow: hidden; margin: 12px auto; }
+  .ground-canvas-frame canvas { display: block; width: 100%; height: auto; aspect-ratio: 600 / 370; }
+  .ground-controls { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: end; }
+  .ground-controls label { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; max-width: 100%; padding: 3px 0; }
+  .ground-controls label[hidden], .ground-live[hidden] { display: none; }
+  .ground-controls input[type=range] { width: clamp(88px, 23vw, 142px); }
+  .ground-controls input[type=number] { width: 5em; }
+  .ground-controls select, .ground-controls input { color: #1b2b47; background: #fff; max-width: 100%; }
+  .ground-controls input[type=range] { accent-color: #237c83; }
+  .ground-controls output { min-width: 2.5em; }
+  .ground-dialog { position: fixed; box-sizing: border-box; inset: 0; margin: auto; max-width: min(96vw, 1100px); max-height: 94dvh; width: 100%; overflow: auto; padding: 12px; color: #162437; background: #f8fafc; border: 1px solid #7189a9; border-radius: 16px; }
+  .ground-dialog::backdrop { background: #061124ba; }
+  .ground-dialog-content img, .ground-dialog-content canvas { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .ground-observation { margin: 10px 0; }
+  .ground-source { font-size: .92rem; }
+  @media(max-width: 650px) { .construction-stages, .ground-grid { grid-template-columns: minmax(0,1fr); } .ground-card { padding: 10px; } }
+  @media(prefers-reduced-motion:reduce) { .ground-cover.is-visible span { animation: none; } }
+  @media print { .ground-live,.ground-dialog { display:none !important; } }
+
+  .ground-field-group { display:flex; flex-wrap:wrap; gap: 6px 12px; width:100%; }
+  .ground-controls fieldset { min-width:0; display:flex; flex-wrap:wrap; gap:6px 12px; padding:8px 10px; border:1px solid #a7bfc0; border-radius:8px; }
+  .ground-controls input[type=text] { width:7rem; }
+  .ground-controls p { flex-basis:100%; }
+  .ground-tool noscript img { width:100%; height:auto; }
+  .ground-controls button:disabled { opacity:.58; cursor:default; }
+
+  .ground-controls input[type=text] { width:min(19rem,100%); padding:5px 7px; }
+  .ground-live[hidden] { display:none; }
+  .ground-feedback { overflow-wrap:anywhere; }
+  .ground-feedback li { margin:.28rem 0; }
+  #arena-value { flex-basis:100%; margin:.25rem 0; }
+  .ground-notes a[download] { color:#25438c; font-weight:700; }
+
+  .ground-hero { background:linear-gradient(130deg,#eef5ff,#f7effd 65%,#eaf9f8); }
+  .ground-hero-links { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 12px; margin:16px 0 0; }
+  .ground-hero-links a { padding:8px 13px; border-radius:999px; border:1px solid #7190c8; color:#213e84; background:#fff; font-weight:700; }
+  .ground-navigation { position:sticky; top:68px; z-index:8; background:#f7f9ff; box-shadow:0 5px 14px #26345b17; }
+  .ground-navigation details[open] ul { max-height:min(25vh,190px); overflow:auto; overscroll-behavior:contain; }
+  .ground-navigation a[aria-current=location] { font-weight:800; text-decoration:underline; }
+  .ground-progress { display:flex; align-items:center; gap:.25rem .8rem; flex-wrap:wrap; font-size:.82rem; margin-top:6px; }
+  .ground-progress[hidden],.ground-step[hidden] { display:none; }
+  .ground-progress label { display:inline-flex; align-items:center; gap:5px; }
+  .ground-progress progress { width:72px; accent-color:#405eb3; }
+  .ground-notes .ground-progress button { min-height:30px; padding:2px 7px; }
+  .ground-notes section { scroll-margin-top:165px; }
+  .ground-done { display:inline-flex; align-items:center; gap:8px; padding:6px 9px; border-radius:7px; background:#edf5ff; color:#234374; }
+  .ground-level { display:inline-block; margin-inline:5px; color:#4c3777; background:#f1eaff; padding:0 6px; border-radius:5px; font-size:.8rem; }
+  .ground-options { display:flex; flex-wrap:wrap; gap:8px; }
+  .ground-steps li[hidden], .worked-example .ground-answer[hidden] { display:none; }
+  .ground-question { margin-bottom:16px; padding-bottom:10px; border-bottom:1px solid #d5deee; }
+  .ground-question p { margin:4px 0; }
+  .ground-mistake .ground-grid > :first-child { background:#ffe9eb; padding:10px; border-radius:8px; }
+  .ground-mistake .ground-grid > :last-child { background:#e3f5e8; padding:10px; border-radius:8px; }
+  .ground-highlights span { display:inline-block; margin:3px; padding:4px 9px; color:#fff; border-radius:8px; font-weight:700; }
+  .ground-celebrate { animation:ground-confirm .45s ease-out; }
+  .ground-mote { position:absolute; display:grid; place-items:center; width:clamp(24px,5vw,58px); aspect-ratio:1; border-radius:18%; color:#e9fbff; border:1px solid #99d6f37a; background:#2267a458; box-shadow:inset 0 0 12px #b2d7f372; font-style:normal; font-weight:800; font-size:clamp(13px,2vw,27px); pointer-events:none; }
+  .ground-mote:nth-of-type(1) { top:28%; left:12%; }
+  .ground-mote:nth-of-type(2) { top:45%; left:20%; color:#f6e9ff; background:#7248b760; animation-delay:-2s; }
+  .ground-mote:nth-of-type(3) { top:64%; left:11%; color:#fff2cc; background:#98691863; animation-delay:-4s; }
+  .ground-cover.is-visible .ground-mote { animation-name:ground-drift; animation-duration:8s; animation-iteration-count:infinite; animation-timing-function:ease-in-out; }
+  @keyframes ground-drift { 0%,100% { transform:translateY(0) rotate(-5deg); } 50% { transform:translateY(-9px) rotate(6deg); } }
+  @keyframes ground-confirm { 50% { color:#236943; transform:translateY(-2px); } }
+  @media(max-width:650px) { .ground-navigation { top:62px; } .ground-notes section { scroll-margin-top:190px; } }
+  @media(prefers-reduced-motion:reduce) { .ground-celebrate,.ground-cover.is-visible .ground-mote { animation:none; } }
+  @media print { .ground-navigation, .ground-hero-links { display:none !important; } }
+  .peek-tip { border-left:4px solid #b96a28; padding:.65em 1em; background:#fff2e4; border-radius:8px; }
+  .peek-output { overflow-wrap:anywhere; }
+  .peek-work { min-width:0; overflow-wrap:anywhere; }
+  .peek-work ol { padding-inline-start:1.8em; }
+  .peek-work pre { overflow-x:auto; max-width:100%; text-align:left; white-space:pre; padding:.75em; background:#f0f5ff; color:#172b4c; border-radius:8px; font-size:clamp(.8rem,2.2vw,1.02rem); }
+  .ground-notes .ground-controls input { max-width:100%; min-width:0; }
+  .ground-controls label { min-width:0; }
+  .ground-cover .ground-mote { width:clamp(42px,7vw,75px); aspect-ratio:1.35; }
+  .ground-cover .ground-mote:nth-of-type(2) { left:71%; top:32%; }
+  .ground-cover .ground-mote:nth-of-type(3) { left:54%; top:58%; }
+  .ground-notes p { overflow-wrap:anywhere; }
+  .ground-notes .ground-controls select { max-width:100%; }
+
+  @media (max-width:650px) {
+    .ground-navigation:has(details:not([open])) #ground-reset,
+    .ground-navigation:has(details:not([open])) #ground-completed { display:none; }
+    .ground-notes section, .ground-tool { scroll-margin-top:146px; }
+  }
+  .dots-tip { border-left:4px solid #b96a28; padding:.65em 1em; background:#fff2e4; border-radius:8px; }
+  .dots-field { flex:1 1 16em; }
+  .ground-notes .dots-field textarea { display:block; width:100%; min-height:4.4em; resize:vertical; box-sizing:border-box; color:#162c4a; background:white; border:1px solid #89a0bc; border-radius:6px; padding:.4em; }
+  .dots-status,.dots-work { overflow-wrap:anywhere; }
+  .dots-work .ground-table { margin-top:10px; }
+  .dots-work table caption { text-align:left; font-weight:700; padding-bottom:.4rem; }
+  .dots-work table th, .dots-work table td { white-space:nowrap; overflow-wrap:normal; }
+  .dots-work ul { padding-inline-start:1.6em; }
+  .ground-cover .ground-mote { border-radius:50%; background:#2c92b27d; box-shadow:0 0 25px #64dbf6, inset 0 0 13px #92def1; }
+  #dot-canvas { touch-action:none; cursor:crosshair; }
+  .ground-notes a:focus-visible, .ground-notes button:focus-visible, .ground-notes input:focus-visible,
+  .ground-notes textarea:focus-visible, .ground-notes select:focus-visible, .ground-notes summary:focus-visible { outline:3px solid #265ba3; outline-offset:3px; }
+
+  .tiles-tip { padding:.7em 1em; border-left:4px solid #9b4d13; border-radius:8px; background:#fff2e2; }
+  .tiles-work, .tiles-status { overflow-wrap:anywhere; }
+  .tiles-work ol { padding-inline-start:1.6em; }
+  .ground-notes .ground-controls input[type=number] { width:7rem; max-width:100%; }
+  #tess-canvas,#tangram-canvas { cursor:grab; touch-action:none; }
+  #tess-canvas:active,#tangram-canvas:active { cursor:grabbing; }
+  #workbench-canvas,#domino-canvas,#colour-canvas,#floor-canvas { cursor:crosshair; touch-action:manipulation; }
+  .ground-cover .ground-mote { border-radius:16%; background:#1247798f; box-shadow:0 0 23px #e7ba6f9c; }
+  .ground-cover .ground-mote:nth-of-type(1) { left:16%; top:25%; }
+  .ground-cover .ground-mote:nth-of-type(2) { left:72%; top:38%; }
+  .ground-cover .ground-mote:nth-of-type(3) { left:58%; top:66%; }
+
+  </style><script defer src="/cbse-study-material/class-7/mathematics/chapter-14/tiles-math.js"></script><script defer src="/cbse-study-material/class-7/mathematics/chapter-14/assets/construct-activities.js"></script><script defer src="/cbse-study-material/class-7/mathematics/chapter-14/tiles-activities.js"></script>
+</head><body data-vyasa-text-icons>
+<header class="navbar" id="navbar">
+  <div class="container nav-container">
+    <a href="/" class="logo"><i class="fas fa-graduation-cap"></i> Vyasa Academy</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="/">Home</a>
+      <a href="/#courses">Courses</a>
+      <a href="/cbse-study-material/" class="active">Study Material</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+
+
+
+
+<main id="resource-top" class="sm-page square-page decimal-page"><div class="container sm-container">
+<nav class="sm-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/cbse-study-material/">CBSE Study Material</a> / <a href="/cbse-study-material/class-7/">Class 7</a> / <a href="/cbse-study-material/class-7/mathematics/">Mathematics</a> / <a href="/cbse-study-material/class-7/mathematics/chapter-14/">Constructions and Tilings</a> / <span aria-current="page">Construction and Tiling Laboratory</span></nav>
+<header class="square-hero"><div><p class="square-eyebrow">NCERT Ganita Prakash Part II · Class 7 Mathematics · Website Chapter 14</p><h1>Construction and Tiling Laboratory</h1><p>Work with the compass, explore angle constructions, design tilings and test domino boards.</p><a href="https://ncert.nic.in/textbook/pdf/gegp206.pdf">Official NCERT Part II Chapter 6 PDF</a></div><img src="/cbse-study-material/class-7/images/mathematics/chapter-14.webp" width="720" height="480" alt="" decoding="async"></header>
+<nav class="square-tabs" aria-label="Chapter resources"><a href="/cbse-study-material/class-7/mathematics/chapter-14/notes/">Notes</a><a href="/cbse-study-material/class-7/mathematics/chapter-14/solutions/">NCERT Solutions</a><a href="/cbse-study-material/class-7/mathematics/chapter-14/quiz/">Quiz</a><a href="/cbse-study-material/class-7/mathematics/chapter-14/practice-paper/">Practice Papers</a><a href="/cbse-study-material/class-7/mathematics/chapter-14/test/">Chapter Test</a><a href="/cbse-study-material/class-7/mathematics/chapter-14/question-bank/">Question Bank</a><a href="/cbse-study-material/class-7/mathematics/chapter-14/mind-map/">Mind Map</a><a href="/cbse-study-material/class-7/mathematics/chapter-14/quick-revision/">Quick Revision</a><a href="/cbse-study-material/class-7/mathematics/chapter-14/activities/" aria-current="page">Activities</a><a href="/cbse-study-material/class-7/mathematics/chapter-14/game/">Mathematics Games</a></nav>
+<div hidden><div class="ground-progress"><progress id="ground-read" max="100"></progress>
+<span id="ground-completed"></span><span id="ground-practice-progress"></span>
+<button type="button" id="ground-reset">Reset progress</button></div><span class="ground-cover"></span></div><nav class="ground-navigation" aria-label="Activity shortcuts"><details><summary>Jump to a tool</summary><a href="#tool-workbench" data-open-tool>Virtual Geometry Construction Laboratory</a> <a href="#tool-perp" data-open-tool>Animated Perpendicular Bisector</a> <a href="#tool-bisect" data-open-tool>Angle Bisector Laboratory</a> <a href="#tool-standard" data-open-tool>Standard Angle Construction Studio</a> <a href="#tool-copy" data-open-tool>Angle Copying Tool</a> <a href="#tool-parallel" data-open-tool>Parallel Lines Construction Laboratory</a> <a href="#tool-rope" data-open-tool>Śulba-Sūtras Rope Laboratory</a> <a href="#tool-arches" data-open-tool>Geometric Arch Designer</a> <a href="#tool-hex" data-open-tool>Regular Hexagon Construction Simulator</a> <a href="#tool-art" data-open-tool>Geometric Art Studio</a> <a href="#tool-tess" data-open-tool>Tessellation Designer</a> <a href="#tool-vertex" data-open-tool>Angle Around a Point Explorer</a> <a href="#tool-floor" data-open-tool>Virtual Floor Tiling Studio</a> <a href="#tool-honey" data-open-tool>Honeycomb Explorer</a> <a href="#tool-tangram" data-open-tool>Tangram Laboratory</a> <a href="#tool-domino" data-open-tool>Domino Tiling Challenge</a> <a href="#tool-colour" data-open-tool>Chessboard Colouring Detective</a> <a href="#tool-arena" data-open-tool>Geometry Construction Battle Arena</a> <a href="#tool-error" data-open-tool>Find the Mistake</a> </details></nav><article class="ground-notes"><section id="tools" aria-labelledby="tools-heading"><h2 id="tools-heading">Interactive construction and tiling labs</h2><details class="solved-box ground-tool" open id="tool-workbench"><summary>Virtual Geometry Construction Laboratory</summary><p>In guided mode, choose the two compass centres, mark their intersections, and join them. In free mode, tap the canvas or apply numbered coordinates. The point tool snaps to existing centres and computed intersections.</p><div class="ground-live" hidden><div class="ground-controls"><label>Mode <select id="workbench-mode"><option value="guided">Guided bisector</option><option value="free">Free construction</option></select></label><label>Instrument <select id="workbench-tool"><option value="point">Mark point</option><option value="line">Straightedge / segment</option><option value="ruler">Ruler / measure</option><option value="circle">Compass / circle</option><option value="arc">Compass / arc</option><option value="intersection">Find intersection</option><option value="pencil">Pencil / polyline</option><option value="erase">Eraser</option></select></label><label>Compass radius <input id="workbench-radius" type="number" value="145" min="10" max="270" step="1"></label><label>X <input id="workbench-x" type="number" value="300" min="0" max="600" step="1"></label><label>Y <input id="workbench-y" type="number" value="185" min="0" max="370" step="1"></label><button type="button" id="workbench-apply">Apply with these coordinates</button><button type="button" id="workbench-finish">Finish pencil stroke</button><button type="button" id="workbench-undo">Undo</button><button type="button" id="workbench-redo">Redo</button><button type="button" id="workbench-reset">Reset construction</button><label>Workspace zoom <select id="workbench-magnify"><option value="1">100%</option><option value="1.5">150%</option><option value="2">200%</option></select></label><label>Pan X <input id="workbench-pan-x" type="number" value="0" min="-250" max="250" step="1"></label><label>Pan Y <input id="workbench-pan-y" type="number" value="0" min="-160" max="160" step="1"></label><button type="button" id="workbench-save">Save diagram PNG</button></div><p id="workbench-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="workbench-canvas" role="img" aria-label="Virtual Geometry Construction Laboratory diagram" aria-describedby="workbench-status workbench-work" width="600" height="370">Virtual Geometry Construction Laboratory diagram</canvas></div><button type="button" id="workbench-zoom">Zoom diagram</button><div id="workbench-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/perp-done.png" loading="lazy" alt="Example for Virtual Geometry Construction Laboratory"></noscript></details><details class="solved-box ground-tool" id="tool-perp"><summary>Animated Perpendicular Bisector</summary><p>Choose the segment length and common radius. A radius of at most half the segment blocks the completion.</p><div class="ground-live" hidden><div class="ground-controls"><label>Segment (cm) <input id="perp-length" type="number" value="8" min="4" max="12" step="0.5"></label><label>Opening (cm) <input id="perp-radius" type="number" value="5" min="1" max="10" step="0.5"></label><button type="button" id="perp-prev">Previous step</button><button type="button" id="perp-next">Next step</button><button type="button" id="perp-play">Play construction</button><button type="button" id="perp-reset">Start over</button></div><p id="perp-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="perp-canvas" role="img" aria-label="Animated Perpendicular Bisector diagram" aria-describedby="perp-status perp-work" width="600" height="370">Animated Perpendicular Bisector diagram</canvas></div><button type="button" id="perp-zoom">Zoom diagram</button><div id="perp-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/perp-done.png" loading="lazy" alt="Example for Animated Perpendicular Bisector"></noscript></details><details class="solved-box ground-tool" id="tool-bisect"><summary>Angle Bisector Laboratory</summary><p>Choose an angle. Use the timeline to mark equal lengths from the vertex, make a second pair of arcs and join their intersection to the vertex.</p><div class="ground-live" hidden><div class="ground-controls"><label>Given angle <input id="bisect-angle" type="number" value="72" min="25" max="140" step="1"></label><button type="button" id="bisect-prev">Previous step</button><button type="button" id="bisect-next">Next step</button><button type="button" id="bisect-play">Play construction</button><button type="button" id="bisect-reset">Start over</button></div><p id="bisect-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="bisect-canvas" role="img" aria-label="Angle Bisector Laboratory diagram" aria-describedby="bisect-status bisect-work" width="600" height="370">Angle Bisector Laboratory diagram</canvas></div><button type="button" id="bisect-zoom">Zoom diagram</button><div id="bisect-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/angle.png" loading="lazy" alt="Example for Angle Bisector Laboratory"></noscript></details><details class="solved-box ground-tool" id="tool-standard"><summary>Standard Angle Construction Studio</summary><p>Each timeline starts with a ray or line and shows the exact compass construction. Predict each bisection before revealing it.</p><div class="ground-live" hidden><div class="ground-controls"><label>Construct <select id="standard-angle"><option value="90">90°</option><option value="45">45°</option><option value="60">60°</option><option value="30">30°</option><option value="15">15°</option></select></label><button type="button" id="standard-prev">Previous step</button><button type="button" id="standard-next">Next step</button><button type="button" id="standard-play">Play construction</button><button type="button" id="standard-reset">Start over</button></div><p id="standard-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="standard-canvas" role="img" aria-label="Standard Angle Construction Studio diagram" aria-describedby="standard-status standard-work" width="600" height="370">Standard Angle Construction Studio diagram</canvas></div><button type="button" id="standard-zoom">Zoom diagram</button><div id="standard-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/standard.png" loading="lazy" alt="Example for Standard Angle Construction Studio"></noscript></details><details class="solved-box ground-tool" id="tool-copy"><summary>Angle Copying Tool</summary><p>Choose one common radius, then transfer the source chord to the target arc. A different chord produces a different angle or cannot intersect.</p><div class="ground-live" hidden><div class="ground-controls"><label>Source angle <input id="copy-angle" type="number" value="64" min="25" max="125" step="1"></label><label>Common arc radius <input id="copy-radius" type="number" value="70" min="40" max="90" step="1"></label><label>Transferred chord (0 = exact copy) <input id="copy-chord" type="number" value="0" min="0" max="180" step="0.1"></label><button type="button" id="copy-prev">Previous step</button><button type="button" id="copy-next">Next step</button><button type="button" id="copy-play">Play construction</button><button type="button" id="copy-reset">Start over</button></div><p id="copy-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="copy-canvas" role="img" aria-label="Angle Copying Tool diagram" aria-describedby="copy-status copy-work" width="600" height="370">Angle Copying Tool diagram</canvas></div><button type="button" id="copy-zoom">Zoom diagram</button><div id="copy-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/copy.png" loading="lazy" alt="Example for Angle Copying Tool"></noscript></details><details class="solved-box ground-tool" id="tool-parallel"><summary>Parallel Lines Construction Laboratory</summary><p>Copy a corresponding angle from the given line to the external point along the same transversal.</p><div class="ground-live" hidden><div class="ground-controls"><label>Given corresponding angle <input id="parallel-angle" type="number" value="55" min="24" max="78" step="1"></label><button type="button" id="parallel-prev">Previous step</button><button type="button" id="parallel-next">Next step</button><button type="button" id="parallel-play">Play construction</button><button type="button" id="parallel-reset">Start over</button></div><p id="parallel-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="parallel-canvas" role="img" aria-label="Parallel Lines Construction Laboratory diagram" aria-describedby="parallel-status parallel-work" width="600" height="370">Parallel Lines Construction Laboratory diagram</canvas></div><button type="button" id="parallel-zoom">Zoom diagram</button><div id="parallel-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/parallel.png" loading="lazy" alt="Example for Parallel Lines Construction Laboratory"></noscript></details><details class="solved-box ground-tool" id="tool-rope"><summary>Śulba-Sūtras Rope Laboratory</summary><p>Choose the peg spacing and the full working length. Pull the midpoint taut on both sides to mark equal-distance points.</p><div class="ground-live" hidden><div class="ground-controls"><label>Peg spacing (m) <input id="rope-length" type="number" value="8" min="4" max="12" step="0.5"></label><label>Full working rope (m) <input id="rope-radius" type="number" value="10" min="2" max="20" step="0.5"></label><button type="button" id="rope-prev">Previous step</button><button type="button" id="rope-next">Next step</button><button type="button" id="rope-play">Play construction</button><button type="button" id="rope-reset">Start over</button></div><p id="rope-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="rope-canvas" role="img" aria-label="Śulba-Sūtras Rope Laboratory diagram" aria-describedby="rope-status rope-work" width="600" height="370">Śulba-Sūtras Rope Laboratory diagram</canvas></div><button type="button" id="rope-zoom">Zoom diagram</button><div id="rope-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/rope.png" loading="lazy" alt="Example for Śulba-Sūtras Rope Laboratory"></noscript></details><details class="solved-box ground-tool" id="tool-arches"><summary>Geometric Arch Designer</summary><p>Choose a pointed example or a three-lobed trefoil. Change the supporting span and the matching side-arc radius. The overlay shows centres and the symmetry line.</p><div class="ground-live" hidden><div class="ground-controls"><label>Design <select id="arches-mode"><option value="pointed">Pointed arch</option><option value="trefoil">Trefoil profile</option></select></label><label>Centre span <input id="arches-span" type="number" value="160" min="100" max="220" step="5"></label><label>Compass opening <input id="arches-radius" type="number" value="170" min="40" max="235" step="5"></label><label><input type="checkbox" id="arches-guides" checked> Show construction marks</label><button type="button" id="arches-next">Draw arch</button><button type="button" id="arches-save">Save arch PNG</button></div><p id="arches-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="arches-canvas" role="img" aria-label="Geometric Arch Designer diagram" aria-describedby="arches-status arches-work" width="600" height="370">Geometric Arch Designer diagram</canvas></div><button type="button" id="arches-zoom">Zoom diagram</button><div id="arches-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/arches.png" loading="lazy" alt="Example for Geometric Arch Designer"></noscript></details><details class="solved-box ground-tool" id="tool-hex"><summary>Regular Hexagon Construction Simulator</summary><p>Keep the compass set to the radius and step to the next intersection. Toggle the star to join alternate vertices.</p><div class="ground-live" hidden><div class="ground-controls"><label>Radius (drawing units) <input id="hex-radius" type="number" value="105" min="45" max="125" step="5"></label><label><input type="checkbox" id="hex-star" > Show inscribed star</label><button type="button" id="hex-prev">Previous step</button><button type="button" id="hex-next">Next step</button><button type="button" id="hex-play">Play construction</button><button type="button" id="hex-reset">Start over</button></div><p id="hex-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="hex-canvas" role="img" aria-label="Regular Hexagon Construction Simulator diagram" aria-describedby="hex-status hex-work" width="600" height="370">Regular Hexagon Construction Simulator diagram</canvas></div><button type="button" id="hex-zoom">Zoom diagram</button><div id="hex-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/hex.png" loading="lazy" alt="Example for Regular Hexagon Construction Simulator"></noscript></details><details class="solved-box ground-tool" id="tool-art"><summary>Geometric Art Studio</summary><p>Choose a compass motif, the number of copies and a colour. Compare the pattern with and without the construction guides.</p><div class="ground-live" hidden><div class="ground-controls"><label>Motif <select id="art-motif"><option value="eye">Eyes</option><option value="flower">Flower arcs</option><option value="star">Star</option><option value="hex">Hexagons</option><option value="triangle">Triangles</option></select></label><label>Repeats <input id="art-count" type="number" value="6" min="3" max="12" step="1"></label><label>Colour <select id="art-colour"><option value="0">Blue</option><option value="1">Teal</option><option value="2">Gold</option><option value="3">Purple</option><option value="4">Coral</option></select></label><label><input type="checkbox" id="art-guides" checked> Show supporting rays</label><button type="button" id="art-next">Create pattern</button></div><p id="art-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="art-canvas" role="img" aria-label="Geometric Art Studio diagram" aria-describedby="art-status art-work" width="600" height="370">Geometric Art Studio diagram</canvas></div><button type="button" id="art-zoom">Zoom diagram</button><div id="art-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/star.png" loading="lazy" alt="Example for Geometric Art Studio"></noscript></details><details class="solved-box ground-tool" id="tool-tess"><summary>Tessellation Designer</summary><p>Place a shape with the canvas or coordinates. Drag a tile to move it, select it by number to rotate or reflect, and use edge snapping when adjacent sides fit. The outlined target is a square. A certificate requires containment, no overlap and full area.</p><div class="ground-live" hidden><div class="ground-controls"><label>Tile <select id="tess-shape"><option value="3">Triangle</option><option value="4">Square</option><option value="5">Regular pentagon</option><option value="6">Regular hexagon</option></select></label><label>Colour <select id="tess-colour"><option value="0">Blue</option><option value="1">Teal</option><option value="2">Gold</option><option value="3">Purple</option><option value="4">Coral</option></select></label><label>X <input id="tess-x" type="number" value="300" min="0" max="600" step="1"></label><label>Y <input id="tess-y" type="number" value="185" min="0" max="370" step="1"></label><button type="button" id="tess-add">Place tile</button><label>Tile to edit <input id="tess-index" type="number" value="1" min="1" max="30" step="1"></label><button type="button" id="tess-move">Move tile to coordinates</button><button type="button" id="tess-rotate">Rotate 30°</button><button type="button" id="tess-flip">Reflect tile</button><label><input type="checkbox" id="tess-snap" checked> Snap complete compatible edges</label><button type="button" id="tess-repeat">Repeat last tile</button><button type="button" id="tess-remove">Remove selected</button><button type="button" id="tess-demo">Show square tiling</button><button type="button" id="tess-reset">Clear tiles</button><button type="button" id="tess-save">Export PNG</button></div><p id="tess-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="tess-canvas" role="img" aria-label="Tessellation Designer diagram" aria-describedby="tess-status tess-work" width="600" height="370">Tessellation Designer diagram</canvas></div><button type="button" id="tess-zoom">Zoom diagram</button><div id="tess-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/tilings.png" loading="lazy" alt="Example for Tessellation Designer"></noscript></details><details class="solved-box ground-tool" id="tool-vertex"><summary>Angle Around a Point Explorer</summary><p>Add corners and see their running total. A complete turn covers 360°. A valid full plane tiling also needs matched edges and a pattern that extends.</p><div class="ground-live" hidden><div class="ground-controls"><label>Tile corner <select id="vertex-shape"><option value="3">Triangle</option><option value="4">Square</option><option value="5">Regular pentagon</option><option value="6">Regular hexagon</option></select></label><button type="button" id="vertex-add">Add corner</button><button type="button" id="vertex-undo">Remove last corner</button><button type="button" id="vertex-reset">Reset corners</button></div><p id="vertex-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="vertex-canvas" role="img" aria-label="Angle Around a Point Explorer diagram" aria-describedby="vertex-status vertex-work" width="600" height="370">Angle Around a Point Explorer diagram</canvas></div><button type="button" id="vertex-zoom">Zoom diagram</button><div id="vertex-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/tilings.png" loading="lazy" alt="Example for Angle Around a Point Explorer"></noscript></details><details class="solved-box ground-tool" id="tool-floor"><summary>Virtual Floor Tiling Studio</summary><p>Select a room, dimensions and tile type. Add or remove tiles one grid cell at a time. Split cells into two triangles when using right-triangle tiles.</p><div class="ground-live" hidden><div class="ground-controls"><label>Room <select id="floor-room"><option value="Living room">Living room</option><option value="Classroom">Classroom</option><option value="Kitchen">Kitchen</option><option value="Courtyard">Courtyard</option><option value="Pathway">Pathway</option></select></label><label>Rows <input id="floor-rows" type="number" value="4" min="2" max="8" step="1"></label><label>Columns <input id="floor-cols" type="number" value="6" min="2" max="10" step="1"></label><label>Tile shape <select id="floor-shape"><option value="square">Square</option><option value="triangle">Right triangle (half cell)</option></select></label><label>Colour <select id="floor-colour"><option value="0">Blue</option><option value="1">Teal</option><option value="2">Gold</option><option value="3">Purple</option><option value="4">Coral</option></select></label><label>Row <input id="floor-row" type="number" value="1" min="1" max="8" step="1"></label><label>Column <input id="floor-col" type="number" value="1" min="1" max="10" step="1"></label><button type="button" id="floor-cell">Use selected cell</button><button type="button" id="floor-remove">Remove one tile here</button><button type="button" id="floor-reset">Start empty room</button><button type="button" id="floor-demo">Show full cover</button></div><p id="floor-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="floor-canvas" role="img" aria-label="Virtual Floor Tiling Studio diagram" aria-describedby="floor-status floor-work" width="600" height="370">Virtual Floor Tiling Studio diagram</canvas></div><button type="button" id="floor-zoom">Zoom diagram</button><div id="floor-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/tilings.png" loading="lazy" alt="Example for Virtual Floor Tiling Studio"></noscript></details><details class="solved-box ground-tool" id="tool-honey"><summary>Honeycomb Explorer</summary><p>Make one six-sided cell, then add rings of matching hexagons. Their 120° corners meet three at a time.</p><div class="ground-live" hidden><div class="ground-controls"><label>Cell radius <input id="honey-radius" type="number" value="42" min="22" max="48" step="1"></label><label>Rings <input id="honey-rings" type="number" value="1" min="0" max="2" step="1"></label><button type="button" id="honey-next">Repeat cells</button></div><p id="honey-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="honey-canvas" role="img" aria-label="Honeycomb Explorer diagram" aria-describedby="honey-status honey-work" width="600" height="370">Honeycomb Explorer diagram</canvas></div><button type="button" id="honey-zoom">Zoom diagram</button><div id="honey-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/hex.png" loading="lazy" alt="Example for Honeycomb Explorer"></noscript></details><details class="solved-box ground-tool" id="tool-tangram"><summary>Tangram Laboratory</summary><p>Select or drag one of the seven rigid pieces. Use rotation and reflection to fit the silhouette. The hints can show the location of a selected piece. Verify complete coverage with the check button.</p><div class="ground-live" hidden><div class="ground-controls"><label>Target <select id="tangram-target"><option value="square">Square</option><option value="diamond">Rotated square</option></select></label><label>Piece <input id="tangram-index" type="number" value="1" min="1" max="7" step="1"></label><label>X <input id="tangram-x" type="number" value="300" min="0" max="600" step="1"></label><label>Y <input id="tangram-y" type="number" value="185" min="0" max="370" step="1"></label><button type="button" id="tangram-move">Place selected piece</button><button type="button" id="tangram-rotate">Rotate 45°</button><button type="button" id="tangram-flip">Reflect piece</button><button type="button" id="tangram-hint">Place selected piece in its solution spot</button><button type="button" id="tangram-check">Check fit</button><button type="button" id="tangram-reset">Reset puzzle</button></div><p id="tangram-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="tangram-canvas" role="img" aria-label="Tangram Laboratory diagram" aria-describedby="tangram-status tangram-work" width="600" height="370">Tangram Laboratory diagram</canvas></div><button type="button" id="tangram-zoom">Zoom diagram</button><div id="tangram-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/tangram.png" loading="lazy" alt="Example for Tangram Laboratory"></noscript></details><details class="solved-box ground-tool" id="tool-domino"><summary>Domino Tiling Challenge</summary><p>Select a puzzle, then choose an orientation. Tap the top or left cell of the intended piece. The rows and columns provide an equivalent keyboard control.</p><div class="ground-live" hidden><div class="ground-controls"><label>Puzzle <select id="domino-mode"><option value="rectangle">4 × 6 full rectangle</option><option value="corner">5 × 3 missing a dark corner</option><option value="light">5 × 3 missing a light cell</option><option value="odd">5 × 7 full rectangle</option><option value="split">Separated cells · equal colours</option></select></label><label>Orientation <select id="domino-dir"><option value="h">Horizontal</option><option value="v">Vertical</option></select></label><label>Row <input id="domino-row" type="number" value="1" min="1" max="8" step="1"></label><label>Column <input id="domino-col" type="number" value="1" min="1" max="10" step="1"></label><button type="button" id="domino-cell">Use selected cell</button><button type="button" id="domino-init">Load selected puzzle</button><button type="button" id="domino-undo">Undo tile</button><button type="button" id="domino-solve">Show cover or proof</button></div><p id="domino-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="domino-canvas" role="img" aria-label="Domino Tiling Challenge diagram" aria-describedby="domino-status domino-work" width="600" height="370">Domino Tiling Challenge diagram</canvas></div><button type="button" id="domino-zoom">Zoom diagram</button><div id="domino-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/domino.png" loading="lazy" alt="Example for Domino Tiling Challenge"></noscript></details><details class="solved-box ground-tool" id="tool-colour"><summary>Chessboard Colouring Detective</summary><p>Toggle cells by tapping the board or using the row and column fields. Compare dark and light counts, then ask the solver to check adjacency.</p><div class="ground-live" hidden><div class="ground-controls"><label>Rows <input id="colour-rows" type="number" value="5" min="1" max="8" step="1"></label><label>Columns <input id="colour-cols" type="number" value="3" min="1" max="10" step="1"></label><label>Row <input id="colour-row" type="number" value="1" min="1" max="8" step="1"></label><label>Column <input id="colour-col" type="number" value="1" min="1" max="10" step="1"></label><button type="button" id="colour-cell">Use selected cell</button><button type="button" id="colour-init">Start full board</button><button type="button" id="colour-solve">Check whether it tiles</button></div><p id="colour-status" class="tiles-status" role="status"></p><div class="ground-canvas-frame"><canvas id="colour-canvas" role="img" aria-label="Chessboard Colouring Detective diagram" aria-describedby="colour-status colour-work" width="600" height="370">Chessboard Colouring Detective diagram</canvas></div><button type="button" id="colour-zoom">Zoom diagram</button><div id="colour-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/colour.png" loading="lazy" alt="Example for Chessboard Colouring Detective"></noscript></details><details class="solved-box ground-tool" id="tool-arena"><summary>Geometry Construction Battle Arena</summary><p>Choose a level and a timed or untimed round. Explain the result after each answer.</p><div class="ground-live" hidden><div class="ground-controls"><label>Difficulty <select id="arena-level"><option value="1">Basic</option><option value="2">Intermediate</option><option value="3">Advanced</option></select></label><label>Round <select id="arena-mode"><option value="0">Untimed</option><option value="60">60 seconds</option></select></label><button type="button" id="arena-start">Start round</button><label>Numerical answer <input id="arena-answer" type="number" value="0" min="0" max="8000" step="0.5"></label><button type="button" id="arena-check">Check answer</button><button type="button" id="arena-next">New question</button><button type="button" id="arena-stop">End round</button><p id="arena-clock"></p><p id="arena-score" role="status"></p></div><p id="arena-status" class="tiles-status" role="status"></p><div id="arena-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/standard.png" loading="lazy" alt="Example for Geometry Construction Battle Arena"></noscript></details><details class="solved-box ground-tool" id="tool-error"><summary>Find the Mistake</summary><p>Spot the false step in a construction or tiling argument, then read the correction.</p><div class="ground-live" hidden><div class="ground-controls"><label>Correction <select id="error-answer"><option value="opening">Use an opening greater than half</option><option value="chord">Transfer the source chord</option><option value="colour">Check opposite-colour counts and adjacency</option><option value="edges">Check edges and full coverage</option></select></label><button type="button" id="error-check">Check correction</button><button type="button" id="error-next">Next mistake</button></div><p id="error-status" class="tiles-status" role="status"></p><div id="error-work" class="tiles-work"></div></div><noscript><img src="/cbse-study-material/class-7/images/mathematics/chapter-14-diagrams/colour.png" loading="lazy" alt="Example for Find the Mistake"></noscript></details></section></article><dialog class="ground-dialog" aria-label="Enlarged mathematical diagram"><button type="button" class="ground-close">Close diagram</button><div class="ground-dialog-content"></div></dialog>
+<nav class="square-tabs" aria-label="Chapter navigation"><a href="/cbse-study-material/class-7/mathematics/chapter-13/">Previous chapter · Connecting the Dots…</a><a href="/cbse-study-material/class-7/mathematics/chapter-15/">Next chapter · Finding the Unknown</a></nav>
+</div></main><footer class="footer">
+  <div class="container footer-content">
+    <div class="footer-about">
+      <h3><i class="fas fa-graduation-cap"></i> Vyasa Academy</h3>
+      <p>Empowering students from Classes VI to XII with quality CBSE and ICSE tuition. Building foundations for a brighter tomorrow.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#courses">Courses</a></li>
+        <li><a href="/cbse-study-material/">Study Material</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/#papers">Practice Papers</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Popular Searches</h4>
+      <ul>
+        <li><a href="/cbse-study-material/">CBSE Study Material</a></li>
+        <li><a href="/best-tuition-centre-hulimavu/">Best Tuition Centre in Hulimavu</a></li>
+        <li><a href="/cbse-tuition-hulimavu/">CBSE Tuition in Hulimavu</a></li>
+        <li><a href="/maths-tuition-hulimavu/">Maths Tuition in Hulimavu</a></li>
+        <li><a href="/science-tuition-hulimavu/">Science Tuition in Hulimavu</a></li>
+        <li><a href="/class-10-tuition-hulimavu/">Class 10 Tuition Hulimavu</a></li>
+        <li><a href="/class-12-tuition-hulimavu/">Class 12 Tuition Hulimavu</a></li>
+        <li><a href="/tuition-centre-bangalore/">Best Tuition Centre in Bangalore</a></li>
+      </ul>
+    </div>
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/chennupatimahendra/photos/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/vyasaacademy_/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/vyasa-academy/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://wa.me/919494901006" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Vyasa Academy. All rights reserved.</p>
+  </div>
+</footer>
+<script src="/cbse-study-material/sm.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/supabase-config.js"></script>
+<script src="/supabase-auth.js"></script>
+<script src="/supabase-nav.js" defer></script>
+<script src="/chatbot/chatbot-loader.js" defer></script></body>
+</html>

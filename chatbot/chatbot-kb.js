@@ -696,6 +696,21 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 14 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          (/\bchapter\s*14\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:perpendicular bisectors?|tessellations?|tangrams?|domino tiling)\b/.test(q)))) ||
+          /\b(?:constructions and tilings|compass workshop|arch architect|honeycomb builder|tangram studio|domino detective|geometry bot)\b/.test(q))) {
+        var class7ConstructBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-14/";
+        var class7ConstructRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/domino puzzle/, "activities/#tool-domino"],
+          [/game|compass workshop|arch architect|honeycomb builder|tangram studio|domino detective|geometry bot/, "game/"],
+          [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var constructRoute = class7ConstructRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 14 — Constructions and Tilings. Explore the chapter here: "+class7ConstructBase+(constructRoute ? constructRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 13 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           (/\bchapter\s*13\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:median|data handling|dot plots?|clustered bar graphs?|outliers?)\b/.test(q)))) ||
