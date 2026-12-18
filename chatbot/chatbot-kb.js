@@ -696,6 +696,21 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 13 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          (/\bchapter\s*13\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:median|data handling|dot plots?|clustered bar graphs?|outliers?)\b/.test(q)))) ||
+          /\b(?:connecting the dots|sports data arena|market price detective|weather data observatory|transit dispatch analytics|case of the missing data|beat the data bot)\b/.test(q))) {
+        var class7ConnectBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-13/";
+        var class7ConnectRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/lock puzzle/, "activities/#lab-16"],
+          [/game|sports data arena|market price detective|weather data observatory|transit dispatch analytics|case of the missing data|data bot/, "game/"],
+          [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var connectRoute = class7ConnectRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 13 — Connecting the Dots… Explore the chapter here: "+class7ConnectBase+(connectRoute ? connectRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 12 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           (/\bchapter\s*12\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:decimal division|repeating decimals|leap years|decimal multiplication|hidato)\b/.test(q)))) ||
