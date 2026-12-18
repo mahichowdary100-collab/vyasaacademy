@@ -696,6 +696,21 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 10 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          (/\bchapter\s*10\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:integers?|zero pairs?|signed arithmetic|carrom)\b/.test(q)))) ||
+          /\b(?:operations with integers|integer grand prix|integer tycoon|integer galaxy|kingdom of zero|integer bot|terhüchü)\b/.test(q))) {
+        var class7IntegerBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-10/";
+        var class7IntegerRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/terhüchü/, "activities/#lab-16"],
+          [/game|grand prix|tycoon|integer galaxy|kingdom of zero|integer bot/, "game/"],
+          [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var integerRoute = class7IntegerRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 10 — Operations with Integers. Explore the chapter here: "+class7IntegerBase+(integerRoute ? integerRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 9 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           (/\bchapter\s*9\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:geometric twins|congruen(?:ce|t)|superimposition)\b/.test(q)))) ||
