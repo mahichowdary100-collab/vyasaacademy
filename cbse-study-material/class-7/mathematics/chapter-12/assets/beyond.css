@@ -1,0 +1,21 @@
+.beyond-hidato {
+  display: grid;
+  grid-template-columns: repeat(var(--board-cols), minmax(0,1fr));
+  gap: .22rem;
+  width: min(100%, 33rem);
+  margin-block: 1rem;
+}
+.beyond-hidato input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 2rem;
+  padding: .2rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.beyond-hidato input[readonly] { background: #d5efef; color: #143c54; font-weight: 700; }
+.beyond-hidato .beyond-empty { visibility: hidden; }
+.beyond-game .integer-worlds img { max-height: none; aspect-ratio: 3/2; object-fit: cover; }
+.beyond-game ol { padding-left: 1.6rem; }
+.beyond-game output { font-variant-numeric: tabular-nums; }

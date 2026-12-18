@@ -696,6 +696,21 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 12 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          (/\bchapter\s*12\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:decimal division|repeating decimals|leap years|decimal multiplication|hidato)\b/.test(q)))) ||
+          /\b(?:another peek beyond the point|ribbon workshop|decimal bot|decimal market master|leap year observatory|escape the decimal loop)\b/.test(q))) {
+        var class7BeyondBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-12/";
+        var class7BeyondRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/hidato/, "activities/#lab-16"],
+          [/game|ribbon workshop|decimal bot|decimal market master|leap year observatory|escape the decimal loop/, "game/"],
+          [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var beyondRoute = class7BeyondRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 12 — Another Peek Beyond the Point. Explore the chapter here: "+class7BeyondBase+(beyondRoute ? beyondRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 11 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           (/\bchapter\s*11\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:hcf|lcm|factors?|factorisation|factorization)\b/.test(q)))) ||
