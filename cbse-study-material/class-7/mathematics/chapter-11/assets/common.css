@@ -1,0 +1,20 @@
+
+.factor-floor {
+  display: grid;
+  grid-template-columns: repeat(var(--floor-columns), minmax(0,1fr));
+  gap: 2px;
+  padding: .35rem;
+  width: min(100%, 27rem);
+  background: #21475b;
+  border-radius: .35rem;
+}
+.factor-floor span { aspect-ratio: 1; background: #8dc7be; }
+.factor-floor span:nth-child(odd) { background: #daeee4; }
+.factor-signals { display: flex; flex-wrap: wrap; gap: .7rem; margin-block: .85rem; }
+.factor-signals span { padding: .5rem .75rem; border-radius: .4rem; background: #e6f5f3; color: #123c50; font-weight: 650; }
+.integer-game .integer-grid button[aria-pressed="true"] { background: #09594d; color: #fff; }
+.factor-mind-map img { width: min(100%, 60rem); height: auto; }
+.integer-worlds article img { aspect-ratio: 3/2; object-fit: cover; width: 100%; }
+.integer-worlds article div { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-content: start; }
+.integer-worlds article div > :is(h3,p) { grid-column: 1/-1; }
+.integer-worlds article > div > button { justify-self: start; }

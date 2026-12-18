@@ -696,6 +696,21 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 11 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          (/\bchapter\s*11\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:hcf|lcm|factors?|factorisation|factorization)\b/.test(q)))) ||
+          /\b(?:finding common ground|factor city|prime galaxy|lcm railway empire|factory tycoon|factor bot|factorverse|mystery colours)\b/.test(q))) {
+        var class7GroundBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-11/";
+        var class7GroundRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/mystery colours/, "activities/#lab-16"],
+          [/game|factor city|prime galaxy|railway empire|factory tycoon|factor bot|factorverse/, "game/"],
+          [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var groundRoute = class7GroundRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 11 — Finding Common Ground. Explore the chapter here: "+class7GroundBase+(groundRoute ? groundRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 10 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           (/\bchapter\s*10\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:integers?|zero pairs?|signed arithmetic|carrom)\b/.test(q)))) ||
