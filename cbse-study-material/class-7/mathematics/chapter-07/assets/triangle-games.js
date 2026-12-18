@@ -2,8 +2,11 @@
   'use strict';
   const root=document.querySelector('[data-triangle-games]');
   if(!root)return;
-  const {worlds,challenge}=window.VyasaTriangleMissions, desk=window.VyasaTriangleWorkshop;
-  const asset=root.dataset.triangleGames, key='vyasa:class7:triangle:games:v1';
+  const config=window.VyasaConstructionGameConfig;
+  const {worlds,challenge}=config?.missions||window.VyasaTriangleMissions;
+  const desk=config?.workshop||window.VyasaTriangleWorkshop;
+  const asset=root.dataset.triangleGames, key=config?.storageKey||'vyasa:class7:triangle:games:v1';
+  const coverPrefix=config?.coverPrefix||'triangle-';
   function load(){
     try{return JSON.parse(localStorage.getItem(key))||{};}catch(_){return {};}
   }
@@ -77,7 +80,7 @@
     space?.dispose();space=null;
     if(saved.quality!=='Canvas')await three();
     if(version!==sceneVersion||stage.hidden)return;
-    space=window.VyasaTriangleWorld.create(scene,slot,saved.quality);
+    space=window.VyasaTriangleWorld.create(scene,worlds[slot].scene||slot,saved.quality);
     space.set(workspace?.model.points||null,Object.keys(saved.worlds[slot].completed).length);
     renderInfo.textContent=space.label+' · ready in '+Math.round(performance.now()-loadStart)+' ms';
   }
@@ -90,7 +93,7 @@
     const log=saved.worlds[id]||{completed:{},level:0,draft:null};
     saved.worlds[id]=log;
     stage.hidden=false;grid.hidden=true;
-    stage.innerHTML='<div class="triangle-world-head"><img width="2560" height="1440" src="'+asset+'triangle-'+id+'-hero.webp" alt=""><div><h2 tabindex="-1">'+world.title+'</h2><p>'+world.intro+'</p></div></div>'+
+    stage.innerHTML='<div class="triangle-world-head"><img width="2560" height="1440" src="' +asset+coverPrefix+id+'-hero.webp" alt=""><div><h2 tabindex="-1">'+world.title+'</h2><p>'+world.intro+'</p></div></div>'+
       '<div class="triangle-controls"><button data-exit>Back to Gaming Universe</button><button data-begin>Play mission</button><button data-continue-world>Continue game</button><button data-daily>Daily challenge</button></div>'+
       '<details class="triangle-settings"><summary>How to play and settings</summary><p>Set the measurements, inspect the model, then use the mission button to check it. Drag on activities with a movable vertex or type precise values alongside the sliders.</p>'+
       '<div class="triangle-controls"><label>Difficulty <select data-setting="difficulty"><option>Foundation</option><option>Standard</option><option>Expert</option></select></label>'+
@@ -145,7 +148,8 @@
     if(!running||passed)return;
     const message=stage.querySelector('[data-mission-status]');
     const guess=spec.choice?stage.querySelector('[data-sides]').value+' '+stage.querySelector('[data-angles]').value:'';
-    if(!spec.evaluate(workspace.state,workspace.model.points,guess)){
+    const valid=config?.evaluate?config.evaluate(spec,workspace,guess):spec.evaluate(workspace.state,workspace.model.points,guess);
+    if(!valid){
       resultCount++;
       message.textContent='The geometry check did not pass. Compare your settings with the mission measurements.';
       return;

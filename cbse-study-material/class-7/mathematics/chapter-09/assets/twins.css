@@ -1,0 +1,27 @@
+.twins-lab {
+  border: 1px solid #bbcee5;
+  border-radius: .85rem;
+  color: #153253;
+  background: #f7fbff;
+  padding: clamp(.7rem, 2.4vw, 1.3rem);
+  margin-block: .9rem;
+}
+.twins-lab > summary { padding: .35rem; font-weight: 700; cursor: pointer; }
+.twins-inputs, .twins-actions { display: flex; gap: .6rem; flex-wrap: wrap; align-items: flex-end; margin-block: .7rem; }
+.twins-inputs label { display: grid; gap: .22rem; font-weight: 650; max-width: 100%; }
+.twins-inputs :is(input,select), .twins-actions button, .twins-inputs button {
+  min-height: 44px;
+  color: #193f66;
+  border: 1px solid #63829c;
+  border-radius: .5rem;
+  background: white;
+  padding: .4rem .62rem;
+}
+.twins-inputs input { width: 8rem; }
+.twins-actions button { cursor: pointer; }
+.twins-actions button:disabled { opacity: .55; cursor: default; }
+:is(.twins-lab,.triangle-games) :focus-visible { outline: 3px solid #aa4717; outline-offset: 3px; }
+:is(.twins-lab,.triangle-mission) canvas { width: min(100%, 49rem); height: auto; display: block; border-radius: .6rem; }
+.twins-drag { touch-action: none; cursor: grab; }
+.twins-result { margin-block: .65rem; padding: .55rem .75rem; border-left: .23rem solid #166a66; background: #e3f4f0; }
+.twins-measurements { margin-block: .65rem; }

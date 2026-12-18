@@ -696,6 +696,20 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 9 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          (/\bchapter\s*9\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:geometric twins|congruen(?:ce|t)|superimposition)\b/.test(q)))) ||
+          /\b(?:mirror world|the lost temple of congruence|robo factory|geometry city|geometric twins)\b/.test(q))) {
+        var class7TwinsBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-09/";
+        var class7TwinsRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/game|mirror world|lost temple|robo factory|geometry city|bridge builder|geometry bot/, "game/"],
+          [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var twinsMatch = class7TwinsRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 9 — Geometric Twins. Explore "+(twinsMatch ? twinsMatch[1].replace(/[-\/]/g," ").trim() : "the chapter resources")+" here: "+class7TwinsBase+(twinsMatch ? twinsMatch[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 8 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           (/\bchapter\s*8\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:working with fractions|fraction(?:s|al)?|reciprocals?)\b/.test(q)))) ||
