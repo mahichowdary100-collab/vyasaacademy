@@ -1,0 +1,22 @@
+[data-pace-games] [data-world-gallery] img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+[data-pace-stage] canvas {
+  display: block;
+  width: min(100%, 45rem);
+  height: auto;
+  border-radius: .75rem;
+  margin-block: .8rem;
+}
+.pace-game-work { display: grid; gap: .6rem; justify-items: start; }
+.ground-navigation details a { display: inline-block; margin: .2rem .35rem; }
+.ground-tool { scroll-margin-top: 6rem; }
+[data-pace-stage] form { max-width: 100%; }
+[data-pace-stage] input { box-sizing: border-box; width: min(12rem, 100%); }
+
+.ground-navigation { position: static; }
+.pace-game-work blockquote { margin-inline: 0; }
