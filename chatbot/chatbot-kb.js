@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Science Chapter 3 resource routes.
+      if (/\belectricity,?\s*[:–-]?\s*circuits and their components\b/.test(q) ||
+          (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?3\b/.test(q))) {
+        var class7CircuitScienceBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/science/chapter-03/";
+        var class7CircuitScienceRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/games?/, "game/"], [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var circuitScienceRoute = class7CircuitScienceRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Science Chapter 3 — Electricity: Circuits and their Components. Explore the chapter here: "+class7CircuitScienceBase+(circuitScienceRoute ? circuitScienceRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Science Chapter 2 resource routes.
       if (/\bexploring substances\b|\bacidic,? basic,? and neutral\b/.test(q) ||
           (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*2\b/.test(q))) {
