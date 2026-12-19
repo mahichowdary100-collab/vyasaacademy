@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Science Chapter 10 resource routes.
+      if (/\blife processes in plants\b/.test(q) ||
+          (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*10\b/.test(q))) {
+        var class7PlantScienceBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/science/chapter-10/";
+        var class7PlantScienceRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/games?/, "game/"], [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var plantScienceRoute = class7PlantScienceRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Science Chapter 10 — Life Processes in Plants. Explore the chapter here: "+class7PlantScienceBase+(plantScienceRoute ? plantScienceRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Science Chapter 9 resource routes.
       if (/\blife processes in animals\b/.test(q) ||
           (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?9\b/.test(q))) {
