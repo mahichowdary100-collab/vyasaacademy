@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Science Chapter 5 resource routes.
+      if (/\bchanges around us,?\s*[:–-]?\s*physical and chemical\b/.test(q) ||
+          (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?5\b/.test(q))) {
+        var class7ChangesScienceBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/science/chapter-05/";
+        var class7ChangesScienceRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/games?/, "game/"], [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var changesScienceRoute = class7ChangesScienceRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Science Chapter 5 — Changes Around Us: Physical and Chemical. Explore the chapter here: "+class7ChangesScienceBase+(changesScienceRoute ? changesScienceRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Science Chapter 4 resource routes.
       if (/\bworld of metals and non[- ]metals\b/.test(q) ||
           (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?4\b/.test(q))) {
