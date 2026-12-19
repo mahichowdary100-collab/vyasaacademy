@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Science Chapter 2 resource routes.
+      if (/\bexploring substances\b|\bacidic,? basic,? and neutral\b/.test(q) ||
+          (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*2\b/.test(q))) {
+        var class7AcidScienceBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/science/chapter-02/";
+        var class7AcidScienceRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/games?/, "game/"], [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var acidScienceRoute = class7AcidScienceRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Science Chapter 2 — Exploring Substances: Acidic, Basic, and Neutral. Explore the chapter here: "+class7AcidScienceBase+(acidScienceRoute ? acidScienceRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Science Chapter 1 resource routes.
       if (/\b(?:the )?ever[- ]evolving world of science\b/.test(q) ||
           (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*1\b/.test(q))) {
