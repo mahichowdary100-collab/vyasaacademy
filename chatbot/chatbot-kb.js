@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Science Chapter 4 resource routes.
+      if (/\bworld of metals and non[- ]metals\b/.test(q) ||
+          (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?4\b/.test(q))) {
+        var class7MetalsScienceBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/science/chapter-04/";
+        var class7MetalsScienceRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/games?/, "game/"], [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var metalsScienceRoute = class7MetalsScienceRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Science Chapter 4 — The World of Metals and Non-metals. Explore the chapter here: "+class7MetalsScienceBase+(metalsScienceRoute ? metalsScienceRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Science Chapter 3 resource routes.
       if (/\belectricity,?\s*[:–-]?\s*circuits and their components\b/.test(q) ||
           (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?3\b/.test(q))) {
