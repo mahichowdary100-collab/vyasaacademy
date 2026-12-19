@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Science Chapter 7 resource routes.
+      if (/\bheat transfer in nature\b/.test(q) ||
+          (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?7\b/.test(q))) {
+        var class7HeatScienceBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/science/chapter-07/";
+        var class7HeatScienceRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/games?/, "game/"], [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var heatScienceRoute = class7HeatScienceRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Science Chapter 7 — Heat Transfer in Nature. Explore the chapter here: "+class7HeatScienceBase+(heatScienceRoute ? heatScienceRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Science Chapter 6 resource routes.
       if (/\badolescence,?\s*[:–-]?\s*a stage of growth and change\b/.test(q) ||
           (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?6\b/.test(q))) {
