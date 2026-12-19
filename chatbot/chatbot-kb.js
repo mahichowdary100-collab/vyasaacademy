@@ -696,6 +696,21 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Chapter 15 resource routes.
+      if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
+          (/\bchapter\s*15\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:simple equations?|linear equations?|equation balance|brahmagupta)\b/.test(q)))) ||
+          /\b(?:finding the unknown|balance engineer|market equation master|blueprint builder|equation escape|signed tile workshop|equation bot)\b/.test(q))) {
+        var class7FindUnknownBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/mathematics/chapter-15/";
+        var class7FindUnknownRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/brahmagupta/, "activities/#tool-brahma"],
+          [/game|balance engineer|market equation master|blueprint builder|equation escape|signed tile workshop|equation bot/, "game/"],
+          [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var findUnknownRoute = class7FindUnknownRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Mathematics Chapter 15 — Finding the Unknown. Explore the chapter here: "+class7FindUnknownBase+(findUnknownRoute ? findUnknownRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 14 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           (/\bchapter\s*14\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:perpendicular bisectors?|tessellations?|tangrams?|domino tiling)\b/.test(q)))) ||
