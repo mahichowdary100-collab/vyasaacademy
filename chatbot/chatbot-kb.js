@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Science Chapter 6 resource routes.
+      if (/\badolescence,?\s*[:–-]?\s*a stage of growth and change\b/.test(q) ||
+          (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?6\b/.test(q))) {
+        var class7AdolescenceScienceBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/science/chapter-06/";
+        var class7AdolescenceScienceRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/games?/, "game/"], [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var adolescenceScienceRoute = class7AdolescenceScienceRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Science Chapter 6 — Adolescence: A Stage of Growth and Change. Explore the chapter here: "+class7AdolescenceScienceBase+(adolescenceScienceRoute ? adolescenceScienceRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Science Chapter 5 resource routes.
       if (/\bchanges around us,?\s*[:–-]?\s*physical and chemical\b/.test(q) ||
           (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*0?5\b/.test(q))) {
