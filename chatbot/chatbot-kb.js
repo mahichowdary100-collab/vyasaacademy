@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Science Chapter 1 resource routes.
+      if (/\b(?:the )?ever[- ]evolving world of science\b/.test(q) ||
+          (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*1\b/.test(q))) {
+        var class7EverScienceBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/science/chapter-01/";
+        var class7EverScienceRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/games?/, "game/"], [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var everScienceRoute = class7EverScienceRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Science Chapter 1 — The Ever-Evolving World of Science. Explore the chapter here: "+class7EverScienceBase+(everScienceRoute ? everScienceRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Chapter 15 resource routes.
       if (!/\bscience\b/.test(q) && ((/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) &&
           (/\bchapter\s*15\b/.test(q) || (!/\bchapter\s*\d+\b/.test(q) && /\b(?:simple equations?|linear equations?|equation balance|brahmagupta)\b/.test(q)))) ||

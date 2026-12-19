@@ -448,7 +448,7 @@ foreach ($c in $data.classes) {
       )
       $chOverridePath = Join-Path $smDir "content\class-$($c.number)\$($s.slug)\$($ch.slug)\index.html"
       $hasChapterOverride = Test-Path -LiteralPath $chOverridePath
-      $hasScienceLabsAndGame = $c.academicYear -and $s.slug -eq 'science' -and
+      $hasScienceLabsAndGame = ($c.academicYear -or ($c.number -eq 7 -and $ch.slug -eq 'chapter-01')) -and $s.slug -eq 'science' -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'activities') -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'game')
       # Class 7 Chapters 1–3 authored resources
@@ -555,10 +555,10 @@ foreach ($c in $data.classes) {
         Set-ContentUtf8 -Path (Join-Path $resDir 'index.html') -Value $resPage
       }
 
-      # Preserve the nested authored assessments and coverage for Class 7 Chapters 1–3.
-      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08','chapter-09','chapter-10','chapter-11','chapter-12','chapter-13','chapter-14','chapter-15')) {
+      # Preserve nested assessments and coverage for the authored Class 7 chapters.
+      if (($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08','chapter-09','chapter-10','chapter-11','chapter-12','chapter-13','chapter-14','chapter-15')) -or ($c.number -eq 7 -and $s.slug -eq 'science' -and $ch.slug -eq 'chapter-01')) {
         foreach ($extra in @('quiz/variant-b','quiz/variant-c','test/variant-b','test/variant-c','coverage')) {
-          $extraSource = Join-Path $smDir "content/class-7/mathematics/$($ch.slug)/$extra/index.html"
+          $extraSource = Join-Path $smDir "content/class-7/$($s.slug)/$($ch.slug)/$extra/index.html"
           if (Test-Path -LiteralPath $extraSource) {
             $extraDir = Join-Path $chDir $extra
             New-Item -ItemType Directory -Path $extraDir -Force | Out-Null
