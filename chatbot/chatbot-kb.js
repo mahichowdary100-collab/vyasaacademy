@@ -696,6 +696,18 @@
     answer: function (message, state) {
       var q = String(message || "").toLowerCase().trim().replace(/\s+/g, " ");
 
+      // Class 7 Science Chapter 12 resource routes.
+      if (/\bearth[,\s]+moon[,\s]+and (?:the )?sun\b/.test(q) ||
+          (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*12\b/.test(q))) {
+        var class7OrbitScienceBase = "https://www.vyasaacademy.in/cbse-study-material/class-7/science/chapter-12/";
+        var class7OrbitScienceRoutes = [
+          [/quiz/, "quiz/"], [/practice paper/, "practice-paper/"], [/chapter test|exam/, "test/"],
+          [/solutions?|ncert answers?/, "solutions/"], [/question bank/, "question-bank/"], [/mind map/, "mind-map/"],
+          [/revision|flashcards/, "quick-revision/"], [/games?/, "game/"], [/lab|activities|interactive/, "activities/"], [/notes/, "notes/"]
+        ];
+        var orbitScienceRoute = class7OrbitScienceRoutes.find(function(entry) { return entry[0].test(q); });
+        return {text:"Class 7 Science Chapter 12 — Earth, Moon, and the Sun. Explore the chapter here: "+class7OrbitScienceBase+(orbitScienceRoute ? orbitScienceRoute[1] : ""),topic:null,source:"knowledge"};
+      }
       // Class 7 Science Chapter 11 resource routes.
       if (/\blight[,:]?\s+shadows and reflections?\b/.test(q) ||
           (/\b(?:class|grade)\s*(?:7|vii)\b/.test(q) && /\bscience\b/.test(q) && /\bchapter\s*11\b/.test(q))) {
