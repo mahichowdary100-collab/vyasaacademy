@@ -68,7 +68,7 @@
           "related": [{"href": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf", "label": "NCERT Ganita Prakash Part I - contents"}, {"href": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf", "label": "NCERT Ganita Prakash Part II - contents"}],
           "chapters": [
             {"slug": "chapter-01", "label": "Large Numbers Around Us", "number": "1 (Part I)", "cover": "chapter-01.webp"},
-            {"slug": "chapter-02", "label": "Arithmetic Expressions", "number": "2 (Part I)", "cover": "chapter-02.webp"},
+            {"slug": "chapter-02", "label": "Lines and Angles", "number": "2 (Part I)", "cover": "chapter-02.webp"},
             {"slug": "chapter-03", "label": "A Peek Beyond the Point", "number": "3 (Part I)", "cover": "chapter-03.webp"},
             {"slug": "chapter-04", "label": "Expressions using Letter-Numbers", "number": "4 (Part I)", "cover": "chapter-04.webp"},
             {"slug": "chapter-05", "label": "Parallel and Intersecting Lines", "number": "5 (Part I)", "cover": "chapter-05.webp"},
