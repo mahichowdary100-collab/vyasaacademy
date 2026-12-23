@@ -452,7 +452,17 @@ foreach ($c in $data.classes) {
         (Get-ContentOverride $c.number $s.slug $ch.slug 'activities') -and
         (Get-ContentOverride $c.number $s.slug $ch.slug 'game')
       # Class 7 Chapters 1–3 authored resources
-      if ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08','chapter-09','chapter-10','chapter-11','chapter-12','chapter-13','chapter-14','chapter-15') -and $hasChapterOverride) {
+      # Class 6 Chapter 1 authored resources
+      if ($c.number -eq 6 -and $s.slug -eq 'mathematics' -and $ch.slug -eq 'chapter-01' -and $hasChapterOverride) {
+        $chapterResources = @($resourceList) + @(
+          [pscustomobject]@{ slug='solutions'; label='NCERT Solutions'; icon='fa-square-root-variable'; blurb='Original worked solutions mapped to textbook sections and question numbers.' }
+          [pscustomobject]@{ slug='question-bank'; label='Question Bank'; icon='fa-list-check'; blurb='150 original practice questions with worked answers.' }
+          [pscustomobject]@{ slug='mind-map'; label='Mind Map'; icon='fa-diagram-project'; blurb='Visual map of the chapter’s number and shape patterns.' }
+          [pscustomobject]@{ slug='quick-revision'; label='Quick Revision'; icon='fa-bolt'; blurb='Key relationships and rapid recall.' }
+          [pscustomobject]@{ slug='activities'; label='Pattern Playground'; icon='fa-flask'; blurb='Explore dot patterns with an interactive Canvas activity.' }
+          [pscustomobject]@{ slug='game'; label='Mathematics Game'; icon='fa-gamepad'; blurb='Play Pattern Pathfinder.' }
+        )
+      } elseif ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08','chapter-09','chapter-10','chapter-11','chapter-12','chapter-13','chapter-14','chapter-15') -and $hasChapterOverride) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -ne 'lab' })
       } elseif ($hasScienceLabsAndGame) {
         $chapterResources = @(Get-CurriculumResources $resourceList $s | Where-Object { $_.slug -notin @('activities','lab') })
@@ -556,9 +566,10 @@ foreach ($c in $data.classes) {
       }
 
       # Preserve nested assessments and coverage for the authored Class 7 chapters.
-      if (($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08','chapter-09','chapter-10','chapter-11','chapter-12','chapter-13','chapter-14','chapter-15')) -or ($c.number -eq 7 -and $s.slug -eq 'science' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08','chapter-09','chapter-10','chapter-11','chapter-12'))) {
-        foreach ($extra in @('quiz/variant-b','quiz/variant-c','test/variant-b','test/variant-c','coverage')) {
-          $extraSource = Join-Path $smDir "content/class-7/$($s.slug)/$($ch.slug)/$extra/index.html"
+      # Class 6 Maths Chapter 1 resource variants are copied alongside the authored Class 7 resources.
+      if (($c.number -eq 6 -and $s.slug -eq 'mathematics' -and $ch.slug -eq 'chapter-01') -or ($c.number -eq 7 -and $s.slug -eq 'mathematics' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08','chapter-09','chapter-10','chapter-11','chapter-12','chapter-13','chapter-14','chapter-15')) -or ($c.number -eq 7 -and $s.slug -eq 'science' -and $ch.slug -in @('chapter-01','chapter-02','chapter-03','chapter-04','chapter-05','chapter-06','chapter-07','chapter-08','chapter-09','chapter-10','chapter-11','chapter-12'))) {
+        foreach ($extra in @('quiz/variant-a','quiz/variant-b','quiz/variant-c','test/variant-a','test/variant-b','test/variant-c','coverage')) {
+          $extraSource = Join-Path $smDir "content/class-$($c.number)/$($s.slug)/$($ch.slug)/$extra/index.html"
           if (Test-Path -LiteralPath $extraSource) {
             $extraDir = Join-Path $chDir $extra
             New-Item -ItemType Directory -Path $extraDir -Force | Out-Null
@@ -603,3 +614,4 @@ Write-Host "Done. Indexable URLs: $($indexableUrls.Count)"
 
 # Add the same resource choices to other chapter overviews after visual styling.
 Update-ChapterResourceCards
+
